@@ -1,10 +1,11 @@
 Design Style:
   Name: Modern Minimalism
-  Concept: Una singola citazione forma un blocco tipografico essenziale, ordinato da una griglia editoriale
-    a quattro colonne. Un breve estratto continuo della frase riceve una scala maggiore e un colore distinto
-    dentro la sua unica occorrenza, con una gerarchia che nasce dal contrasto interno senza ripetere una seconda volta
-    parole o frasi. Sans-serif lineare, spazio negativo e apparato minuto quando pertinente definiscono il
-    nome Modern Minimalism.
+  Status: Incluso nella selezione V1 locale 0.5.8, su approvazione dell’utente del 29 novembre 2026
+  Concept: 'Contrappunto editoriale: una sola citazione in un flusso di lettura continuo, in neo-grottesca lineare
+    e sobria. Una sola parola semantica, nella sua posizione originale, emerge come accento monumentale in serif
+    display corsivo autentico, con colore distinto e ritmo ottico più ampio. Due assi sfalsati su griglia editoriale
+    a quattro colonne e spazio negativo asimmetrico danno movimento. Uno o due filetti orizzontali sottilissimi
+    e sfalsati, se utili al ritmo, scandiscono le pause senza incorniciare né attraversare il testo.'
   Canvas:
     Ratio: '4:5'
     Output: Single flat full-bleed typography-only quote card
@@ -16,6 +17,7 @@ Design Style:
   - Monumentale
   - Essenziale
   - Modernista
+  - Espressivo
   Color Palette:
     Fixed Colors: false
     Roles:
@@ -24,8 +26,9 @@ Design Style:
     - emphasis
     - secondary
     - rules
-    Logic: Una campitura dominante e due ruoli tipografici differenziati per colore e scala, testo corrente
-      e un estratto enfatizzato nella stessa frase. Le tinte possono cambiare liberamente mantenendo contrasto.
+    Logic: Fondo uniforme, testo corrente leggibile e un solo accento cromatico per la parola dominante. Gli eventuali
+      filetti usano l'inchiostro della parola dominante o quello del testo corrente, senza introdurre un terzo accento.
+      Le tinte possono cambiare liberamente mantenendo contrasto netto.
     Contrast Targets:
       main_text_vs_background: 4.5
       secondary_vs_background: 4.5
@@ -33,17 +36,19 @@ Design Style:
     Overrides: Cambiare liberamente le tinte mantenendo contrasto netto, leggibilità e ruoli cromatici.
   Typography:
     Primary:
-      classification: sans-serif lineare, pulito e contemporaneo; non condensato artificialmente
+      classification: Neo-grottesca sans-serif lineare, contemporanea, sobria e naturalmente proporzionata
       original_font_identified: false
-      production_font_file: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/Archivo-VF.ttf
-      production_font_sha256: 0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053
-      production_note: Archivo Bold 700, width 100, is the selected production font; the font of the original
-        visual references remains unidentified.
-      weight: bold o black ottico, circa 700-900 secondo la famiglia
-      letterforms: Altezza della x generosa, tratti pieni e uniformi, a a due piani, terminali sobri, curve
-        tese, larghezze non geometricamente monolineari.
+      historical_prototype_font_file: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/Archivo-VF.ttf
+      historical_prototype_font_sha256: 0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053
+      production_note: Archivo è documentato dal prototipo storico, con assi e hash verificabili; regular/medium
+        450–550 è una scelta possibile, non un requisito di generazione. Il file storico è una risorsa di archivio
+        non inclusa nel pacchetto. La generazione non certifica una famiglia esatta.
+      weight: Regular o medium, circa 400–550; evitare il peso black uniforme nel testo corrente
+      letterforms: Altezza della x generosa, tratti pieni e uniformi, a a due piani, terminali sobri, curve tese,
+        larghezze non geometricamente monolineari.
       case: prevalentemente frase, con maiuscole dettate dal contenuto
-      alignment: left
+      alignment: Preferire asse sinistro; una breve chiusa può slittare sull’asse secondario destro senza ambiguità
+        di lettura
       kerning: metrico con revisione ottica delle coppie critiche
       tracking_em:
         min: 0
@@ -54,49 +59,66 @@ Design Style:
         target: 0.24
         max: 0.3
       line_height_em:
-        min: 0.88
-        target: 0.96
-        max: 1.02
+        min: 0.95
+        target: 1.08
+        max: 1.16
       collisions: vietati contatti accidentali, anche fra accenti e discendenti
-      scale_within_block: uniforme per tutte le righe dello stesso registro
+      scale_within_block: Uniforme nel testo di raccordo; il solo accento semantico introduce contrasto di corpo,
+        famiglia e colore
     Complete Quote:
       font_size_W:
-        min: 0.078
-        target: 0.095
+        min: 0.042
+        target: 0.075
         max: 0.13
       typical_lines:
-      - 3
-      - 5
+      - 2
+      - 8
       color_role: quote
+      note: Raccordo a dimensione leggibile; per la frase lunga usare più righe e adeguare il corpo alla capienza,
+        non deformare i glifi.
     Inline Emphasis:
       required: true
-      use: Estratto continuo e letterale enfatizzato nella sua unica occorrenza all'interno della frase completa.
+      use: Una sola parola significativa della citazione è enfatizzata in corsivo serif display e colore d’accento,
+        nella sua unica occorrenza e posizione sintattica.
       repetition: Nessuna seconda occorrenza in un blocco separato.
-      selection: Scegliere un segmento breve e significativo o usare quello indicato dall'utente.
+      selection: Scegliere una sola parola semanticamente decisiva o usare quella indicata dall’utente; integrare
+        eventuale punteggiatura senza modificarla.
       font_size_W:
-        min: 0.13
-        target: 0.16
-        max: 0.185
+        min: 0.095
+        target: 0.18
+        max: 0.29
       ratio_to_full_quote:
-        min: 1.3
-        target: 1.6
-        max: 1.85
+        min: 1.6
+        target: 2.6
+        max: 3.2
       typical_lines:
-      - 2
-      - 4
+      - 1
+      - 1
       color_role: emphasis
-      break_logic: unità di senso, sagoma irregolare intenzionale e peso visivo complessivo
+      break_logic: Conservare la parola dominante intera quando possibile. Può occupare una sola riga monumentale
+        purché resti nella sequenza di lettura. Ridurre la scala se la lunghezza della parola o la capienza non
+        permette aggetti e margini ottici sicuri.
+      numerical_note: Rapporti di progetto indicativi (non misure certificate delle prove), adattabili alla lunghezza
+        reale e alle metriche ottiche.
     Serif Italic Accent:
-      optional: true
-      default: false
-      status: Variante approvata visivamente in MR2, attiva su richiesta; la versione interamente sans-serif resta disponibile.
+      optional: false
+      default: true
+      status: Direzione contrappunto editoriale approvata il 29/11/2026, inclusa nella V1 locale 0.5.8; è la
+        firma predefinita di Modern Minimalism.
       selection: Scegliere una sola parola significativa della citazione, oppure usare quella indicata dall’utente.
-      occurrence: Una sola occorrenza, preferibilmente nell'estratto enfatizzato; non duplicare né spostare la parola.
-      treatment: Serif editoriale in corsivo autentico, con grazie riconoscibili; niente semplice inclinazione della sans-serif.
-      hierarchy: La sans-serif resta dominante nella frase unica. Accordare altezza ottica e peso della parola serif corsiva alle lettere vicine, preservando la continuità di lettura.
-      spacing: Spaziatura naturale, baseline ottica coerente e spazio per aggetti corsivi e punteggiatura; niente compressione o tracking arbitrario.
-      invariants: Conservare testo letterale, citazione unica, griglia a quattro colonne e contrasto netto. Nessun altro cambio di font decorativo.
-      production: Nel renderer usare un vero file serif italic e misurarne le metriche; i font attualmente inclusi non certificano la disponibilità del corsivo. La prova generativa non garantisce una famiglia esatta.
+      occurrence: Una sola parola significativa, esattamente nella sua posizione nella frase. Non duplicare, non
+        spostare semanticamente, non trasformare in titolo separato.
+      treatment: Serif display editoriale in corsivo autentico, con grazie riconoscibili, contrasto di tratti e
+        inclinazione organica; non semplice inclinazione della sans-serif, non lettering script o calligrafico.
+      hierarchy: La neo-grottesca regular/medium domina il testo corrente; l’unica parola serif italic è l’ancora
+        visiva monumentale grazie al contrasto di famiglia, scala e colore. Mantenere continuità di lettura e chiarezza.
+      spacing: 'Spaziatura naturale, baseline ottica coerente e margini per aggetti, discendenti, accenti e punteggiatura.
+        La parola dominante resta intera: ridurre il corpo prima di sacrificare margini o proporzioni.'
+      invariants: Citazione unica, parola letterale, griglia a quattro colonne, contrasto netto e spazio negativo.
+        Nessun altro cambio di font decorativo.
+      production: Per una correzione tipografica eventuale usare un vero file serif italic e misurarne le metriche;
+        i font del prototipo storico non certificano la disponibilità del corsivo e non sono inclusi nella skill.
+        La prova generativa non garantisce una famiglia esatta.
     Secondary:
       family_mode: serif_editoriale oppure sans_sobrio, scegliere una modalità coerente
       weight: regular
@@ -112,8 +134,8 @@ Design Style:
         target: 0
         max: 0
       color_role: secondary
-      note: Nei riferimenti il microtesto può essere troppo piccolo per il feed. In 4:5 aumentarne il corpo
-        o ridurne la quantità, senza simulare testo.
+      note: Nei riferimenti il microtesto può essere troppo piccolo per il feed. In 4:5 aumentarne il corpo o ridurne
+        la quantità, senza simulare testo.
     Optional Title:
       font_size_W:
       - 0.017
@@ -125,47 +147,49 @@ Design Style:
       - 0.17
       weight: medium fino a black, coerente con il bilanciamento del fondo pagina
       alignment: right
-    Production Font:
+    Historical Prototype Font:
       Family: Archivo
       Provider: Google Fonts
       Source File URL: https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/Archivo%5Bwdth%2Cwght%5D.ttf
       Specimen URL: https://fonts.google.com/specimen/Archivo
-      Local File: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/Archivo-VF.ttf
-      File Base: skill root
+      Historical Archive File: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/Archivo-VF.ttf
+      File Base: repository storico; file non incluso nella skill e non necessario per ImageGen
       SHA256: 0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053
       Version: '2.001'
-      Weight: 700
+      Weight: 500
       Variable Axes:
-        wght: 700
+        wght: 500
         wdth: 100
       License File: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/Archivo-OFL.txt
-      Requirement: Load the actual local file in a deterministic renderer and verify its hash and axes. A font
-        URL in an image-generation prompt alone does not guarantee application.
-    Production Secondary Font:
+      Requirement: Soltanto per una correzione deterministica richiesta, se si sceglie Archivo, procurarsi il file
+        con hash verificato e misurare gli assi. Archivo regular/medium è opzione per il raccordo. È documentato il
+        prototipo storico, non l’identificazione del font delle prove generative.
+    Historical Prototype Secondary Font:
       Family: Libre Caslon Text
       Provider: Google Fonts
       Source File URL: https://raw.githubusercontent.com/google/fonts/main/ofl/librecaslontext/LibreCaslonText%5Bwght%5D.ttf
       Specimen URL: https://fonts.google.com/specimen/Libre+Caslon+Text
-      Local File: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/LibreCaslonText-VF.ttf
-      File Base: skill root
+      Historical Archive File: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/LibreCaslonText-VF.ttf
+      File Base: repository storico; file non incluso nella skill e non necessario per ImageGen
       SHA256: c11809dbfd5445886293d89b32bfc2584075c80e77750cf1c284113e36b8b3f4
       Version: '2.000'
       Weight: 400
       Variable Axes:
         wght: 400
       License File: references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/LibreCaslonText-OFL.txt
-      Requirement: Load the actual local file in a deterministic renderer and verify its hash and axes. A font
-        URL in an image-generation prompt alone does not guarantee application.
+      Requirement: Font storico regular documentato per contenuto secondario; non è un font serif italic. Una correzione
+        dell’accento richiede un vero file display italic, disponibilità e metriche da verificare senza simulare
+        inclinazione.
     Attribution:
       Required: false
       Content: Nome fornito dall’utente o verificato nella fonte, conservato esattamente; nessun titolo o prefisso
         aggiunto.
-      Visual Priority: Secondaria, con corpo e peso minori rispetto alla citazione e all'estratto enfatizzato;
-        mantenere contrasto e leggibilità.
-      Style: Sans-serif sobria o registro secondario coerente con il profilo, con peso regolare; non adottare
-        l’enfasi del testo principale.
-      Placement: Modulo inferiore della griglia dopo il blocco della citazione, con spazio di separazione; nome allineato
-        a destra sull'asse della quarta colonna.
+      Visual Priority: Secondaria, con corpo e peso minori rispetto alla citazione e all'estratto enfatizzato; mantenere
+        contrasto e leggibilità.
+      Style: Sans-serif sobria o registro secondario coerente con il profilo, con peso regolare; non adottare l’enfasi
+        del testo principale.
+      Placement: Modulo inferiore della griglia dopo il blocco della citazione, con spazio di separazione; nome
+        allineato a destra sull'asse della quarta colonna.
       Absent: Omettere e ricomporre il layout, senza segnaposto o spazio vuoto riservato.
       font_size_W:
         min: 0.019
@@ -176,13 +200,13 @@ Design Style:
   Layout:
     units: frazioni della larghezza W e dell'altezza H dell'asset, non dello screenshot
     columns: 4
-    grid_usage: Griglia editoriale a quattro colonne come struttura di allineamenti e filetti. La citazione
-      resta un blocco unico; la griglia ordina il flusso e la sua enfasi interna.
+    grid_usage: Griglia editoriale implicita a quattro colonne per gli allineamenti e gli eventuali filetti. Connettere
+      un asse sinistro e, quando utile, una chiusa sfalsata su asse destro; seguire sempre la sintassi originale.
     equal_columns: true
     margin_x_W:
-      min: 0.036
+      min: 0.04
       target: 0.055
-      max: 0.075
+      max: 0.09
     margin_top_H:
       min: 0.02
       target: 0.045
@@ -197,8 +221,8 @@ Design Style:
       max: 0.035
     equation: column_width = (W - 2 * margin_x - 3 * gutter) / 4
     anchors:
-      left: inizio della prima colonna, asse del blocco unico di citazione
-      right: fine della quarta colonna, limite massimo e non obiettivo di ogni riga
+      left: Inizio della prima colonna, asse di apertura della frase e di buona parte del testo corrente
+      right: Asse destro per la chiusa e/o un filetto sfalsato, facoltativo; limite massimo per la tipografia
     spans:
       header_item: 1
       quote: 4
@@ -206,10 +230,10 @@ Design Style:
       footer_item: 1
       optional_number: ultime 2 colonne, allineato a destra
     vertical:
-      approach: Un solo blocco di testo in flusso. L'estratto enfatizzato resta nella posizione originale
-        della frase e mantiene un collegamento tipografico diretto con le parole vicine. Header e footer sono
-        facoltativi e si ricompongono quando mancano contenuti pertinenti; le finestre sono indicative, non
-        scatole da riempire.
+      approach: Un solo flusso di testo, con parola dominante in serif italic più grande nella sua posizione originale.
+        Il raccordo può riprendere su un asse secondario per creare tensione con lo spazio negativo; mantenere ordine
+        inequivocabile dall’alto al basso. Header, footer e filetti sono facoltativi, ricomposti in relazione al
+        testo e senza lasciare vuoti riservati.
       header_end_H:
       - 0.08
       - 0.16
@@ -222,25 +246,33 @@ Design Style:
       footer_start_H:
       - 0.8
       - 0.85
-      inline_emphasis: L'estratto può occupare una propria riga solo se il flusso conserva contiguità e
-        ordine di lettura; non spostarlo in un blocco separato.
-      conflict_resolution: "Applicare in ordine: testo fedele, assenza di collisioni, leggibilità dell'enfasi,
-        a capo sensati e finestre indicative. Non separare né duplicare l'estratto."
+      inline_emphasis: La parola dominante può essere un’intera riga in corsivo, senza cambiare la sintassi né separare
+        una seconda occorrenza. Non deve toccare margini, testo o filetti.
+      conflict_resolution: 'Applicare in ordine: testo fedele, assenza di collisioni, leggibilità dell''enfasi,
+        a capo sensati e finestre indicative. Non separare né duplicare l''estratto.'
     grid_required: true
     fixed_column_count: true
+    margin_note: Rispettare i margini ottici su tutti i glifi, soprattutto aggetti del corsivo, accenti e discendenti.
+      Non allargare la parola dominante oltre il margine o comprimerla per farla entrare.
   Graphic Elements:
     Rules:
       optional: true
+      count:
+      - 1
+      - 2
       thickness_W:
       - 0.0012
       - 0.0022
-      geometry: filetti orizzontali sottili, con estremi allineati alla griglia
-      header_variants:
-      - sotto_ogni_colonna
-      - sopra_due_moduli_da_due_colonne
-      footer_variants:
-      - intero_blocco
-      - due_moduli_da_due_colonne
+      geometry: Filetti orizzontali sottili, piatti e precisi, allineati agli assi della griglia; discreti rispetto
+        ai glifi.
+      placement: Nella pausa sopra il testo introduttivo, sull’asse sinistro, e/o sotto una chiusa sul secondo asse
+        destro. Se sono due, lunghezze diverse e posizioni sfalsate; estremi sulla griglia implicita.
+      color: Inchiostro della parola dominante o del testo corrente, con contrasto leggibile ma subordinato; nessun
+        colore aggiuntivo.
+      avoid: Nessuna cornice, riga verticale, doppia riga parallela a tutta larghezza, sottolineatura diretta di
+        parola, attraversamento/overprint o composizione chiusa.
+      if_unhelpful: Omettere uno o entrambi i filetti se la frase e le pause non ne traggono movimento; la firma
+        resta il contrappunto tipografico.
     Dots:
       optional: true
       diameter_W:
@@ -253,14 +285,13 @@ Design Style:
       - 0.25
       - 0.45
       alignment: partenza di una colonna, stesso ritmo nell'intera card
-      meaning: nessun significato originario dedotto; usare come segno seriale facoltativo
+      meaning: Retaggio degli esempi storici; non usarli di default né come sostituto dei filetti. Solo su richiesta
+        esplicita, senza significato inventato.
     Optional Elements:
-    - titolo editoriale discreto sopra l'apparato
-    - microtesti contestuali in alto e in basso
-    - filetti modulari
-    - gruppi di pallini
-    - numero di serie
-    - serif nei testi piccoli
+    - Uno o due filetti sottili sfalsati, quando servono al ritmo
+    - Titolo, microtesti contestuali e numero soltanto se autentici, richiesti o inerenti al contenuto; non necessari
+      per il contrappunto editoriale
+    - Nessun altro ornamento per default
   Imagery:
     Mode: Typography-only; letterforms provide the visual mass
     Presentation Border: Excluded from artwork; never reproduce the grey outer mockup border
@@ -272,40 +303,37 @@ Design Style:
     Distortion: None; retain natural letter proportions
   Rules:
   - La citazione compare una sola volta in un unico flusso di lettura.
-  - Scegliere un breve estratto continuo e significativo della citazione e distinguerlo nella sua stessa
-    occorrenza con colore diverso e corpo maggiore; non ripeterlo in un secondo blocco.
-  - Mantenere ordine, spaziatura naturale e collegamento visivo fra estratto e parole adiacenti; la variazione
-    di scala non deve spezzare o confondere la frase.
-  - Una stessa famiglia sans-serif lineare domina la frase; il solo estratto enfatizzato cambia scala e
-    colore. Nella variante Serif Italic Accent una sola parola può anche usare un serif corsivo autentico,
-    accordato otticamente alle lettere vicine.
-  - Nessun tracking arbitrario, giustificazione forzata o deformazione orizzontale dei glifi.
-  - Interlinea compatta ma leggibile, senza contatti accidentali fra lettere, accenti o discendenti.
-  - Griglia a quattro colonne, filetti sottili ed eventuale apparato minuto ordinano gli allineamenti; numeri
-    e pallini sono facoltativi.
-  - Fondo uniforme, senza texture, sfumature, fotografie o volume.
-  - Microtesti soltanto se pertinenti e disponibili o espressamente richiesti; niente biografie, dati o attribuzioni
-    inventati. La loro assenza richiede ricomposizione, non la riduzione a un solo blocco.
+  - Scegliere una sola parola significativa e letterale e conservarla nella sua posizione originale; forma l’ancora
+    monumentale in serif display corsivo autentico e inchiostro d’accento.
+  - Usare neo-grottesca regular/medium nel resto della frase, senza brusche variazioni di peso, corpo, famiglia
+    o colore dentro il raccordo.
+  - La scala può essere drammatica, ma il testo corrente deve rimanere leggibile e la parola dominante intera; preservare
+    ordine, spaziatura naturale, interlinea e margini ottici per grazie, accenti, discendenti e aggetti.
+  - Griglia a quattro colonne implicita e assi coordinati, con uno slittamento misurato della chiusa quando utile
+    e spazio negativo asimmetrico. Non giustificare ogni riga né deformare i glifi.
+  - Uno o due filetti orizzontali sottilissimi, facoltativi e sfalsati per ritmo, sottostanno al testo; niente cornice,
+    sottolineatura o linea sopra le lettere.
+  - Fondo uniforme, senza texture, sfumature, fotografie, volume o forme decorative.
+  - Microtesti, numeri e titoli solo se pertinenti e disponibili o richiesti; niente dati o attribuzioni inventati.
   Exclusions:
-  - deformare o comprimere singole righe per farle entrare
-  - giustificare ogni riga o scalarla a una larghezza identica
-  - usare virgolette giganti come decorazione
-  - centrare il blocco principale
-  - introdurre font display geometrici, calligrafici o decorativi
-  - riempire gli spazi con biografie, dati o attribuzioni inventati
-  - conservare un buco riservato a un elemento opzionale assente
+  - ripetere l’enfasi o estrapolarla in un secondo titolo
+  - deformare o comprimere righe o glifi, giustificare ogni riga a una larghezza identica
+  - simulare il vero corsivo inclinando la sans-serif; introdurre ulteriori cambi famiglia o lettering script
+  - tagliare la parola monumentale, accostarla al bordo o sovrapporla a testo o filetti
+  - cornici, righe parallele a tutta larghezza, linee verticali, sottolineature, overprint e geometrie decorative
+  - virgolette giganti, testo fittizio, numeri o attribuzioni aggiunti per riempire spazio
+  - centrare ogni blocco o riempire il margine con elementi decorativi gratuiti
   Content Contract:
     required:
     - quote
     emphasis:
       required: true
-      use: Enfasi tipografica interna alla citazione unica
-      selection: scegliere autonomamente un estratto continuo, significativo e letterale, oppure usare quello
-        indicato dall'utente
+      use: Una sola parola semantica in serif display corsivo, colore d’accento e corpo maggiore.
+      selection: Una sola parola significativa, o quella indicata dall’utente, senza alterarne la forma letterale.
       line_breaks: possono cambiare senza cambiare parole, accenti e punteggiatura
-      repetition: nessuna; l'estratto cambia colore e scala soltanto nella propria occorrenza originale
-      if_unusable: segnalare il conflitto con un vincolo esplicito o con la capienza; non duplicare l'estratto
-        e non alterare il testo
+      repetition: 'Nessuna: la parola cambia tipografia, colore e scala nella sua occorrenza originale.'
+      if_unusable: segnalare il conflitto con un vincolo esplicito o con la capienza; non duplicare l'estratto e
+        non alterare il testo
     author:
       required: false
       absent: omettere senza Anonimo, segnaposto o nomi ricavati dai riferimenti
@@ -319,73 +347,83 @@ Design Style:
       required: false
       absent: nessun segnaposto e nessuna riserva di spazio obbligatoria
   Adaptation Rules:
-    short_quote: Conservare la frase una sola volta e aumentare un estratto breve, continuo e significativo
-      nella sua occorrenza originale; il colore distinto lo mantiene visibile anche quando la scala cresce poco.
-    long_quote: Ridistribuire gli a capo e ridurre uniformemente il corpo della frase, conservando l'estratto
-      più grande e cromaticamente distinto. Se fedeltà, assenza di collisioni e gerarchia non possono convivere,
-      segnalare il conflitto senza duplicare o eliminare silenziosamente l'enfasi.
-    long_word: provare altri a capo, poi un corpo minore per tutto il blocco; mai deformare la parola
+    short_quote: Conservare la frase unica, con parola dominante monumentale in serif italic, raccordo regular/medium
+      e una chiusa eventualmente spostata su un secondo asse; lasciare spazio negativo asimmetrico.
+    long_quote: Suddividere il raccordo su più righe leggibili conservando la parola dominante intera, in serif
+      italic e inchiostro d’accento; ridurre la scala prima di violare margini o comprimere lettere. Omettere i
+      filetti se lo spazio non basta.
+    long_word: Provare altri a capo e ridurre il corpo dell’accento; se necessario ricomporre il rapporto di scala
+      e verificare i margini ottici. Mai deformare o spezzare inutilmente la parola.
     missing_microtext: togliere le relative righe e ridurre la fascia editoriale
     missing_number: riequilibrare il fondo pagina con spazio o moduli esistenti
     missing_dots: non sostituirli con altri ornamenti
+    missing_rules: Omettere i filetti e ricomporre il ritmo intorno al contrappunto tipografico, senza sostituti
+      ornamentali.
   Validation:
     hard_checks:
-    - Frase completa identica al contenuto approvato.
-    - Estratto letterale e continuo presente una sola volta, nella posizione originale dentro la frase, senza
-      duplicazione in un secondo blocco.
+    - Frase completa identica al contenuto approvato, inclusi accenti, maiuscole e punteggiatura.
+    - Una sola parola significativa in serif display corsivo, più grande e di colore distinto, nella propria occorrenza
+      originale.
     - Nessuna attribuzione, numero o testo spurio.
-    - Nessun taglio, stiramento o collisione delle lettere.
-    - Rapporto reale del file misurato, con scostamenti dichiarati.
+    - Nessun taglio, stiramento o collisione delle lettere; margini ottici sicuri per l’accento dominante.
+    - Rapporto reale del file misurato, con eventuali scostamenti dichiarati.
     visual_checks:
-    - Una sola frase completa con una sola sequenza di lettura.
-    - Estratto riconoscibile nella sua posizione originale attraverso colore e dimensione, senza duplicazione;
-      il testo circostante rimane collegato e leggibile.
-    - Sans-serif dominante e corpo uniforme nel testo corrente; solo l’accento serif italic facoltativo può
-      cambiare famiglia in una singola occorrenza, con scala ottica coerente. Griglia e filetti condividono gli allineamenti.
-    - Nessun obbligo di portare tutte le righe al bordo destro.
-    - Microtesti leggibili a dimensione finale oppure ridotti o rimossi.
-    - Numero e pallini non indispensabili alla riconoscibilità.
+    - Una sola frase completa e una sequenza di lettura inequivocabile.
+    - La neo-grottesca regular/medium mantiene il raccordo semplice e leggibile; contrasto tipografico, cromatico
+      e di scala dell’unico accento serif italic immediato.
+    - Griglia implicita, spazio negativo asimmetrico e scarto intenzionale degli assi senza disperdere il testo.
+    - Verificare la leggibilità in scala feed e margini laterali dell’accento, anche in frasi lunghe.
+    - Gli eventuali filetti sottili, distinti per lunghezza e sfalsati, scandiscono le pause senza formare una cornice
+      né toccare glifi; se inutili, ometterli.
+    - Nessun obbligo di filetti, numeri, pallini o microtesti per riconoscere lo stile.
     minimum_followup_tests:
-    - frase molto breve
-    - parola italiana lunga con accenti
-    - frase di circa trenta parole
-    - altra palette con ruoli di luminanza conservati
-    - assenza completa di numero e pallini
+    - Frase breve, media, circa trenta parole
+    - Parola italiana lunga con accenti e discendenti
+    - Palette alternative con contrasto conservato
+    - Variazione senza filetti e con uno/due filetti sfalsati
+    - Verificare attribuzioni fornite e altri formati
+    - Leggibilità su dispositivo reale da verificare
   Reproducibility:
     generative: coerenza di linguaggio da verificare, non identità geometrica
-    deterministic: Richiede un impaginatore, il file del font fissato per versione, le metriche, gli a capo
-      approvati e un motore di rendering stabile.
+    deterministic: Richiede un impaginatore, il file del font fissato per versione, le metriche, gli a capo approvati
+      e un motore di rendering stabile.
     numerical_values: intervalli operativi derivati da stime visive, non misure del file sorgente
   Known Uncertainties:
-  - font originale e sua versione esatta
-  - valori originali di corpo, tracking, interlinea e margini
-  - significato originario dei gruppi di pallini
+  - Famiglia esatta dei font generati e metriche tipografiche non certificate
+  - 'Rapporti di scala e margini originali stimati a vista: da verificare su singole composizioni'
+  - Non è stata verificata la disponibilità di un vero file serif display italic nel prototipo deterministicamente
+    impaginato
+  - Non è dimostrata geometricamente l’identità fra originali e modifiche ImageGen
   User Overrides:
     Palette: Replace colors freely while retaining readable luminance roles.
     Number: Optional; omission must not leave a placeholder.
     Dots: Optional; omission requires no substitute ornament.
     Supporting Text: Optional, meaningful and available; never simulate microtext.
     Font: A supplied font takes precedence. Recheck fit, hierarchy and line breaks using its real metrics.
-    Serif Italic Accent: Attivare soltanto su richiesta o per una variante dichiarata, selezionando una parola significativa e una sola occorrenza.
+    Serif Italic Accent: Predefinito e distintivo; selezionare una sola parola semantica. Se l’utente chiede esplicitamente
+      tutto sans-serif, trattare come alternativa dichiarata, non direzione principale.
+    Rules: Facoltativi; sceglierne uno o due se aiutano le pause e l’asimmetria, oppure ometterli. Mai cornici o
+      linee sopra i caratteri.
   Production:
     Preferred Mode: hybrid
-    Reason: ImageGen genera la card completa con frase e un estratto ingrandito nella stessa occorrenza,
-      usando la griglia editoriale. Se occorre correggere il testo, l’impaginazione con Archivo locale può
-      offrire metriche e allineamenti controllabili senza ricostruire da zero il disegno. L'enfasi interna resta
-      il nucleo predefinito.
-    Content Adaptation: Adattare gli a capo e il corpo della frase per conservare l'estratto ingrandito nella
-      sua occorrenza originale. Numeri, pallini e microtesti possono mancare. Se un vincolo esplicito o la
-      capienza impedisce un'enfasi interna leggibile, dichiarare il conflitto senza duplicare il segmento; se il
-      file Archivo manca, dichiarare il sostituto e rimisurare.
-    Required Capabilities: ImageGen per la composizione completa. Per un'eventuale correzione tipografica,
-      caricare il font locale e verificarne hash e assi; comporre su griglia relativa, mantenere i corpi
-      uniformi per blocco e misurare glifi e collisioni. La variante serif italic corretta con un renderer
-      richiede un file corsivo autentico e composizione di run misti sulla stessa baseline.
-    Current Prototype: Il prototipo ha testo con file font reale, box, allineamento e fit uniforme, ma non
-      interpreta il profilo né valida automaticamente l'estratto inline, le dimensioni miste o il contrasto.
-    Validation Status: Nucleo originale ripristinato dopo il confronto con i primi due esempi e il backup precedente
-      alla rinomina. La precedente versione a due blocchi aveva ottenuto un'accettazione visiva su una frase
-      breve; questa gerarchia è stata sostituita con enfasi inline dopo il nuovo feedback e non è ancora stata
-      verificata in una nuova immagine. M1–M4 e ML1/ML2 usavano il profilo generalizzato precedente. La gerarchia
-      dell'attribuzione è stata verificata nei prompt con e senza nome; non ancora in una nuova immagine.
-  Version: 0.1.4
+    Reason: ImageGen genera per intero la composizione con contrappunto serif italic e filetti facoltativi. Una
+      correzione tipografica eventuale richiede font reali e non può sostituire la generazione dell’artwork finale.
+    Content Adaptation: Adattare gli a capo e i corpi per preservare ordine, parola dominante, margini ottici e
+      leggibilità; omettere i filetti se il contenuto non ne beneficia. Non duplicare né alterare la citazione.
+    Required Capabilities: ImageGen per l’intera quote card. Per correzioni eventuali, neo-grottesca e vero serif
+      display italic con file e assi/metriche verificati; il prototipo storico non certifica la disponibilità del
+      serif italic.
+    Current Prototype: Il prototipo storico nel repository di sviluppo compone testo con file font reale e fit
+      uniforme, ma non implementa ancora automaticamente il nuovo contrappunto di famiglia/scala o i filetti.
+      Non è incluso né richiesto per la generazione. Font e geometrie delle immagini generate non sono identità
+      certificate.
+    Validation Status: 'Profilo approvato e incluso nella selezione V1 locale 0.5.8 il 29/11/2026. Tre nuove generazioni indipendenti del contrappunto
+      editoriale senza filetti e tre modifiche ImageGen corrispondenti con due filetti sfalsati hanno citazioni
+      esatte alla verifica visiva. A/B/C: frase breve, media e lunga; l’accento resta riconoscibile e unico. Margini
+      laterali talvolta stretti: da controllare in nuova composizione e su telefono reale. La geometria delle modifiche
+      non è certificata identica. L’inclusione nella V1 locale non equivale alla pubblicazione del sito.'
+  Version: 0.1.5
+  Study Evidence:
+    Notes: note-studio-2026-11-29.md
+    Status: Note di studio incluse; gli originali, i confronti e il prototipo storico restano nell’archivio locale
+      di sviluppo e non sono dipendenze del pacchetto.

@@ -1,0 +1,62 @@
+Design Style:
+  Name: Raster Chorus
+  Concept: >
+    Da lontano si legge una frase in grandi lettere chiare. Da vicino ogni
+    asta si scompone in file di punti, losanghe e trattini. Due impronte del
+    carattere, retinate secondo angoli diversi e leggermente fuori registro,
+    si addensano in alcuni punti e vibrano lungo i bordi.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto tipografico a pieno formato.
+  Mood: [Ritmico, Ottico, Incisivo]
+  Color Palette:
+    Ground: '#201F1D'
+    Screens: '#F6F3E8'
+    Accent: '#FFE959'
+    Roles: >
+      Il carbone affiora fra i microsegni avorio. L'intera citazione usa un
+      unico inchiostro per parole, segni di punteggiatura, entrambe le impronte
+      ed eventuali echi. Il giallo è un accento facoltativo riservato all'autore
+      o al link. In loro assenza usare soltanto fondo e inchiostro della frase.
+    Adaptation: Con una palette personale conservare questi ruoli e il contrasto fra testo e fondo.
+  Typography:
+    Quote: >
+      Grotesk massiccia e proporzionale, con ampie controforme. Costruire aste
+      e curve con microsegni netti a intervalli regolari. Conservare le forme
+      distintive di minuscole, accenti e punteggiatura, oltre agli spazi
+      naturali fra le parole. Gli a capo seguono il senso della frase.
+    Attribution: >
+      Facoltativa, solo se fornita o verificata. Sans piena, più piccola e
+      leggera della citazione, su fondo libero e allineata a destra.
+    Link: >
+      Solo se fornito o richiesto. Usare l'indirizzo esatto fornito o verificato,
+      composto in sans piena di corpo piccolo e leggibile, distinto da frase e autore.
+  Layout:
+    Hierarchy: >
+      Almeno una lettura integrale e continua occupa il primo piano. Conservare
+      spazi scuri fra parole e righe. Se sono presenti autore o link, ricavare
+      per ciascuno uno spazio libero e subordinato alla citazione.
+    Scale: >
+      Tarare insieme passo del retino e spessore delle aste. A grandezza
+      normale si devono distinguere i microsegni; nella miniatura i loro
+      addensamenti devono restituire le lettere. Per testi lunghi, ridurre
+      per primi gli echi e riallocare l'area alla lettura completa.
+  Elements:
+    Screens: >
+      Nella prima impronta i segni seguono file nette. Nella seconda impronta
+      lo stesso inchiostro forma file inclinate diversamente. Uno scarto di
+      poche celle produce incroci e brevi scie presso un'asta o un terminale.
+      La trama cambia con la
+      geometria del glifo; gli spazi fra le lettere conservano il carbone.
+  Effects:
+    Print: La variazione ottica dipende soltanto dalla densità e dall'angolo dei microsegni.
+    Surface: Stampa piatta con fondo uniforme, priva di bagliori, ombre e sfocatura.
+  Rules:
+    - Conservare parole, ordine, maiuscole, minuscole, accenti e punteggiatura della citazione.
+    - Tenere aperte le controforme e contenere lo slittamento per evitare lettere o parole apparenti in più.
+    - Riservare gli eventuali frammenti ripetuti ai bordi della composizione a campo continuo.
+    - Usare il testo fornito; evitare date, loghi, sigle, titoli e microtesti di contorno inventati.
+  Production:
+    Preferred Mode: generative
+    Method: Generare con ImageGen l'intera card, compresi i glifi retinati e l'eventuale registro pieno.
+Composition Library: composizioni.yaml

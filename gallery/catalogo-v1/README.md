@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-I sorgenti del catalogo pubblico includono l'interfaccia Indice svizzero, i dati della skill 0.5.5 e le anteprime approvate. Il catalogo mostra 103 stili in 11 categorie.
+I sorgenti locali del catalogo pubblico includono l'interfaccia Indice svizzero, i dati della skill 0.5.8 e le anteprime approvate. La build locale mostra 111 stili in 11 categorie; la pubblicazione Sites non è ancora aggiornata.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
@@ -31,3 +31,17 @@ Il 20 novembre 2026 Sites ha pubblicato la versione 7 del catalogo pubblico. [Ri
 ## Glitch Editorial · 0.5.5
 
 Il 20 novembre 2026 Sites ha pubblicato la versione 8. La scheda di Glitch Editorial descrive gli strappi orizzontali, il rumore e i canali di colore disallineati. Il catalogo comprende 103 stili in 11 categorie. [Ricevuta della pubblicazione](pubblicazione-v8.json)
+
+## Sorgenti locali 0.5.7 · 29 novembre 2026
+
+La selezione locale sale a 107 stili: Neo Brutalism, Type & Line, Filament Collage e Art Journal entrano nella release. I 103 asset precedenti sono invariati. Le quattro nuove anteprime JPEG (800 × 1000 px) derivano dai PNG generativi nativi del [test comparativo](../../outputs/studio-candidati-2026-11-29/README.md), prova B per Neo Brutalism, Type & Line e Filament Collage; prova A per Art Journal. Provenienza, dimensioni e SHA-256 di ciascun PNG nativo e del suo JPEG sono registrati nel manifesto.
+
+Questa è una preparazione locale. Il catalogo pubblico resta alla versione Sites 8 fino a un'eventuale pubblicazione autorizzata.
+
+## Sorgenti locali 0.5.8 · 29 novembre 2026
+
+La selezione locale sale da 107 a 111 stili: Modern Minimalism, Editorial Matrix, ASCII Metamorphosis e Code Veil entrano nella V1. Le anteprime scelte corrispondono agli esempi principali del catalogo esteso (rispettivamente prove B, B, B, A-r2); i PNG nativi, le dimensioni e gli SHA-256 dei PNG e delle anteprime JPEG sono registrati nel manifesto. ASCII Editorial torna alla tipografia storica monospace robusta: l’anteprima precedente alla revisione Serif Display è ripristinata byte per byte; le prove serif restano archiviate nello studio. Gli altri 106 asset e le relative schede restano invariati.
+
+Preparazione locale soltanto: i dati pubblicati su Sites restano alla versione 8 fino al completamento della procedura di pubblicazione autorizzata.
+
+La pubblicazione Sites versione 9 risulta riuscita al controllo del 29 novembre 2026; la selezione 0.5.8 non è stata ancora pubblicata.

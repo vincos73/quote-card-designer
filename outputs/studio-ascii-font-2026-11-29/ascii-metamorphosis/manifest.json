@@ -1,0 +1,70 @@
+{
+  "style": "ascii-metamorphosis",
+  "date": "2026-11-29",
+  "method": "three independent ImageGen generations; exact prompts",
+  "recommended": "serif-display",
+  "alternative": "tech-mono",
+  "note": "Bitmap is readable and distinct, but blue headline may compete with the reconstructed figure; serif creates the strongest dialog between analog and digital, Tech Mono is coherent and robust. Font identity is visual, not measured or asserted as a specific typeface.",
+  "examples": [
+    {
+      "style": "ascii-metamorphosis",
+      "style_name": "ASCII Metamorphosis",
+      "font": "bitmap",
+      "font_name": "Bitmap Display",
+      "quote": "La curiosità apre varchi.",
+      "prompt": "Genera UNA quote card editoriale originale verticale 4:5, grafica piatta a piena pagina, non mockup. Unico testo da stampare, esattamente una volta: «La curiosità apre varchi.». Caporali delimitatori NON stampati. Nessun autore, firma, logo, etichetta, numero, metadato o microtesto inventato. Direzione ASCII Metamorphosis: Una sola grande figura architettonica originale: un arco di pietra/portale in prospettiva, che passa da fotografia/incisione xerografica nera materica a una ricostruzione selettiva della STESSA forma con microcaratteri ASCII blu cobalto. Mantieni profilo, prospettiva, luce e contorno attraverso il confine. In una porzione l'immagine analogica è effettiva e a toni continui o inchiostro, nell'altra scompare e viene ricostruita da segni monospaziati stampabili (punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola) a righe coerenti, con occupazione variabile. Niente overlay di glifi, la parte digitale sostituisce veramente la parte analogica. Fondo carta avorio, nero/grigio e blu cobalto.. Mantieni il portale come soggetto e la figura grande nella metà inferiore, con campo quieto superiore dove comporre la frase su due righe naturali. Registro tipografico sperimentale Bitmap Display: La citazione usa una vera tipografia display a matrice di pixel quadrati, nitida, modulare, con una costruzione coerente e naturale per ogni glifo (stile digitale bitmap, non applicare una pixelatura distruttiva dopo l'impaginazione). Lettere leggibili e proporzionate, controforme aperte; accento grave di curiosità inequivocabile, punto visibile, spazi naturali fra parole. Corpo grande; evitare forme tanto sottili o distorte da confondere le lettere con i microglifi della figura. La citazione deve essere il primo livello leggibile, con margine ottico laterale e spaziatura naturale. Mai deformare i glifi per farli entrare: adatta corpo, a capo, zona del soggetto. No codice semantico, falsa interfaccia, barcode, neon, 3D, pseudo testo o altre scritte. Il font della citazione deve avere personalità grafica, senza copiare i caratteri o le composizioni dei manifesti di riferimento.",
+      "file": "bitmap.png",
+      "native_path": "/Users/vincos/Quote-Card-Designer/generated_images/exec-1b37fd20-21ee-4bc0-9304-6ab2c0c4311d.png",
+      "sha256": "111822beee0f8068cd53ee1ef86d9e97c77ad55f8478cc249168ae7e5a6f49fb",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "copy_byte_identical": true,
+      "quote_visual_check": "exactly once, exact wording and accents; no attribution or extra text",
+      "glyph_proportions_check": "visual, no evident distortion; no metric certification",
+      "ascii_transition_check": "analog/digital portions of same figure with subject continuity; generated raster, not editable ASCII text",
+      "observation": "Citazione esatta, grave e punto leggibili; matrice di pixel quadrati coerente e robusta, baseline regolari, spazi tra parole naturali. Tipografia cobalto invece che nera, ma si integra col registro digitale. Arco fotografico materico a sinistra e ricostruzione effettiva a destra con glifi blu distinguibili e densità variabile; continuità del profilo molto buona."
+    },
+    {
+      "style": "ascii-metamorphosis",
+      "style_name": "ASCII Metamorphosis",
+      "font": "tech-mono",
+      "font_name": "Tech Mono",
+      "quote": "La curiosità apre varchi.",
+      "prompt": "Genera UNA quote card editoriale originale verticale 4:5, grafica piatta a piena pagina, non mockup. Unico testo da stampare, esattamente una volta: «La curiosità apre varchi.». Caporali delimitatori NON stampati. Nessun autore, firma, logo, etichetta, numero, metadato o microtesto inventato. Direzione ASCII Metamorphosis: Una sola grande figura architettonica originale: un arco di pietra/portale in prospettiva, che passa da fotografia/incisione xerografica nera materica a una ricostruzione selettiva della STESSA forma con microcaratteri ASCII blu cobalto. Mantieni profilo, prospettiva, luce e contorno attraverso il confine. In una porzione l'immagine analogica è effettiva e a toni continui o inchiostro, nell'altra scompare e viene ricostruita da segni monospaziati stampabili (punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola) a righe coerenti, con occupazione variabile. Niente overlay di glifi, la parte digitale sostituisce veramente la parte analogica. Fondo carta avorio, nero/grigio e blu cobalto.. Mantieni il portale come soggetto e la figura grande nella metà inferiore, con campo quieto superiore dove comporre la frase su due righe naturali. Registro tipografico sperimentale Tech Mono: Citazione in originale font monospazio display tecnico squadrato, caratteri larghi abbastanza e pieni, terminali angolati e controforme nitide, peso medio-bold, simile a lettering progettato per sistemi digitali industriali; non il consueto carattere da macchina per scrivere sottile. Forma naturale di ciascun glifo e accento grave chiaro; nessuna compressione, allungamento o deformazione. La citazione deve essere il primo livello leggibile, con margine ottico laterale e spaziatura naturale. Mai deformare i glifi per farli entrare: adatta corpo, a capo, zona del soggetto. No codice semantico, falsa interfaccia, barcode, neon, 3D, pseudo testo o altre scritte. Il font della citazione deve avere personalità grafica, senza copiare i caratteri o le composizioni dei manifesti di riferimento.",
+      "file": "tech-mono.png",
+      "native_path": "/Users/vincos/Quote-Card-Designer/generated_images/exec-a18173c8-eaf4-474a-a2c7-79fba02ff14f.png",
+      "sha256": "14c3e8d4cf1283d4d53807f9dc9f073c7088e902025a146f22c96b13e243531a",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "copy_byte_identical": true,
+      "quote_visual_check": "exactly once, exact wording and accents; no attribution or extra text",
+      "glyph_proportions_check": "visual, no evident distortion; no metric certification",
+      "ascii_transition_check": "analog/digital portions of same figure with subject continuity; generated raster, not editable ASCII text",
+      "observation": "Citazione esatta in due righe, grave/punto nitidi; carattere squadrato tecnico nero con terminali angolati e forme piene; spazi naturali e nessuna deformazione evidente, monospaziatura effettiva non certificabile visivamente. Contrasto ben calibrato con il cobalto dei microglifi. Portale analogico e digitale continuano prospettiva, corpo e pavimento, non una semplice sovrimpressione."
+    },
+    {
+      "style": "ascii-metamorphosis",
+      "style_name": "ASCII Metamorphosis",
+      "font": "serif-display",
+      "font_name": "Serif Display",
+      "quote": "La curiosità apre varchi.",
+      "prompt": "Genera UNA quote card editoriale originale verticale 4:5, grafica piatta a piena pagina, non mockup. Unico testo da stampare, esattamente una volta: «La curiosità apre varchi.». Caporali delimitatori NON stampati. Nessun autore, firma, logo, etichetta, numero, metadato o microtesto inventato. Direzione ASCII Metamorphosis: Una sola grande figura architettonica originale: un arco di pietra/portale in prospettiva, che passa da fotografia/incisione xerografica nera materica a una ricostruzione selettiva della STESSA forma con microcaratteri ASCII blu cobalto. Mantieni profilo, prospettiva, luce e contorno attraverso il confine. In una porzione l'immagine analogica è effettiva e a toni continui o inchiostro, nell'altra scompare e viene ricostruita da segni monospaziati stampabili (punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola) a righe coerenti, con occupazione variabile. Niente overlay di glifi, la parte digitale sostituisce veramente la parte analogica. Fondo carta avorio, nero/grigio e blu cobalto.. Mantieni il portale come soggetto e la figura grande nella metà inferiore, con campo quieto superiore dove comporre la frase su due righe naturali. Registro tipografico sperimentale Serif Display: Citazione in autentico serif display editoriale ad alto contrasto, molto espressivo e scultoreo, grazie acute e forme organiche contemporanee, robusto, leggibile ed elegante senza calligrafia o fronzoli. Un contrasto intenzionale fra la tipografia umanistica e la materia computazionale dell'immagine. Mantieni le minuscole, accenti e punteggiatura; niente proporzioni stravolte, lettere stirate, legature arbitrarie o tracking anomalo. La citazione deve essere il primo livello leggibile, con margine ottico laterale e spaziatura naturale. Mai deformare i glifi per farli entrare: adatta corpo, a capo, zona del soggetto. No codice semantico, falsa interfaccia, barcode, neon, 3D, pseudo testo o altre scritte. Il font della citazione deve avere personalità grafica, senza copiare i caratteri o le composizioni dei manifesti di riferimento.",
+      "file": "serif-display.png",
+      "native_path": "/Users/vincos/Quote-Card-Designer/generated_images/exec-fffe96a6-dde0-4639-b394-9c18861d3440.png",
+      "sha256": "4ca9ac126c30c94e7b026f1c944f27a5d2ab21ec20528e34ec54fdd65280950f",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "copy_byte_identical": true,
+      "quote_visual_check": "exactly once, exact wording and accents; no attribution or extra text",
+      "glyph_proportions_check": "visual, no evident distortion; no metric certification",
+      "ascii_transition_check": "analog/digital portions of same figure with subject continuity; generated raster, not editable ASCII text",
+      "observation": "Citazione esatta, grave e punto ben distinti, vero contrasto di spessore e grazie scultoree. Kerning molto compatto in alcune coppie, ma nessuna deformazione manifesta o perdita di riconoscibilità. L'umanistico dialoga con il corpus computazionale e produce il contrasto più caratterizzante. Portale fotografico che si dissolve in una vera ricostruzione di glifi blu, continuità coerente; sottile sovrapposizione solo nella soglia di transizione."
+    }
+  ]
+}

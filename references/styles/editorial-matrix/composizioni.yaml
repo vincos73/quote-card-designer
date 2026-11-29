@@ -1,0 +1,75 @@
+Composition Library:
+  Style Name: Editorial Matrix
+  Selection:
+    Basis: >
+      Scegliere una relazione dominante in base ai gruppi consecutivi di
+      senso e alla lunghezza della frase. Mantenere sempre la matrice
+      irregolare visibile, un modulo fotografico originale in bicromia e
+      uno o due contrappunti non verbali pertinenti. Portare nel prompt una
+      sola struttura scelta. La forma delle celle si adatta alla frase,
+      non viceversa: conservare glifi naturali, spazi e margini ottici.
+    Variation: >
+      Cambiare i rapporti fra assi, gruppi tipografici, vuoti e fotografia
+      secondo il contenuto e il formato. Non limitare le variazioni al
+      colore o riprodurre i moduli di un esempio in modo sistematico.
+  Families:
+    - id: staggered-diptych
+      Name: Dittico sfalsato
+      Use When: Una frase breve o una coppia di gruppi distinti consente un dialogo a grande scala.
+      Structure: >
+        Collocare l'apertura e la chiusa come due masse consecutive
+        su assi sfalsati e di altezza diversa; un modulo fotografico
+        rettangolare sul margine del loro intervallo crea il contrappunto.
+        Filetti sottili e un segno significativo condividono gli
+        allineamenti, lasciando una o più celle apertamente vuote.
+      Text Adaptation: >
+        Lasciare margini anche alle parole monumentali, ripensare gli a capo
+        e i moduli prima di ridurre proporzionalmente la scala dell'intero
+        registro. Non allargare, stringere o alterare glifi o spaziatura
+        per far coincidere le righe o trasformarle in rettangoli pieni.
+        La lettura deve proseguire senza ripetizioni o inversioni.
+      Format Adaptation: >
+        Nel verticale sviluppare i due gruppi lungo una chiara discesa;
+        nel quadrato o nel largo ricomporre il dittico su assi compatibili
+        con la lettura naturale, ridistribuendo il modulo fotografico.
+    - id: lateral-counterpoint
+      Name: Controcampo laterale
+      Use When: La frase possiede una svolta o una conclusione distinta che può essere enfatizzata.
+      Structure: >
+        Inserire un gruppo iniziale in una cella ampia e un modulo
+        fotografico laterale su un asse condiviso. La chiusa prosegue più
+        in basso con uno scarto intenzionale, un eventuale accento cromatico
+        e uno o due brevi segni non verbali legati allo stesso significato.
+        Le linee di costruzione definiscono intervalli di misure differenti,
+        senza chiuderli in riquadri ripetitivi.
+      Text Adaptation: >
+        Distribuire le clausole e gli a capo senza anteporre l'enfasi
+        alla sintassi. Liberare spazio restringendo o ritagliando meglio
+        la foto, modificare le celle e, solo dopo, ridurre proporzionalmente
+        il gruppo. Nessun tracking artificiale, nessun glifo deformato.
+      Format Adaptation: >
+        In un formato stretto la foto può passare a un modulo inferiore,
+        mantenendo un bordo con il testo; in un formato largo regolare
+        ampiezza delle celle laterali e scarto della chiusa senza perdere
+        la disuguaglianza degli intervalli.
+    - id: extended-editorial-sequence
+      Name: Sequenza editoriale lunga
+      Use When: Una frase lunga richiede più di un campo di lettura e una gerarchia precisa.
+      Structure: >
+        Organizzare due o più gruppi consecutivi su assi e fasce
+        irregolari; lasciare ampio il campo tipografico. Un riquadro
+        fotografico più compatto, laterale o inferiore, resta un modulo
+        strutturale riconoscibile. Una parola o una clausola può ricevere
+        un accento cromatico motivato, senza obbligare ogni riga a una
+        scala differente. I segni minori e i filetti sono radi.
+      Text Adaptation: >
+        Aumentare la superficie utile e accorciare i gruppi con a capo
+        naturali; ridurre la foto o semplificare la struttura quando
+        necessario. Preferire un corpo proporzionale coerente e
+        leggibile a una forma monumentale forzata. Parole, glifi,
+        spazi, accenti e punteggiatura devono rimanere integralmente
+        leggibili in una sequenza univoca.
+      Format Adaptation: >
+        Ripartire gli intervalli in modo che le righe abbiano lunghezze
+        ragionevoli; ridimensionare insieme la foto e i gruppi, senza
+        trasporre o ritagliare la griglia del 4:5.

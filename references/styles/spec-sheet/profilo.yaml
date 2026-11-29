@@ -1,0 +1,69 @@
+Design Style:
+  Name: Spec Sheet
+  Concept: >
+    Una tavola tecnica editoriale tratta l'immagine suggerita dalla frase
+    come un oggetto da osservare a due scale. La vista intera mostra un
+    gesto o una struttura. Il dettaglio ingrandito ne rivela un indizio,
+    come i fili ancora tesi in uno strappo o la tacca di un pezzo girato.
+    Il titolo si allinea al bordo del campione o al passo dei pezzi.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto su fondo chiaro, con ampi intervalli di carta libera.
+  Mood: [Analitico, Curioso, Editoriale]
+  Color Palette:
+    Base: Fondo chiaro e uniforme, inchiostro scuro ad alto contrasto per tutta la frase.
+    Accent: >
+      Scegliere una tinta netta in base al tono del testo o alla palette
+      richiesta. Riprenderla nel disegno e nel suo campione. Un tono più
+      tenue dello stesso colore può far arretrare una griglia. Nella scrittura
+      riservare l'eventuale accento all'autore o al link.
+  Typography:
+    Quote: >
+      Sans dal disegno ampio, con curve tese e controforme aperte. Trattare
+      la frase come un titolo da manifesto, con a capo secondo il senso,
+      spazi naturali e una linea di lettura immediata. Il cambio di corpo
+      tra due gruppi di parole può sottolineare una pausa della frase.
+    Attribution: >
+      Se è disponibile un autore o un link, collocarlo in corpo minore,
+      allineato a destra a un margine della griglia. Un taglio monospaziato
+      può richiamare le annotazioni di una tavola tecnica.
+  Layout:
+    Grid: >
+      Impaginare su colonne con margini comuni. Far occupare al titolo e
+      al disegno gruppi di colonne diversi. Il campione si appoggia a un
+      asse già usato. Lasciare visibilmente aperta una parte della pagina.
+    Scale: >
+      A distanza si leggono la frase e il profilo del disegno. Da vicino
+      emergono la parentela con il campione e i segni che ne indicano il taglio.
+  Elements:
+    Subject: >
+      Ricavare dalla frase un gesto, un intervallo o una forma osservabile.
+      Tradurlo in un disegno piano. Un'onda può mostrare un suono, una
+      deviazione può interrompere una trama di curve, una sezione può
+      rivelare l'interno di un oggetto. Scegliere il soggetto di volta in volta.
+    Detail: >
+      Riprendere una parte precisa del disegno ingrandendola o ritagliandola.
+      Conservare un indizio visibile in entrambe le viste, come un picco
+      irregolare, un cambio di direzione o un'alternanza fra pieni e vuoti.
+      Dare al dettaglio lo spazio necessario per leggerlo. Se rivela una
+      struttura minuta, può diventare una fascia larga quanto il foglio.
+    Margins: >
+      Punti regolari, una breve banda tratteggiata o un quadrato pieno
+      possono individuare un asse, un bordo del ritaglio o il punto
+      ingrandito. Raggruppare i segni attorno alla relazione che spiegano.
+  Effects:
+    Surface: >
+      Campiture piatte con contorni nitidi. Differenziare il segno del
+      soggetto dalle righe di costruzione con spessore e contrasto. Una
+      griglia visibile può terminare esattamente al bordo di un modulo.
+      Per un materiale fisico si può usare un'immagine ravvicinata in
+      monocromia. Confinarne la trama al campione e al suo ingrandimento.
+  Rules:
+    - Conservare testo, ordine, maiuscole, minuscole, accenti e punteggiatura forniti.
+    - Usare solo testi, attribuzioni, dati e marchi effettivamente forniti o verificati. Omettere sigle tecniche, numerazioni e didascalie di riempimento.
+    - Controllare a larghezza telefono che gli a capo si leggano in sequenza e che il campione sia riconducibile al suo disegno.
+    - In una sequenza che descrive un cambiamento, verificare che il cambiamento sia visibile anche dalla sola sagoma.
+  Production:
+    Preferred Mode: generative
+    Method: Generare con ImageGen l'intera card, compresi tipografia, disegno e campione.
+Composition Library: composizioni.yaml

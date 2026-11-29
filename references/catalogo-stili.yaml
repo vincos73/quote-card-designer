@@ -40,7 +40,7 @@ families:
 release_selection:
   status: selected
   selected_by: user
-  date: '2026-10-29'
+  date: '2026-11-29'
   styles:
   - neon-collage
   - digital-blueprint
@@ -145,7 +145,15 @@ release_selection:
   - eco-print
   - oneline
   - notebook-sketch
-  catalog_version: 0.5.6
+  - neo-brutalism
+  - type-and-line
+  - filament-collage
+  - art-journal
+  - grottesco-editoriale-doppia-lettura
+  - editorial-matrix
+  - ascii-metamorphosis
+  - code-veil
+  catalog_version: 0.5.8
 styles:
 - id: dada-black
   release_candidate: true
@@ -202,8 +210,9 @@ styles:
   - neo-industrial
   - neo industrial
   - neo-industrial graphic design
-  summary: 'Tipografia forte su grigio e arancio preferenziali, con pochi gruppi di micrografica industriale
-    distribuiti nella pagina: nodi, terminali, parentesi e segni di calibrazione.'
+  summary: Tipografia monumentale, macroforme tecniche astratte traslucide e micrografica industriale
+    distribuita, collegate da assi e archi sottili. Palette grigio, grafite e azzurro ghiaccio, con arancio
+    segnale facoltativo.
   tags:
   - modulare
   - tecnico
@@ -212,26 +221,38 @@ styles:
   - editoriale
   - micrographics
   - micrografica industriale
+  - macroforme
+  - stratificazione
+  - assi costruttivi
   profile: references/styles/neo-industrial/profilo.yaml
   notes: references/styles/neo-industrial/note-micrographics.md
   example_prompt: references/styles/neo-industrial/prompt-micrographics.md
-  example_count: 2
+  example_count: 5
   notes_2: references/styles/neo-industrial/note-micrographics-2.md
   example_prompt_2: references/styles/neo-industrial/prompt-micrographics-2.md
   v1_shortlisted: false
   gallery_snapshot: sites-v60
-  search_terms: 'Neo Industrial Editorial Tipografia forte su grigio e arancio preferenziali, con pochi
-    gruppi di micrografica industriale distribuiti nella pagina: nodi, terminali, parentesi e segni di
-    calibrazione. Disegno tecnico e wireframe Generativa modulare tecnico geometrico tipografico editoriale
-    micrographics micrografica industriale neoindustriale neoindustrial neo-industriale neo-industrial
-    neo industrial neo-industrial graphic design Industrial Precise Editorial Assertive Systematic Tactile'
+  search_terms: Neo Industrial Editorial Neo Industrial tipografia monumentale macroforme tecniche astratte
+    traslucide geometria stratificazione micrografica industriale assi archi grigi grafite azzurro ghiaccio
+    arancio segnale
   example: references/styles/neo-industrial/gallery-v60/neo-industrial.jpg
   example_text: 'Il futuro non si aspetta: si progetta.'
-  example_label: Micrographics essenziali
+  example_label: Storico · micrografica essenziale
   example_2: references/styles/neo-industrial/gallery-v60/neo-industrial-2.jpg
   example_2_text: 'Il futuro non si aspetta: si progetta.'
-  example_2_label: Variante più articolata
-  featured_example: 1
+  example_2_label: Storico · micrografica articolata
+  featured_example: 3
+  example_3: outputs/studio-industrial-editorial-2026-11-29/neo-industrial-stratificato/A.png
+  example_3_text: La curiosità apre varchi.
+  example_3_label: Macroforme stratificate
+  example_4: outputs/studio-industrial-editorial-2026-11-29/neo-industrial-stratificato/B.png
+  example_4_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_4_label: Assi e segnale arancio
+  example_5: outputs/studio-industrial-editorial-2026-11-29/neo-industrial-stratificato/C.png
+  example_5_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo
+    a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_5_label: Stratificazione su frase lunga
+  notes_3: references/styles/neo-industrial/note-studio-2026-11-29.md
 - id: neon-collage
   release_candidate: true
   production_mode: hybrid
@@ -2022,8 +2043,8 @@ styles:
   example_2_label: Cromo e lamina olografica
 - id: grottesco-editoriale-doppia-lettura
   pilot_selected: true
-  release_candidate: false
-  production_mode: typeset
+  release_candidate: true
+  production_mode: hybrid
   family: tipografia-editoriale
   name: Modern Minimalism
   aliases:
@@ -2033,9 +2054,12 @@ styles:
   - grottesco tipografico
   - grottesco editoriale a doppia lettura
   - modern minimalism
-  summary: Una sola citazione in sans-serif lineare, con un estratto interno evidenziato in un altro colore
-    e corpo maggiore, senza ripetere il testo; griglia editoriale a quattro colonne. Variante facoltativa
-    con una parola serif corsiva.
+  - contrappunto editoriale
+  - editorial counterpoint
+  - filetti sfalsati
+  summary: 'Contrappunto editoriale: una sola citazione in neo-grottesca regular/medium, con una parola
+    semantica monumentale in serif corsivo autentico e inchiostro d’accento. Griglia implicita a quattro
+    colonne, spazio negativo asimmetrico e, quando utili, filetti sottili sfalsati senza cornici.'
   tags:
   - tipografico
   - grottesco
@@ -2046,10 +2070,15 @@ styles:
   - minimalismo
   - asimmetria
   - sans-serif
+  - contrappunto editoriale
+  - serif display corsivo
+  - filetti sottili
+  - filetti sfalsati
+  - spazio negativo
   profile: references/styles/grottesco-editoriale-doppia-lettura/profilo.yaml
   notes: references/styles/grottesco-editoriale-doppia-lettura/note.md
   example_prompt: references/styles/grottesco-editoriale-doppia-lettura/prompt-esempio.md
-  example_count: 4
+  example_count: 7
   notes_2: references/styles/grottesco-editoriale-doppia-lettura/note-2.md
   example_prompt_2: references/styles/grottesco-editoriale-doppia-lettura/prompt-esempio-2.md
   notes_3: references/styles/grottesco-editoriale-doppia-lettura/note-3.md
@@ -2060,12 +2089,10 @@ styles:
   example_4_method: targeted_typography_edit
   v1_shortlisted: false
   gallery_snapshot: sites-v60
-  search_terms: Modern Minimalism Una sola citazione in sans-serif lineare, con un estratto interno evidenziato
-    in un altro colore e corpo maggiore, senza ripetere il testo; griglia editoriale a quattro colonne.
-    Variante facoltativa con una parola serif corsiva. Tipografia e impaginazione Impaginazione tipografico
-    grottesco editoriale modernista doppia lettura palette variabile minimalismo asimmetria sans-serif
-    grottesco editoriale enfasi tipografica poster a doppia scala grottesco tipografico grottesco editoriale
-    a doppia lettura modern minimalism Editoriale Rigoroso Monumentale Essenziale Modernista
+  search_terms: Modern Minimalism Contrappunto editoriale neo-grottesca regular medium serif display corsivo
+    parola monumentale inchiostro d’accento filetti orizzontali sottili sfalsati griglia quattro colonne
+    spazio negativo asimmetria editoriale rigoroso essenziale modernista tipografico grottesco enfasi
+    tipografica poster a doppia scala doppia lettura palette variabile modern minimalism
   example: references/styles/grottesco-editoriale-doppia-lettura/gallery-v60/grottesco-editoriale-doppia-lettura.jpg
   example_text: Le idee acquistano valore quando diventano chiare. Progettare significa dare forma al
     pensiero.
@@ -2079,7 +2106,29 @@ styles:
   example_4: references/styles/grottesco-editoriale-doppia-lettura/gallery-v60/grottesco-editoriale-doppia-lettura-4.jpg
   example_4_text: Ogni scelta dà forma al futuro.
   example_4_label: MR2 · serif corsivo approvato
-  featured_example: 1
+  featured_example: 6
+  example_5: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/A.png
+  example_5_text: La curiosità apre varchi.
+  example_5_label: Curiosità · filetti sfalsati
+  example_5_method: imagegen_edit
+  example_5_source: outputs/studio-modern-minimalism-2026-11-29/contrappunto-editoriale/A.png
+  notes_5: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/manifest.json
+  example_prompt_5: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/prompts.json
+  example_6: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/B.png
+  example_6_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_6_label: Coraggio · filetti sfalsati
+  example_6_method: imagegen_edit
+  example_6_source: outputs/studio-modern-minimalism-2026-11-29/contrappunto-editoriale/B.png
+  notes_6: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/manifest.json
+  example_prompt_6: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/prompts.json
+  example_7: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/C.png
+  example_7_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo
+    a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_7_label: Prospettiva · frase lunga
+  example_7_method: imagegen_edit
+  example_7_source: outputs/studio-modern-minimalism-2026-11-29/contrappunto-editoriale/C.png
+  notes_7: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/manifest.json
+  example_prompt_7: outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/prompts.json
 - id: condensed-editorial
   release_candidate: false
   production_mode: hybrid
@@ -2278,7 +2327,7 @@ styles:
   example_3_text: LE DOMANDE APRONO NUOVE STRADE.
   example_3_label: Testo protagonista · caos equilibrato
 - id: neo-brutalism
-  release_candidate: false
+  release_candidate: true
   production_mode: generative
   family: tipografia-editoriale
   name: Neo Brutalism
@@ -2302,7 +2351,7 @@ styles:
   profile: references/styles/neo-brutalism/profilo.yaml
   notes: references/styles/neo-brutalism/note.md
   example_prompt: references/styles/neo-brutalism/prompt-esempio.md
-  example_count: 2
+  example_count: 5
   notes_2: references/styles/neo-brutalism/note-2.md
   example_prompt_2: references/styles/neo-brutalism/prompt-esempio-2.md
   v1_shortlisted: false
@@ -2318,7 +2367,16 @@ styles:
   example_2: references/styles/neo-brutalism/gallery-v60/neo-brutalism-2.jpg
   example_2_text: Le idee crescono quando cambiano prospettiva.
   example_2_label: Campi a incastro
-  featured_example: 1
+  featured_example: 4
+  example_3: outputs/studio-candidati-2026-11-29/neo-brutalism/A.png
+  example_3_text: La curiosità apre varchi.
+  example_3_label: Pannello in scarto · prova A
+  example_4: outputs/studio-candidati-2026-11-29/neo-brutalism/B.png
+  example_4_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_4_label: Piani a incastro · prova B
+  example_5: outputs/studio-candidati-2026-11-29/neo-brutalism/C.png
+  example_5_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_5_label: Campo aperto · prova C
 - id: duotone-editorial
   release_candidate: true
   production_mode: generative
@@ -2408,8 +2466,9 @@ styles:
   - ascii editorial
   - ascii art
   - arte ascii
-  summary: Un’immagine figurativa costruita con caratteri monospace apre il campo della citazione, anch’essa
-    in mono bold. Densità, glifi e vuoti creano una composizione condivisa.
+  - ascii puro
+  summary: Figura costruita integralmente da microglifi stampabili; citazione in monospace editoriale
+    robusto, con proporzioni naturali e gerarchia di scala fra testo e immagine computazionale.
   tags:
   - ascii
   - monospace
@@ -2417,20 +2476,23 @@ styles:
   - figurativo
   - computazionale
   - editoriale
+  - typewriter
+  - grotesk mono
   profile: references/styles/ascii-editorial/profilo.yaml
   notes: references/styles/ascii-editorial/note.md
   example_prompt: references/styles/ascii-editorial/prompt-esempio.md
-  example_count: 1
+  example_count: 2
   v1_shortlisted: false
   gallery_snapshot: sites-v60
-  search_terms: ASCII Editorial Un’immagine figurativa costruita con caratteri monospace apre il campo
-    della citazione, anch’essa in mono bold. Densità, glifi e vuoti creano una composizione condivisa.
-    Tipografia e impaginazione Generativa ascii monospace caratteri figurativo computazionale editoriale
-    ascii ascii editorial ascii art arte ascii Computational Editorial Quiet Figurative Precise Tactile
+  search_terms: ASCII Editorial ASCII puro figura interamente costruita da microglifi monospace stampabili,
+    typewriter, grotesk mono, gerarchia di scala, computazionale figurativo caratteri densità
   example: references/styles/ascii-editorial/gallery-v60/ascii-editorial.jpg
   example_text: Le idee crescono quando cambiano prospettiva.
-  example_label: Apertura nella figura
+  example_label: Storico · monospace e glifi
   featured_example: 1
+  example_2: outputs/studio-ascii-font-2026-11-29/ascii-puro/tech-mono.png
+  example_2_text: La curiosità apre varchi.
+  example_2_label: Tech Mono · arco di glifi (variante angolare)
 - id: organic
   release_candidate: true
   production_mode: generative
@@ -3610,53 +3672,85 @@ styles:
   example_2_text: Ogni apertura cambia lo sguardo
   example_2_label: Ambra · stampa e apertura
 - id: filament-collage
-  release_candidate: false
+  release_candidate: true
   production_mode: generative
   family: collage-fotomontaggio
   name: Filament Collage
-  aliases: []
-  summary: Frammenti fotografici e carta costruiscono una figura attraversata da linee sottili, tra trame
-    locali e ampi spazi vuoti.
-  tags: []
+  aliases:
+  - collage con filamenti
+  - collage filiforme
+  - fragment collage
+  summary: 'Collage fotografico arioso e controllato: frammenti, bordi di carta e filamenti lunghi e sottili collegano una figura ricomposta; tipografia editoriale composta e ampi spazi vuoti.'
+  tags:
+  - collage
+  - fotografia frammentata
+  - filamenti
+  - ritagli
+  - carta
+  - tipografia editoriale
+  - spazio negativo
   profile: references/styles/filament-collage/profilo.yaml
   v1_shortlisted: false
   gallery_snapshot: sites-v60
-  search_terms: Filament Collage Frammenti fotografici e carta costruiscono una figura attraversata da
-    linee sottili, tra trame locali e ampi spazi vuoti. Collage e fotomontaggio Generativa collage fotografia
-    filamenti carta linee retini filament collage collage con filamenti figure e linee Editoriale Sospeso
-    Gestuale Essenziale Sperimentale
+  search_terms: 'filament-collage Collage fotografico arioso e controllato: frammenti, bordi di carta e filamenti lunghi e sottili collegano una figura ricomposta; tipografia editoriale composta e ampi spazi vuoti. collage con filamenti collage filiforme fragment collage collage fotografia frammentata filamenti ritagli carta tipografia editoriale spazio negativo'
   example: references/styles/filament-collage/gallery-v60/filament-collage.jpg
   example_text: Le idee seguono traiettorie inattese.
   example_label: Rondine · filamenti
   example_2: references/styles/filament-collage/gallery-v60/filament-collage-2.jpg
   example_2_text: Le idee seguono traiettorie inattese.
   example_2_label: Rondine · collage materico
-  example_count: 2
-  featured_example: 2
+  example_count: 5
+  featured_example: 4
+  example_3: outputs/studio-candidati-2026-11-29/filament-collage/A.png
+  example_3_text: La curiosità apre varchi.
+  example_3_label: Porta · prova A
+  example_4: outputs/studio-candidati-2026-11-29/filament-collage/B.png
+  example_4_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_4_label: Uccello · prova B
+  example_5: outputs/studio-candidati-2026-11-29/filament-collage/C.png
+  example_5_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_5_label: Occhio e lente · prova C
 - id: art-journal
-  release_candidate: false
+  release_candidate: true
   production_mode: generative
   family: illustrazione-decorazione
   name: Art Journal
-  aliases: []
-  summary: Studio in sviluppo di una pagina d'artista adulta e tormentata, con lettering gestuale, disegno,
-    pittura e carta.
-  tags: []
+  aliases:
+  - diario artistico
+  - diario d'artista
+  - arte su carta
+  - tecnica mista gestuale
+  summary: 'Pagina d’artista introspettiva in tecnica mista: disegno incompleto, grafite, pittura e abrasioni stratificate con lettering gestuale, senza collage fotografico riconoscibile.'
+  tags:
+  - diario artistico
+  - lettering a mano
+  - grafite
+  - pittura
+  - tecnica mista
+  - materia
+  - gestuale
+  - disegno
   profile: references/styles/art-journal/profilo.yaml
   v1_shortlisted: false
   gallery_snapshot: sites-v60
-  search_terms: Art Journal Studio in sviluppo di una pagina d'artista adulta e tormentata, con lettering
-    gestuale, disegno, pittura e carta. Illustrazione e decorazione Generativa diario artistico tecnica
-    mista pittura segni carta sperimentale art journal diario artistico tecnica mista gestuale Gestuale
-    Sperimentale Materico Intimo Tormentato
+  search_terms: 'art-journal Pagina d’artista introspettiva in tecnica mista: disegno incompleto, grafite, pittura e abrasioni stratificate con lettering gestuale, senza collage fotografico riconoscibile. diario artistico diario d''artista arte su carta tecnica mista gestuale diario artistico lettering a mano grafite pittura tecnica mista materia gestuale disegno'
   example: references/styles/art-journal/gallery-v60/art-journal.jpg
   example_text: Anche i passi piccoli portano lontano.
   example_label: Passi · studio precedente
   example_2: references/styles/art-journal/gallery-v60/art-journal-2.jpg
   example_2_text: Il dubbio cambia lo sguardo.
   example_2_label: Sguardo · direzione tormentata
-  example_count: 2
-  featured_example: 2
+  example_count: 5
+  featured_example: 3
+  example_3: outputs/studio-candidati-2026-11-29/art-journal/A.png
+  example_3_text: La curiosità apre varchi.
+  example_3_label: Porta · prova A
+  example_4: outputs/studio-candidati-2026-11-29/art-journal/B.png
+  example_4_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_4_label: Percorso · prova B
+  example_5: outputs/studio-candidati-2026-11-29/art-journal/C.png
+  example_5_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_5_label: Profili · prova C
 - id: photo-palimpsest
   release_candidate: true
   production_mode: generative
@@ -4829,3 +4923,295 @@ styles:
   example_prompt: references/styles/notebook-sketch/prompt-prova-1-biro.md
   search_terms: Notebook Sketch Biro da platea sketchnote taccuino appunti convegno conference notes penna
     a sfera biro blu rosso testo protagonista frecce
+- id: serif-a-bande
+  name: Serif Stripes
+  family: tipografia-editoriale
+  release_candidate: false
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - manifesto a bande
+  - serif a nastri
+  summary: Una grande serif nera occupa il foglio bianco. Bande oblique passano dietro
+    le lettere o ne tingono solo i tratti che attraversano.
+  tags: [manifesto, serif, tipografia, bande diagonali, trasparenze, colore piatto]
+  profile: references/styles/serif-a-bande/profilo.yaml
+  example: references/styles/serif-a-bande/prova-tramonto.png
+  example_text: LA CITTÀ CAMBIA PASSO DOPO IL TRAMONTO.
+  example_label: Tramonto · cinque bande su una colonna di maiuscole
+  example_prompt: references/styles/serif-a-bande/prompt-tramonto.md
+  notes: references/styles/serif-a-bande/PROVENIENZA.md
+  example_2: references/styles/serif-a-bande/prova-lontano-spaziatura.png
+  example_2_text: Le strade si somigliano solo da lontano.
+  example_2_label: Da lontano · tre bande in formato quadrato
+  example_prompt_2: references/styles/serif-a-bande/prompt-lontano-spaziatura.md
+  notes_2: references/styles/serif-a-bande/PROVENIENZA.md
+  example_count: 2
+  featured_example: 1
+- id: raster-chorus
+  name: Raster Chorus
+  family: retini-stampa
+  release_candidate: false
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - lettere a retino
+  - tipografia fuori registro
+  summary: Punti, losanghe e trattini chiari costruiscono grandi lettere su fondo scuro.
+    La frase e i suoi echi usano un unico inchiostro. Un colore d’accento facoltativo
+    distingue l’autore o un link.
+  tags: [manifesto, lettering, retino, punti, fuori registro, ripetizione, tipografia]
+  profile: references/styles/raster-chorus/profilo.yaml
+  example: references/styles/raster-chorus/prova-suono-avorio.png
+  example_text: IL SUONO LASCIA UN SEGNO.
+  example_label: Il suono · campo continuo
+  example_prompt: references/styles/raster-chorus/prompt-suono-avorio.md
+  notes: references/styles/raster-chorus/PROVENIENZA.md
+  example_2: references/styles/raster-chorus/prova-suono-spaziatura-avorio.png
+  example_2_text: IL SUONO LASCIA UN SEGNO.
+  example_2_label: Il suono · echi sui margini
+  example_prompt_2: references/styles/raster-chorus/prompt-suono-spaziatura-avorio.md
+  notes_2: references/styles/raster-chorus/PROVENIENZA.md
+  example_3: references/styles/raster-chorus/prova-voce.png
+  example_3_text: OGNI VOCE SPOSTA L’ARIA.
+  example_3_label: Ogni voce · quadrato a due colori
+  example_prompt_3: references/styles/raster-chorus/prompt-voce.md
+  notes_3: references/styles/raster-chorus/PROVENIENZA.md
+  example_4: references/styles/raster-chorus/prova-dante.png
+  example_4_text: E quindi uscimmo a riveder le stelle.
+  example_4_label: Dante Alighieri · giallo sul nome
+  example_prompt_4: references/styles/raster-chorus/prompt-dante.md
+  notes_4: references/styles/raster-chorus/PROVENIENZA.md
+  example_count: 4
+  featured_example: 1
+- id: paper-fringe
+  name: Paper Fringe
+  family: tipografia-editoriale
+  release_candidate: false
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - frangia di carta
+  - manifesto a strisce verticali
+  summary: Strisce verticali passano davanti e dietro a grandi lettere sans serif.
+    In basso i lembi si separano e affiora la carta chiara. I colori nascono dalla frase.
+  tags: [strisce verticali, frangia, carta, tipografia, manifesto, palette variabile]
+  profile: references/styles/paper-fringe/profilo.yaml
+  example: references/styles/paper-fringe/prova-marea.png
+  example_text: La marea cancella l’ultima impronta.
+  example_label: Marea · colonna sull’orlo
+  example_prompt: references/styles/paper-fringe/prompt-marea.md
+  notes: references/styles/paper-fringe/PROVENIENZA.md
+  example_2: references/styles/paper-fringe/prova-piazza-regular.png
+  example_2_text: La piazza batte le mani.
+  example_2_label: Piazza · righe sfalsate
+  example_prompt_2: references/styles/paper-fringe/prompt-piazza-regular.md
+  notes_2: references/styles/paper-fringe/PROVENIENZA.md
+  example_count: 2
+  featured_example: 1
+- id: type-and-line
+  name: Type & Line
+  family: tipografia-editoriale
+  release_candidate: true
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - type and line
+  - tipografia e filo geometrico
+  summary: Grandi lettere strette occupano due bordi del manifesto. Un contorno sottile
+    attraversa lo spazio fra le parole e cambia contrasto sulle aste. Forma e colori seguono la frase.
+  tags: [tipografia, manifesto, ultra-condensata, contorni geometrici, spazio vuoto, palette variabile]
+  profile: references/styles/type-and-line/profilo.yaml
+  example: references/styles/type-and-line/prova-lago.png
+  example_text: UN SASSO SVEGLIA IL LAGO.
+  example_label: Lago · cerchi sfalsati
+  example_prompt: references/styles/type-and-line/prompt-lago.md
+  notes: references/styles/type-and-line/PROVENIENZA.md
+  example_2: references/styles/type-and-line/prova-varco-aperture.png
+  example_2_text: IL DUBBIO APRE UN VARCO.
+  example_2_label: Varco · rettangoli aperti
+  example_prompt_2: references/styles/type-and-line/prompt-varco-aperture.md
+  notes_2: references/styles/type-and-line/PROVENIENZA.md
+  example_count: 5
+  featured_example: 4
+  example_3: outputs/studio-candidati-2026-11-29/type-and-line/A.png
+  example_3_text: La curiosità apre varchi.
+  example_3_label: Portali · prova A
+  example_4: outputs/studio-candidati-2026-11-29/type-and-line/B.png
+  example_4_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_4_label: Traiettorie · prova B
+  example_5: outputs/studio-candidati-2026-11-29/type-and-line/C.png
+  example_5_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_5_label: Ellissi · prova C
+- id: screened-forms
+  name: Screened Forms
+  family: retini-stampa
+  release_candidate: false
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - volumi retinati
+  - forma tridimensionale a retino
+  summary: Volumi modellati a retino si intrecciano con le lettere o delimitano lo
+    spazio in cui leggere la frase. Forma, scala e colori seguono il testo.
+  tags: [retino, volume, 3D, tipografia condensata, serigrafia, manifesto]
+  profile: references/styles/screened-forms/profilo.yaml
+  example: references/styles/screened-forms/prova-moto.png
+  example_text: LA FORMA TRATTIENE IL MOTO.
+  example_label: Moto · anelli intrecciati
+  example_prompt: references/styles/screened-forms/prompt-moto.md
+  notes: references/styles/screened-forms/PROVENIENZA.md
+  example_2: references/styles/screened-forms/prova-vuoto-pressione.png
+  example_2_text: ANCHE IL VUOTO HA UN PESO.
+  example_2_label: Under Pressure · tagli contrapposti
+  example_prompt_2: references/styles/screened-forms/prompt-vuoto-pressione.md
+  notes_2: references/styles/screened-forms/PROVENIENZA.md
+  example_count: 2
+  featured_example: 1
+- id: spec-sheet
+  name: Spec Sheet
+  family: disegno-tecnico
+  release_candidate: false
+  v1_shortlisted: false
+  production_mode: generative
+  aliases: [scheda tecnica editoriale, tavola di dettaglio]
+  summary: Una frase e un soggetto osservato a due scale su una griglia asimmetrica.
+    L'ingrandimento isola una svolta, un intreccio o uno scarto fra moduli.
+  tags: [griglia editoriale, diagramma, dettaglio ingrandito, micrografica, tipografia]
+  profile: references/styles/spec-sheet/profilo.yaml
+  example: references/styles/spec-sheet/prova-strada.png
+  example_text: La strada cambia mentre cammini.
+  example_label: Strada · il dettaglio della svolta
+  example_prompt: references/styles/spec-sheet/prompt-strada.md
+  notes: references/styles/spec-sheet/PROVENIENZA.md
+  example_2: references/styles/spec-sheet/prova-voce.png
+  example_2_text: LA VOCE LASCIA UNA TRACCIA.
+  example_2_label: Voce · un frammento dell’onda
+  example_prompt_2: references/styles/spec-sheet/prompt-voce.md
+  notes_2: references/styles/spec-sheet/PROVENIENZA.md
+  example_3: references/styles/spec-sheet/prova-trama.png
+  example_3_text: Lo strappo rivela la trama.
+  example_3_label: Trama · i fili dello strappo
+  example_prompt_3: references/styles/spec-sheet/prompt-trama.md
+  notes_3: references/styles/spec-sheet/PROVENIENZA.md
+  example_4: references/styles/spec-sheet/prova-giro.png
+  example_4_text: Basta un quarto di giro.
+  example_4_label: Giro · il modulo ruotato
+  example_prompt_4: references/styles/spec-sheet/prompt-giro.md
+  notes_4: references/styles/spec-sheet/PROVENIENZA.md
+  example_5: references/styles/spec-sheet/prova-cervello-labirinto.png
+  example_5_text: Non ti serve un secondo cervello, ti serve allenare il primo.
+  example_5_label: Cervello · il bivio del labirinto
+  example_prompt_5: references/styles/spec-sheet/prompt-cervello-labirinto.md
+  notes_5: references/styles/spec-sheet/PROVENIENZA.md
+  example_count: 5
+  featured_example: 3
+- id: editorial-matrix
+  name: Editorial Matrix
+  family: tipografia-editoriale
+  release_candidate: true
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - editorial matrix
+  - matrice editoriale
+  - griglia editoriale fotografica
+  - modular editorial
+  summary: Tipografia monumentale su assi sfalsati, matrice editoriale irregolare visibile, fotografia
+    ritagliata in bicromia e pochi segni non verbali. Proporzioni naturali dei glifi e margini ottici
+    inderogabili.
+  tags:
+  - tipografia
+  - editoriale
+  - matrice
+  - griglia visibile
+  - fotografia
+  - bicromia
+  - asimmetria
+  - proporzioni naturali
+  - contrasto di scala
+  profile: references/styles/editorial-matrix/profilo.yaml
+  notes: references/styles/editorial-matrix/note-studio-2026-11-29.md
+  example: outputs/studio-industrial-editorial-2026-11-29/editorial-matrix-rifinito/A-r2.png
+  example_text: La curiosità apre varchi.
+  example_label: Curiosità · griglia ortogonale
+  example_2: outputs/studio-industrial-editorial-2026-11-29/editorial-matrix-rifinito/B.png
+  example_2_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_2_label: Deviazione · controcampo blu
+  example_3: outputs/studio-industrial-editorial-2026-11-29/editorial-matrix-rifinito/C.png
+  example_3_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo
+    a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_3_label: Prospettiva · sequenza editoriale lunga
+  example_count: 3
+  featured_example: 2
+- id: ascii-metamorphosis
+  name: ASCII Metamorphosis
+  family: cultura-digitale
+  release_candidate: true
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - ascii metamorphosis
+  - metamorfosi ascii
+  - conversione analogico-digitale
+  - ascii ibrido
+  summary: Un’unica figura passa dalla materia fotografica o stampata alla ricostruzione con microglifi
+    ASCII, conservando continuità di forma e prospettiva. Citazione in Bitmap Display nitido e leggibile.
+  tags:
+  - ascii
+  - metamorfosi
+  - bitmap display
+  - fotografia
+  - microglifi
+  - analogico digitale
+  - editoriale
+  - computazionale
+  profile: references/styles/ascii-metamorphosis/profilo.yaml
+  notes: references/styles/ascii-metamorphosis/note-studio-2026-11-29.md
+  example: outputs/studio-ascii-font-2026-11-29/ascii-metamorphosis/bitmap.png
+  example_text: La curiosità apre varchi.
+  example_label: Bitmap · arco analogico-digitale
+  example_2: outputs/studio-ascii-font-2026-11-29/validazione/ascii-metamorphosis/B.png
+  example_2_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_2_label: Bitmap · strada in metamorfosi
+  example_3: outputs/studio-ascii-font-2026-11-29/validazione/ascii-metamorphosis/C.png
+  example_3_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo
+    a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_3_label: Bitmap · prospettiva architettonica
+  example_count: 3
+  featured_example: 2
+- id: code-veil
+  name: Code Veil
+  family: fotografia-atmosfere
+  release_candidate: true
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - code veil
+  - velatura di codice
+  - fotografia con codice
+  - coded photography
+  summary: Fotografia a toni continui a piena pagina con velatura di microcaratteri digitali ben evidente
+    e semitrasparente, localizzata nella luce o sulle superfici; citazione sovrapposta in colore libero.
+  tags:
+  - fotografia
+  - codice
+  - microglifi
+  - velatura
+  - sovraimpressione
+  - editoriale
+  - fotografia digitale
+  profile: references/styles/code-veil/profilo.yaml
+  notes: references/styles/code-veil/note-studio-2026-11-29.md
+  example: outputs/studio-code-veil-2026-11-29/A-r2.png
+  example_text: La curiosità apre varchi.
+  example_label: Curiosità · macro con velatura più evidente
+  example_2: outputs/studio-code-veil-2026-11-29/B-r2.png
+  example_2_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+  example_2_label: Deviazione · paesaggio con velatura più evidente
+  example_3: outputs/studio-code-veil-2026-11-29/C.png
+  example_3_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo
+    a osservare il mondo da una prospettiva che non avevamo considerato.
+  example_3_label: Prospettiva · architettura fotografica
+  example_count: 3
+  featured_example: 1

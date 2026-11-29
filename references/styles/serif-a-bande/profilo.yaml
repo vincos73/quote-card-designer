@@ -1,0 +1,65 @@
+Design Style:
+  Name: Serif Stripes
+  Concept: >
+    Una grande serif nera dà alla frase il ritmo di un manifesto. Sul bianco,
+    alcune bande oblique scompaiono sotto l'inchiostro delle lettere; altre
+    ne tingono un tratto e lasciano riemergere il nero appena oltre il bordo.
+  Canvas:
+    Ratio: '4:5'
+    Output: Quote card tipografica a piena pagina, con bande a vivo.
+  Mood: [Editoriale, Vivace, Netto]
+  Color Palette:
+    Background: '#FFFFFF'
+    Lettering: '#0A0908'
+    Lower Bands:
+      Rosso vivo: '#FF1010'
+      Azzurro ciano: '#0099E8'
+    Upper Bands:
+      Verde acceso: '#00D778'
+      Giallo limone: '#FFF045'
+      Rosa: '#F878DD'
+    Adaptation: >
+      I colori sono punti di partenza. Con una palette richiesta, scegliere
+      quali tinte possono velare l'inchiostro conservando contrasto e quali
+      far passare dietro alle lettere.
+  Typography:
+    Quote: >
+      Serif da manifesto, verticale, con aste piene, filetti sottili e grazie
+      affilate. Righe orizzontali ampie, vicine, di lunghezza diversa; i glifi
+      conservano le proprie proporzioni. Curare le coppie di lettere, le
+      distanze fra parole e il respiro di accenti e discendenti.
+    Attribution: >
+      Solo se fornita o verificata. Usare una sans serif semplice, più piccola
+      e leggera della frase, allineata a destra in uno spazio leggibile vicino
+      alla citazione. Quando manca, ricomporre liberamente le righe.
+  Layout:
+    Scale: >
+      La citazione occupa gran parte della pagina. Spezzarla per senso,
+      lasciando spicchi di bianco ai lati delle righe corte; tenere ogni
+      lettera entro il quadro. Conservare una sequenza di lettura dall'alto.
+    Crossings: >
+      Disporre di norma da tre a cinque bande su angoli indipendenti. Una
+      traiettoria ripida dà slancio, una quasi orizzontale taglia una riga,
+      una inclinata in senso opposto apre un incrocio. Regolare le entrate
+      dai bordi e il punto d'incrocio in funzione delle parole.
+  Elements:
+    Bands: >
+      Segmenti rettilinei, piatti, con lati paralleli, spessore costante
+      lungo ciascuna banda e due estremità che proseguono oltre la pagina.
+  Effects:
+    Layering: >
+      Dove una banda passa dietro la frase, il nero resta pieno. Dove passa
+      davanti, il tratto coperto prende una tonalità più scura della banda
+      e resta distinguibile dal colore nelle controforme. Lasciare in vista
+      tratti neri e campi bianchi per far percepire il cambio di piano.
+    Finish: Colore uniforme, bordi vivi e superficie liscia.
+  Rules:
+    - Riprodurre una volta il testo esatto, comprese maiuscole, minuscole, accenti e punteggiatura.
+    - Usare gli a capo e la scala del blocco per la capienza, mantenendo la spaziatura naturale.
+    - Spostare o alleggerire le bande che cancellano punti, grazie, accenti o intere parole.
+    - Evitare ombre, strappi, pieghe e trame da nastro adesivo.
+    - Inserire solo il contenuto testuale richiesto.
+  Production:
+    Preferred Mode: generative
+    Method: Generare con ImageGen l'intera composizione, comprese tipografia e sovrapposizioni.
+Composition Library: composizioni.yaml

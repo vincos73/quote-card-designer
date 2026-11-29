@@ -1,0 +1,56 @@
+{
+  "direction": "contrappunto-editoriale-con-filetti",
+  "date": "2026-11-29",
+  "method": "Tre modifiche ImageGen di precedenti generazioni indipendenti A/B/C",
+  "records": [
+    {
+      "test": "A",
+      "quote": "La curiosità apre varchi.",
+      "keyword": "curiosità",
+      "file": "A.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "6f1d874d133eb6c4a95ecf3ed99a622606cc65f8801e405849624982a63b787f",
+      "source": "../contrappunto-editoriale/A.png",
+      "source_sha256": "1b159955ff2e17c5aa86bc039cf09fbc89eb95f6b09a60624ccbd5c35829ce9a",
+      "method": "ImageGen edit; filetti orizzontali sottili sfalsati, non composizione ex novo",
+      "quote_visual_qa": "esatta",
+      "visual_notes": "Contrappunto serif italic preservato visivamente; due filetti sottili sfalsati, uno all’asse sinistro e uno all’asse destro. Margini della parola dominante da ricontrollare nelle future composizioni; nessuna garanzia di identità pixel a pixel."
+    },
+    {
+      "test": "B",
+      "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+      "keyword": "coraggio",
+      "file": "B.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "6b6dfee9ee96f120a84445533ded24f55c414e84b6384b0f4612c2a8457dc109",
+      "source": "../contrappunto-editoriale/B.png",
+      "source_sha256": "c3dd8cdf78052e86e0aa1d2276d3e730ab003df4237b352e7d251692ada5f0f0",
+      "method": "ImageGen edit; filetti orizzontali sottili sfalsati, non composizione ex novo",
+      "quote_visual_qa": "esatta",
+      "visual_notes": "Contrappunto serif italic preservato visivamente; due filetti sottili sfalsati, uno all’asse sinistro e uno all’asse destro. Margini della parola dominante da ricontrollare nelle future composizioni; nessuna garanzia di identità pixel a pixel."
+    },
+    {
+      "test": "C",
+      "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+      "keyword": "prospettiva",
+      "file": "C.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "4e23b7057923b46b2ab9a7c30a7a9438f4a5ac55a189f841261eeee9eb9f43cb",
+      "source": "../contrappunto-editoriale/C.png",
+      "source_sha256": "3896a38ed0a9a6f5f4a5135b89ff00f75893b6a5467a0cb440b848169dd15046",
+      "method": "ImageGen edit; filetti orizzontali sottili sfalsati, non composizione ex novo",
+      "quote_visual_qa": "esatta",
+      "visual_notes": "Contrappunto serif italic preservato visivamente; due filetti sottili sfalsati, uno all’asse sinistro e uno all’asse destro. Margini della parola dominante da ricontrollare nelle future composizioni; nessuna garanzia di identità pixel a pixel."
+    }
+  ],
+  "decision": "Utente ha approvato direzione con filetti facoltativi e candidabilità; fuori release 0.5.7."
+}

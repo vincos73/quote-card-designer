@@ -1,0 +1,19 @@
+{
+  "id": "ascii-editorial",
+  "index": 30,
+  "name": "ASCII Editorial",
+  "aliases": [
+    "ascii",
+    "ascii editorial",
+    "ascii art",
+    "arte ascii"
+  ],
+  "summary": "Un’immagine figurativa costruita con caratteri monospace apre il campo della citazione, anch’essa in mono bold. Densità, glifi e vuoti creano una composizione condivisa.",
+  "family": "tipografia-editoriale",
+  "familyName": "Tipografia e impaginazione",
+  "exampleLabel": "1 · Apertura nella figura",
+  "availability": "included",
+  "asset": "assets/ascii-editorial.jpg",
+  "width": 800,
+  "height": 1000
+}

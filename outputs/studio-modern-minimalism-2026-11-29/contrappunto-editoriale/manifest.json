@@ -1,0 +1,53 @@
+{
+  "direction": "contrappunto-editoriale",
+  "date": "2026-11-29",
+  "method": "ImageGen, tre generazioni indipendenti, conservate senza modifica",
+  "records": [
+    {
+      "test": "A",
+      "quote": "La curiosità apre varchi.",
+      "keyword": "curiosità",
+      "file": "A.png",
+      "source_generated": "/Users/vincos/Quote-Card-Designer/generated_images/exec-5c659c88-3324-4a05-85d2-660248f3b7ce.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "1b159955ff2e17c5aa86bc039cf09fbc89eb95f6b09a60624ccbd5c35829ce9a",
+      "quote_visual_qa": "esatta",
+      "typographic_signature": "serif display corsivo autenticamente differenziato dalla sans",
+      "visual_notes": "Testo esatto, una sola occorrenza; accento grave nitido. Il corsivo display bordeaux è un serif visibilmente distinto dal raccordo nero sans. Scala monumentale e ampio spazio negativo; 'La' in alto a sinistra e 'apre varchi.' spostato con ordine. Lettura immediata. Margine laterale della parola dominante otticamente contenuto ma senza tagli. È il risultato più respirato."
+    },
+    {
+      "test": "B",
+      "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+      "keyword": "coraggio",
+      "file": "B.png",
+      "source_generated": "/Users/vincos/Quote-Card-Designer/generated_images/exec-5f859c21-fd1c-4703-86ea-d5b7feb1922d.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "c3dd8cdf78052e86e0aa1d2276d3e730ab003df4237b352e7d251692ada5f0f0",
+      "quote_visual_qa": "esatta",
+      "typographic_signature": "serif display corsivo autenticamente differenziato dalla sans",
+      "visual_notes": "Testo esatto, con accenti, virgola e punto. 'coraggio' in vero serif display corsivo, arancio su blu notte, ampio e contrastato. Raccordo superiore in tre righe crema, conclusione su asse destro: lettura dall'alto in basso inequivocabile. Margini della parola dominante piuttosto stretti ma non tagliati; discendenti ampie senza collisioni."
+    },
+    {
+      "test": "C",
+      "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+      "keyword": "prospettiva",
+      "file": "C.png",
+      "source_generated": "/Users/vincos/Quote-Card-Designer/generated_images/exec-d31c073d-b955-404d-91c9-b39e6b3fde8b.png",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "3896a38ed0a9a6f5f4a5135b89ff00f75893b6a5467a0cb440b848169dd15046",
+      "quote_visual_qa": "esatta",
+      "typographic_signature": "serif display corsivo autenticamente differenziato dalla sans",
+      "visual_notes": "Testo lungo esatto e completo, una sola occorrenza. Cinque righe iniziali sans, parola 'prospettiva' bordeaux in serif display corsivo molto ampia, chiusa su due righe leggibili. Margini laterali della parola dominante contenuti, ma senza tagli. Ottima tenuta tipografica con frase lunga; il blocco introduttivo è più denso e meno asimmetrico, ma l'enfasi rimane distinguibile."
+    }
+  ],
+  "conclusion": "3/3 citazioni esatte; firma più specifica e distinguibile dai risultati precedenti: il contrasto di famiglie tipografiche, peso e ritmo (non solo colore/corpo) introduce personalità senza elementi decorativi. Possibile limite: margini molto stretti per la parola monumentale; la capienza orienta la scala e richiede verifica su mobile. Il font generato è stilisticamente serif corsivo; non è possibile identificare con certezza una famiglia digitale esatta. Nessuna promozione, profili/catalogo invariati."
+}

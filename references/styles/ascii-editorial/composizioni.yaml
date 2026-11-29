@@ -1,8 +1,8 @@
 Composition Library:
   Style Name: ASCII Editorial
   Selection:
-    Basis: Choose a figurative subject and a spatial relationship that enrich the meaning of the phrase.
-    Variation: Change subject, crop, scale, orientation and quiet opening; never apply all families at once.
+    Basis: Choose a fully character-built figurative subject and a spatial relationship that enrich the meaning of the phrase while creating a clear contrast of scale with the bold monospaced quotation.
+    Variation: Change subject, crop, scale, orientation and quiet opening; preserve the historical monospace register and never apply all families at once.
   Families:
     - id: figure-and-opening
       Name: Figura e apertura editoriale
@@ -11,7 +11,7 @@ Composition Library:
         A large character-built figure opens a quiet field for the quotation.
         Part of the figure continues beside the words, connecting image and
         reading area into one asymmetrical composition.
-      Text Adaptation: Expand the opening for longer text and move or reduce the figure before shrinking the quote.
+      Text Adaptation: Expand the opening for longer text and move or reduce the figure before proportionally resizing the monospace quote; retain natural word spacing and semantic line breaks.
       Format Adaptation: Recompose the opening, figure direction and text footprint for the requested ratio.
     - id: cropped-study
       Name: Studio figurativo al margine
@@ -20,7 +20,7 @@ Composition Library:
         A recognizable character-built subject is deliberately cropped by a
         page edge. Its sparse boundary and active mass define the quotation's
         position without invading letters or becoming a framed image panel.
-      Text Adaptation: Use semantic line breaks and retain a continuous quotation block with strong local contrast.
+      Text Adaptation: Use semantic line breaks and retain naturally proportioned monospace letters in a continuous quotation block with strong local contrast.
       Format Adaptation: Change crop and subject scale to preserve recognition and useful reading space.
     - id: inversion-field
       Name: Figura in inversione
@@ -29,5 +29,5 @@ Composition Library:
         Light printable characters construct the subject against a dark
         ground. Density shifts leave substantial quiet areas for a coherent
         quotation, with the visual continuing alongside at least part of it.
-      Text Adaptation: Keep all words in an even local field and vary the image density at the block boundary.
+      Text Adaptation: Keep all words in an even local field and vary the image density at the block boundary; do not squeeze or force-track the monospace text.
       Format Adaptation: Rebalance dark mass, open cells and quotation area rather than cropping a fixed poster.

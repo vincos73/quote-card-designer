@@ -1,5 +1,5 @@
 {
-  "version": "0.5.5",
+  "version": "0.5.8",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -364,10 +364,10 @@
         "neo industrial",
         "neo-industrial graphic design"
       ],
-      "summary": "Tipografia forte su grigio e arancio preferenziali, con pochi gruppi di micrografica industriale distribuiti nella pagina: nodi, terminali, parentesi e segni di calibrazione.",
+      "summary": "Tipografia monumentale, macroforme tecniche astratte traslucide e micrografica industriale distribuita, collegate da assi e archi sottili. Palette grigio, grafite e azzurro ghiaccio, con arancio segnale facoltativo.",
       "family": "disegno-tecnico",
       "familyName": "Disegno tecnico e wireframe",
-      "exampleLabel": "1 · Micrographics essenziali",
+      "exampleLabel": "3 · Macroforme stratificate",
       "availability": "included",
       "asset": "assets/neo-industrial.jpg",
       "width": 800,
@@ -648,9 +648,10 @@
         "ascii",
         "ascii editorial",
         "ascii art",
-        "arte ascii"
+        "arte ascii",
+        "ascii puro"
       ],
-      "summary": "Un’immagine figurativa costruita con caratteri monospace apre il campo della citazione, anch’essa in mono bold. Densità, glifi e vuoti creano una composizione condivisa.",
+      "summary": "Figura costruita integralmente da microglifi stampabili; citazione in monospace editoriale robusto, con proporzioni naturali e gerarchia di scala fra testo e immagine computazionale.",
       "family": "tipografia-editoriale",
       "familyName": "Tipografia e impaginazione",
       "exampleLabel": "1 · Apertura nella figura",
@@ -1922,6 +1923,161 @@
       "summary": "Grande frase a biro su una pagina di taccuino, con uno schizzo e molte note minute. Ripassi, frecce e richiami colorati conservano il disordine degli appunti presi dal vivo.",
       "family": "disegno-lettering",
       "familyName": "Disegno e lettering"
+    },
+    {
+      "id": "neo-brutalism",
+      "index": 104,
+      "name": "Neo Brutalism",
+      "aliases": [
+        "neo brutalism",
+        "neo-brutalism",
+        "neobrutalism",
+        "neubrutalism",
+        "neobrutalismo"
+      ],
+      "summary": "Tipografia sans molto pesante, blocchi di colore piatto, contorni neri marcati e ombre dure spostate; scarti e incastri danno energia alla citazione senza comprometterne la lettura.",
+      "family": "tipografia-editoriale",
+      "familyName": "Tipografia e impaginazione",
+      "exampleLabel": "2 · Campiture in scarto, ombre nette",
+      "availability": "included",
+      "asset": "assets/neo-brutalism.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": "type-and-line",
+      "index": 105,
+      "name": "Type & Line",
+      "aliases": [
+        "type and line",
+        "tipografia e filo geometrico"
+      ],
+      "summary": "Grandi lettere strette occupano due bordi del manifesto. Un contorno sottile attraversa lo spazio fra le parole e cambia contrasto sulle aste. Forma e colori seguono la frase.",
+      "family": "tipografia-editoriale",
+      "familyName": "Tipografia e impaginazione",
+      "exampleLabel": "2 · Traiettoria continua e incroci",
+      "availability": "included",
+      "asset": "assets/type-and-line.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": "filament-collage",
+      "index": 106,
+      "name": "Filament Collage",
+      "aliases": [
+        "collage con filamenti",
+        "collage filiforme",
+        "fragment collage"
+      ],
+      "summary": "Collage fotografico arioso e controllato: frammenti, bordi di carta e filamenti lunghi e sottili collegano una figura ricomposta; tipografia editoriale composta e ampi spazi vuoti.",
+      "family": "collage-fotomontaggio",
+      "familyName": "Collage e fotomontaggio",
+      "exampleLabel": "2 · Uccello fotografico ricomposto",
+      "availability": "included",
+      "asset": "assets/filament-collage.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": "art-journal",
+      "index": 107,
+      "name": "Art Journal",
+      "aliases": [
+        "diario artistico",
+        "diario d'artista",
+        "arte su carta",
+        "tecnica mista gestuale"
+      ],
+      "summary": "Pagina d’artista introspettiva in tecnica mista: disegno incompleto, grafite, pittura e abrasioni stratificate con lettering gestuale, senza collage fotografico riconoscibile.",
+      "family": "illustrazione-decorazione",
+      "familyName": "Illustrazione e decorazione",
+      "exampleLabel": "1 · Porta, grafite e pittura",
+      "availability": "included",
+      "asset": "assets/art-journal.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": "grottesco-editoriale-doppia-lettura",
+      "index": 108,
+      "name": "Modern Minimalism",
+      "aliases": [
+        "grottesco editoriale",
+        "enfasi tipografica",
+        "poster a doppia scala",
+        "grottesco tipografico",
+        "grottesco editoriale a doppia lettura",
+        "modern minimalism",
+        "contrappunto editoriale",
+        "editorial counterpoint",
+        "filetti sfalsati"
+      ],
+      "summary": "Contrappunto editoriale: una sola citazione in neo-grottesca regular/medium, con una parola semantica monumentale in serif corsivo autentico e inchiostro d’accento. Griglia implicita a quattro colonne, spazio negativo asimmetrico e, quando utili, filetti sottili sfalsati senza cornici.",
+      "family": "tipografia-editoriale",
+      "familyName": "Tipografia e impaginazione",
+      "exampleLabel": "6 · Coraggio · filetti sfalsati",
+      "availability": "included",
+      "asset": "assets/grottesco-editoriale-doppia-lettura.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": "editorial-matrix",
+      "index": 109,
+      "name": "Editorial Matrix",
+      "aliases": [
+        "editorial matrix",
+        "matrice editoriale",
+        "griglia editoriale fotografica",
+        "modular editorial"
+      ],
+      "summary": "Tipografia monumentale su assi sfalsati, matrice editoriale irregolare visibile, fotografia ritagliata in bicromia e pochi segni non verbali. Proporzioni naturali dei glifi e margini ottici inderogabili.",
+      "family": "tipografia-editoriale",
+      "familyName": "Tipografia e impaginazione",
+      "exampleLabel": "2 · Deviazione · controcampo blu",
+      "availability": "included",
+      "asset": "assets/editorial-matrix.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": "ascii-metamorphosis",
+      "index": 110,
+      "name": "ASCII Metamorphosis",
+      "aliases": [
+        "ascii metamorphosis",
+        "metamorfosi ascii",
+        "conversione analogico-digitale",
+        "ascii ibrido"
+      ],
+      "summary": "Un’unica figura passa dalla materia fotografica o stampata alla ricostruzione con microglifi ASCII, conservando continuità di forma e prospettiva. Citazione in Bitmap Display nitido e leggibile.",
+      "family": "cultura-digitale",
+      "familyName": "Interfacce e cultura digitale",
+      "exampleLabel": "2 · Bitmap · strada in metamorfosi",
+      "availability": "included",
+      "asset": "assets/ascii-metamorphosis.jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "id": "code-veil",
+      "index": 111,
+      "name": "Code Veil",
+      "aliases": [
+        "code veil",
+        "velatura di codice",
+        "fotografia con codice",
+        "coded photography"
+      ],
+      "summary": "Fotografia a toni continui a piena pagina con velatura di microcaratteri digitali ben evidente e semitrasparente, localizzata nella luce o sulle superfici; citazione sovrapposta in colore libero.",
+      "family": "fotografia-atmosfere",
+      "familyName": "Fotografia e atmosfere",
+      "exampleLabel": "1 · Curiosità · macro con velatura più evidente",
+      "availability": "included",
+      "asset": "assets/code-veil.jpg",
+      "width": 800,
+      "height": 1000
     }
   ]
 }

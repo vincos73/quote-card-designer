@@ -1,0 +1,386 @@
+[
+  {
+    "id": "glyph-terrain",
+    "name": "Glyph Terrain",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Glyph Terrain: Grafica editoriale astratta, piatta e opaca. Territori cromatici irregolari e grandi campiture piatte che si incontrano lungo contorni a piccoli gradini; fitti microglifi numerici e segni minuscoli costituiscono una trama organizzata, variabile per zona, a volte attraversano le giunzioni. Non sono dati né testo decorativo leggibile. Citazione grande in sans geometrica lineare, dentro una radura calma ricavata fra territori, mai invasa da microglifi. Il testo è al primo posto. Niente gradiente o 3D. Specifica compositiva per questa prova: Radure asimmetriche fra territori contrastanti color blu oltremare, avorio e vermiglio, densità dei microsegni che decresce verso l'apertura. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "glyph-terrain/A.png",
+    "preview": "preview/glyph-terrain-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "d0ad2a4e601264723d9f50573c9810ea1213e6e807af14adbe1f2d19a9055630",
+    "quote_visual_check": "esatta",
+    "observation": "Microglifi piccoli: la cartografia è una cornice più che un campo attraversato."
+  },
+  {
+    "id": "glyph-terrain",
+    "name": "Glyph Terrain",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Glyph Terrain: Grafica editoriale astratta, piatta e opaca. Territori cromatici irregolari e grandi campiture piatte che si incontrano lungo contorni a piccoli gradini; fitti microglifi numerici e segni minuscoli costituiscono una trama organizzata, variabile per zona, a volte attraversano le giunzioni. Non sono dati né testo decorativo leggibile. Citazione grande in sans geometrica lineare, dentro una radura calma ricavata fra territori, mai invasa da microglifi. Il testo è al primo posto. Niente gradiente o 3D. Specifica compositiva per questa prova: Una corrente di microcifre cambia ritmo e attraversa più territori di verde acido, blu scuro e ocra; incontra una zona quieta che ospita il testo su più righe. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "glyph-terrain/B.png",
+    "preview": "preview/glyph-terrain-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "500329fc4b2226fe9ae93dc1271f15ee529e4e51c9d4fdec49df0b6ef67a1131",
+    "quote_visual_check": "esatta",
+    "observation": "Radura e territori a gradini riconoscibili; corrente poco trasversale."
+  },
+  {
+    "id": "glyph-terrain",
+    "name": "Glyph Terrain",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Glyph Terrain: Grafica editoriale astratta, piatta e opaca. Territori cromatici irregolari e grandi campiture piatte che si incontrano lungo contorni a piccoli gradini; fitti microglifi numerici e segni minuscoli costituiscono una trama organizzata, variabile per zona, a volte attraversano le giunzioni. Non sono dati né testo decorativo leggibile. Citazione grande in sans geometrica lineare, dentro una radura calma ricavata fra territori, mai invasa da microglifi. Il testo è al primo posto. Niente gradiente o 3D. Specifica compositiva per questa prova: Un arcipelago di piccoli territori modulari ai margini di un grande campo neutro, rientranze e texture fitte ai bordi; crema, nero e viola con accento arancio. Ampio campo continuo per il testo. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "glyph-terrain/C.png",
+    "preview": "preview/glyph-terrain-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "89cb7ad6e9c85a29277900297ba34166e6fa027cd6cb744a87810d02f17e5d8b",
+    "quote_visual_check": "esatta",
+    "observation": "Margini attivi ben leggibili, ma rischio di semplice cornice decorativa."
+  },
+  {
+    "id": "grottesco-editoriale-doppia-lettura",
+    "name": "Modern Minimalism",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Modern Minimalism: Manifesto puramente tipografico, moderno, rigoroso. Un solo blocco di citazione con una sola sequenza di lettura, allineato a sinistra su griglia editoriale invisibile a quattro colonne. Grotesk lineare pesante naturale, simile ad Archivo Bold, non condensata, senza spaziatura anomala. Un estratto continuo e significativo, nella propria unica occorrenza, è circa 1,6 volte più grande e di colore diverso: mai ripetere o spostare le parole. Ampio respiro. Fondo uniforme, nessuna fotografia, texture o volume. Uno o due filetti sottili modulari facoltativi. Nessun microtesto, numero o autore. Specifica compositiva per questa prova: Fondo avorio, testo quasi nero, enfatizza in verde bosco «apre varchi.» mantenendolo nella sua posizione originale. Un breve filetto allineato alla griglia. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "grottesco-editoriale-doppia-lettura/A.png",
+    "preview": "preview/grottesco-editoriale-doppia-lettura-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "141d510040d3b9aa2a39701516553b7817d1027ebb3efa0a9f1af6ca209a3749",
+    "quote_visual_check": "esatta",
+    "observation": "Enfasi cromatica corretta, differenza di scala contenuta."
+  },
+  {
+    "id": "grottesco-editoriale-doppia-lettura",
+    "name": "Modern Minimalism",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Modern Minimalism: Manifesto puramente tipografico, moderno, rigoroso. Un solo blocco di citazione con una sola sequenza di lettura, allineato a sinistra su griglia editoriale invisibile a quattro colonne. Grotesk lineare pesante naturale, simile ad Archivo Bold, non condensata, senza spaziatura anomala. Un estratto continuo e significativo, nella propria unica occorrenza, è circa 1,6 volte più grande e di colore diverso: mai ripetere o spostare le parole. Ampio respiro. Fondo uniforme, nessuna fotografia, texture o volume. Uno o due filetti sottili modulari facoltativi. Nessun microtesto, numero o autore. Specifica compositiva per questa prova: Fondo blu notte, testo crema, enfasi giallo caldo su «il coraggio di deviare.» in continuità con la frase, senza blocco duplicato. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "grottesco-editoriale-doppia-lettura/B.png",
+    "preview": "preview/grottesco-editoriale-doppia-lettura-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "3d2403ef35853624a095d31ffa414c7c229341cd47672cd7175d82d96c7f0389",
+    "quote_visual_check": "esatta",
+    "observation": "Enfasi interna, frase integra; filetti un po’ generici."
+  },
+  {
+    "id": "grottesco-editoriale-doppia-lettura",
+    "name": "Modern Minimalism",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Modern Minimalism: Manifesto puramente tipografico, moderno, rigoroso. Un solo blocco di citazione con una sola sequenza di lettura, allineato a sinistra su griglia editoriale invisibile a quattro colonne. Grotesk lineare pesante naturale, simile ad Archivo Bold, non condensata, senza spaziatura anomala. Un estratto continuo e significativo, nella propria unica occorrenza, è circa 1,6 volte più grande e di colore diverso: mai ripetere o spostare le parole. Ampio respiro. Fondo uniforme, nessuna fotografia, texture o volume. Uno o due filetti sottili modulari facoltativi. Nessun microtesto, numero o autore. Specifica compositiva per questa prova: Fondo rosa polvere, testo nero; enfasi più grande in bordeaux su «da una prospettiva» nel punto esatto della frase, corpo del resto uniforme e spazio progettato per la lunghezza. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "grottesco-editoriale-doppia-lettura/C.png",
+    "preview": "preview/grottesco-editoriale-doppia-lettura-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "f886491a62da3b4b92ff201b3df0ed6c2941f7565655c36f74274f15cf925176",
+    "quote_visual_check": "esatta",
+    "observation": "Gerarchia interna e lunga citazione ben riuscite."
+  },
+  {
+    "id": "neo-brutalism",
+    "name": "Neo Brutalism",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Neo Brutalism: Neobrutalismo editoriale, non un'interfaccia. Tipografia sans molto pesante, proporzioni naturali, su poche campiture cromatiche uniformi, contorni neri marcati e ombre nere dure spostate senza blur. Una relazione chiara di incastri o scarto fra le masse; colore piatto, asimmetria e forte contrasto. Il testo domina e ha un unico campo di lettura, senza trattare ogni parola come sticker. Niente 3D realistico, grana, finestre UI o pulsanti. Specifica compositiva per questa prova: Grande pannello giallo su crema con contorno e ombra nera traslata; una forma geometrica rosa si innesta su un bordo senza interferire con le parole. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "neo-brutalism/A.png",
+    "preview": "preview/neo-brutalism-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "b86501c6738e40ba0e3d9bdeef7a7475e1ee1337a29732fb28245bc3c08d2f48",
+    "quote_visual_check": "esatta",
+    "observation": "Pannello netto, ombra traslata e incastro."
+  },
+  {
+    "id": "neo-brutalism",
+    "name": "Neo Brutalism",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Neo Brutalism: Neobrutalismo editoriale, non un'interfaccia. Tipografia sans molto pesante, proporzioni naturali, su poche campiture cromatiche uniformi, contorni neri marcati e ombre nere dure spostate senza blur. Una relazione chiara di incastri o scarto fra le masse; colore piatto, asimmetria e forte contrasto. Il testo domina e ha un unico campo di lettura, senza trattare ogni parola come sticker. Niente 3D realistico, grana, finestre UI o pulsanti. Specifica compositiva per questa prova: Campi ciano e lilla a incastro, un solo campo della frase, sagoma nera dura e pochi contrappunti color arancio; un vettore di scarto suggerisce deviazione. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "neo-brutalism/B.png",
+    "preview": "preview/neo-brutalism-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "6829431585f55aa0f631c6c8ae8fafc107c851469b296e6629940172c1a43d94",
+    "quote_visual_check": "esatta",
+    "observation": "Piani cromatici e ombre dure; accento più fumettistico."
+  },
+  {
+    "id": "neo-brutalism",
+    "name": "Neo Brutalism",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Neo Brutalism: Neobrutalismo editoriale, non un'interfaccia. Tipografia sans molto pesante, proporzioni naturali, su poche campiture cromatiche uniformi, contorni neri marcati e ombre nere dure spostate senza blur. Una relazione chiara di incastri o scarto fra le masse; colore piatto, asimmetria e forte contrasto. Il testo domina e ha un unico campo di lettura, senza trattare ogni parola come sticker. Niente 3D realistico, grana, finestre UI o pulsanti. Specifica compositiva per questa prova: Un grande campo di lettura avorio con un solo piano verde elettrico contornato e traslato che preme da un margine; accento rosa e ombra nera. Diminuisci elementi grafici, non sacrificare leggibilità. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "neo-brutalism/C.png",
+    "preview": "preview/neo-brutalism-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "39c4156c3c3a8e3a61479cf82eb963592c315679643fdede6bc5d46b3cfe4aec",
+    "quote_visual_check": "esatta",
+    "observation": "Riconoscibile con campo ampio: ottima gestione del testo."
+  },
+  {
+    "id": "kinetic-impact",
+    "name": "Kinetic Impact",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Kinetic Impact: Fotocomposizione editoriale cinematografica ad alta energia. Una situazione fotografica credibile, con elemento molto grande a fuoco in primo piano e profondità, prospettiva dinamica, scie e mosso selettivo nella stessa direzione di forza. Fondo quasi nero, fascia di luce colorata; una sans pesante inclinata chiara, monumentale, integrata nella stessa traiettoria, perfettamente intellegibile e nitida. Niente loghi, grana o retino. Non nascondere parole. Specifica compositiva per questa prova: Un portale di vetro che si apre in una prospettiva accelerata; un frammento di luce verde intenso attraversa il buio, prospettiva molto ravvicinata; lettering segue la direzione. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "kinetic-impact/A.png",
+    "preview": "preview/kinetic-impact-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "9ca5311efe3cf6f0b30f242e21f69fc523322ef1471f05e72fbb59c608a4ef04",
+    "quote_visual_check": "esatta",
+    "observation": "Prospettiva, vetro e lettering monumentale: forza cinetica chiara."
+  },
+  {
+    "id": "kinetic-impact",
+    "name": "Kinetic Impact",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Kinetic Impact: Fotocomposizione editoriale cinematografica ad alta energia. Una situazione fotografica credibile, con elemento molto grande a fuoco in primo piano e profondità, prospettiva dinamica, scie e mosso selettivo nella stessa direzione di forza. Fondo quasi nero, fascia di luce colorata; una sans pesante inclinata chiara, monumentale, integrata nella stessa traiettoria, perfettamente intellegibile e nitida. Niente loghi, grana o retino. Non nascondere parole. Specifica compositiva per questa prova: Una sfera metallica lucida che devia con un rimbalzo attraverso getti d'acqua, scie arancio e luce radente, un solo contatto nitido e profondo; il lettering monumentale inclina lungo la traiettoria. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "kinetic-impact/B.png",
+    "preview": "preview/kinetic-impact-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "93a692d42a3c6f728132cc300a59e8101613483c12c9ae48745419319bb76d22",
+    "quote_visual_check": "esatta",
+    "observation": "Rimbalzo sferico, traiettoria, testo nitido e leggibile."
+  },
+  {
+    "id": "kinetic-impact",
+    "name": "Kinetic Impact",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Kinetic Impact: Fotocomposizione editoriale cinematografica ad alta energia. Una situazione fotografica credibile, con elemento molto grande a fuoco in primo piano e profondità, prospettiva dinamica, scie e mosso selettivo nella stessa direzione di forza. Fondo quasi nero, fascia di luce colorata; una sans pesante inclinata chiara, monumentale, integrata nella stessa traiettoria, perfettamente intellegibile e nitida. Niente loghi, grana o retino. Non nascondere parole. Specifica compositiva per questa prova: Un nastro di carta bianca che cambia direzione attraversando piani di luce blu, primo piano netto e profondità. Pochi effetti, grande zona tonale calma per il testo lungo, lettering forte leggibile. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "kinetic-impact/C.png",
+    "preview": "preview/kinetic-impact-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "c8b64598e92b74188d077863bd657c1883667af99c59dcf36a7a501ff3df3d9e",
+    "quote_visual_check": "esatta",
+    "observation": "Lettere scure sul nastro bianco: deviazione cromatica funzionale, integrazione potente."
+  },
+  {
+    "id": "type-and-line",
+    "name": "Type & Line",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Type & Line: Manifesto tipografico grafico, superficie piatta. Due masse della stessa frase in sans ultra-condensata, alta e pesante, poste su bordi contrapposti o sfalsati, con lunga pausa centrale; mantenere proporzioni naturali. Un'unica famiglia geometricamente coerente di sottilissimi contorni continui attraversa il vuoto, incontra almeno alcuni glifi e cambia contrasto soltanto sui glifi stessi. Tutto il testo ha un unico colore; nessuna campitura geometrica, solo filo. Composizione rigorosa, alti contrasti, nessuna texture, ombra, foto o decorazione. Specifica compositiva per questa prova: «La curiosità» in alto e «apre varchi.» in basso, una sequenza di portali aperti sottili tra i due poli; fondo indaco, parole lime pallido, filo in contrasto invertito sulle lettere. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "type-and-line/A.png",
+    "preview": "preview/type-and-line-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "f88e6a8c5c9683947530d5247cb39513572fecb9303d160cd1c43aeaecb3a2a2",
+    "quote_visual_check": "esatta",
+    "observation": "Due masse estreme e portali: contatto più che vero attraversamento dei glifi."
+  },
+  {
+    "id": "type-and-line",
+    "name": "Type & Line",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Type & Line: Manifesto tipografico grafico, superficie piatta. Due masse della stessa frase in sans ultra-condensata, alta e pesante, poste su bordi contrapposti o sfalsati, con lunga pausa centrale; mantenere proporzioni naturali. Un'unica famiglia geometricamente coerente di sottilissimi contorni continui attraversa il vuoto, incontra almeno alcuni glifi e cambia contrasto soltanto sui glifi stessi. Tutto il testo ha un unico colore; nessuna campitura geometrica, solo filo. Composizione rigorosa, alti contrasti, nessuna texture, ombra, foto o decorazione. Specifica compositiva per questa prova: Apertura in alto a sinistra, chiusa in basso sul lato opposto; tracciati sottili paralleli che cambiano direzione e incontrano alcune aste; fondo crema, testo nero, filo nero e crema sovrapposto. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "type-and-line/B.png",
+    "preview": "preview/type-and-line-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "21362173dc5e646944c322e72558e9b6112dddd575612006197ee62bfcffa4e1",
+    "quote_visual_check": "esatta",
+    "observation": "Incroci e inversione del contrasto; attenzione ai margini stretti."
+  },
+  {
+    "id": "type-and-line",
+    "name": "Type & Line",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Type & Line: Manifesto tipografico grafico, superficie piatta. Due masse della stessa frase in sans ultra-condensata, alta e pesante, poste su bordi contrapposti o sfalsati, con lunga pausa centrale; mantenere proporzioni naturali. Un'unica famiglia geometricamente coerente di sottilissimi contorni continui attraversa il vuoto, incontra almeno alcuni glifi e cambia contrasto soltanto sui glifi stessi. Tutto il testo ha un unico colore; nessuna campitura geometrica, solo filo. Composizione rigorosa, alti contrasti, nessuna texture, ombra, foto o decorazione. Specifica compositiva per questa prova: Dividi la frase lunga in due gruppi sintattici chiari, uno all'estremità superiore e l'altro inferiore, con linee ellittiche eccentriche sottilissime che scorrono tra le masse. Fondo verde scuro, parole crema; mantieni esatta la sequenza, senza stringere i caratteri artificialmente. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "type-and-line/C.png",
+    "preview": "preview/type-and-line-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "df82a6c8b7bb5754937b348ed86e2e56f3f6cb7356c02ad2856af12b3ae206b6",
+    "quote_visual_check": "esatta",
+    "observation": "Ellissi e inversione sulle aste, testo lungo ancora riconoscibile."
+  },
+  {
+    "id": "filament-collage",
+    "name": "Filament Collage",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Filament Collage: Collage editoriale arioso, non una pagina di diario, un solo soggetto riconoscibile assemblato da ritagli fotografici a forte contrasto e carta o texture stampate di bordi percepibili; una composizione molto controllata con spazio negativo ampio e sfondo chiaro quieto. Filamenti lunghi, sottilissimi e continui, simili a filo tessile o china filiforme, formano una traiettoria precisa che attraversa e collega frammenti e vuoto; sono l'invariante dominante. Retino solo locale. Citazione in tipografia editoriale composta e sobria, leggibile e non manoscritta, senza sbavature o pennellate gestuali. Niente pittura tormentata, scarabocchi, impasti, quaderno, bordo o etichette. Specifica compositiva per questa prova: Collage di una porta semiaperta costruita con frammenti fotografici di legno e un foglio lacerato, su avorio; filamenti rossi e neri lunghi si incurvano dal varco nello spazio aperto. Tipografia nera nitida. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "filament-collage/A.png",
+    "preview": "preview/filament-collage-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "ca558551ca00bdc39eba5f01ffb4647d1c3d7b79e1426385557909cdce50010c",
+    "quote_visual_check": "esatta",
+    "observation": "Ritagli, porta, fili rossi e neri, spazio ampio e serif composta."
+  },
+  {
+    "id": "filament-collage",
+    "name": "Filament Collage",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Filament Collage: Collage editoriale arioso, non una pagina di diario, un solo soggetto riconoscibile assemblato da ritagli fotografici a forte contrasto e carta o texture stampate di bordi percepibili; una composizione molto controllata con spazio negativo ampio e sfondo chiaro quieto. Filamenti lunghi, sottilissimi e continui, simili a filo tessile o china filiforme, formano una traiettoria precisa che attraversa e collega frammenti e vuoto; sono l'invariante dominante. Retino solo locale. Citazione in tipografia editoriale composta e sobria, leggibile e non manoscritta, senza sbavature o pennellate gestuali. Niente pittura tormentata, scarabocchi, impasti, quaderno, bordo o etichette. Specifica compositiva per questa prova: Un uccello in volo costruito da piccole fotografie di ala, metallo e carta strappata, asimmetrico; filamenti sottili di un blu acceso cambiano percorso e collegano i ritagli. Fondo grigio caldo e testo composto. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "filament-collage/B.png",
+    "preview": "preview/filament-collage-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "3cb8f7744bc95f2d2a910d6c6373597c23ad9180e41582567482f368ef8160c7",
+    "quote_visual_check": "esatta",
+    "observation": "Uccello di frammenti fotografici, fili blu e composizione controllata."
+  },
+  {
+    "id": "filament-collage",
+    "name": "Filament Collage",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Filament Collage: Collage editoriale arioso, non una pagina di diario, un solo soggetto riconoscibile assemblato da ritagli fotografici a forte contrasto e carta o texture stampate di bordi percepibili; una composizione molto controllata con spazio negativo ampio e sfondo chiaro quieto. Filamenti lunghi, sottilissimi e continui, simili a filo tessile o china filiforme, formano una traiettoria precisa che attraversa e collega frammenti e vuoto; sono l'invariante dominante. Retino solo locale. Citazione in tipografia editoriale composta e sobria, leggibile e non manoscritta, senza sbavature o pennellate gestuali. Niente pittura tormentata, scarabocchi, impasti, quaderno, bordo o etichette. Specifica compositiva per questa prova: Soggetto composito di un occhio e una lente di ingrandimento in ritagli fotografici, con traiettorie filiformi lunghe e oculate che raccordano i frammenti. Fondo avorio ampio, pochissimi ritagli scuri, linee ruggine; ampio campo di testo tipografico. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "filament-collage/C.png",
+    "preview": "preview/filament-collage-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "96a10f7c3a7861b66b383cbebb105a3b19a7c763e2062ddaf70548878c235f3f",
+    "quote_visual_check": "esatta",
+    "observation": "Serif, occhio e lente, filo ruggine: identità conservata sul testo lungo."
+  },
+  {
+    "id": "art-journal",
+    "name": "Art Journal",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Art Journal: Pagina intera d'artista adulta e introspettiva in tecnica mista, non collage fotografico editoriale. Disegno a mano incompleto, tracce di grafite, inchiostro, pennellata opaca, graffi e cancellature materiche, materia sovrapposta che racconta un processo mentale; la frase è autentico lettering a mano gestuale, irregolare per pressione, ma ben leggibile, integrato nella pagina. Tensioni locali e pause, densità gestuale asimmetrica, niente tipografia composta, nessun ritaglio fotografico riconoscibile, nessun filo lungo e levigato. Nessuna rilegatura, righe quaderno, date o pseudo annotazioni. Evita l'effetto scrapbooking e il tratto infantile. Specifica compositiva per questa prova: Una porta schizzata quasi cancellata in nero, grafite, strappi di carta senza fotografie e segni tormentati di rosso scuro; la mano scrive direttamente tra gli strati, ampio respiro non patinato. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "art-journal/A.png",
+    "preview": "preview/art-journal-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "271c19a6e700b83c18ebcd33b181807f24f8aa95873c1cf68d17552ea7c22cce",
+    "quote_visual_check": "esatta",
+    "observation": "Grafite, pittura e segno gestuale integrati nella materia."
+  },
+  {
+    "id": "art-journal",
+    "name": "Art Journal",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Art Journal: Pagina intera d'artista adulta e introspettiva in tecnica mista, non collage fotografico editoriale. Disegno a mano incompleto, tracce di grafite, inchiostro, pennellata opaca, graffi e cancellature materiche, materia sovrapposta che racconta un processo mentale; la frase è autentico lettering a mano gestuale, irregolare per pressione, ma ben leggibile, integrato nella pagina. Tensioni locali e pause, densità gestuale asimmetrica, niente tipografia composta, nessun ritaglio fotografico riconoscibile, nessun filo lungo e levigato. Nessuna rilegatura, righe quaderno, date o pseudo annotazioni. Evita l'effetto scrapbooking e il tratto infantile. Specifica compositiva per questa prova: Disegno espressivo di un percorso spezzato, segni di correzione, gesto pittorico ocra e indaco; lettering gestuale scuro ritmato ma leggibile, apparentemente inciso nella materia. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "art-journal/B.png",
+    "preview": "preview/art-journal-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "39f8137c7af476eda1a1abce75c17c7c3d2c60d3fd5f64a974f47b3fbc3a0114",
+    "quote_visual_check": "esatta",
+    "observation": "Segni e lettering manuale: buona coerenza, freccia un po’ esplicativa."
+  },
+  {
+    "id": "art-journal",
+    "name": "Art Journal",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Art Journal: Pagina intera d'artista adulta e introspettiva in tecnica mista, non collage fotografico editoriale. Disegno a mano incompleto, tracce di grafite, inchiostro, pennellata opaca, graffi e cancellature materiche, materia sovrapposta che racconta un processo mentale; la frase è autentico lettering a mano gestuale, irregolare per pressione, ma ben leggibile, integrato nella pagina. Tensioni locali e pause, densità gestuale asimmetrica, niente tipografia composta, nessun ritaglio fotografico riconoscibile, nessun filo lungo e levigato. Nessuna rilegatura, righe quaderno, date o pseudo annotazioni. Evita l'effetto scrapbooking e il tratto infantile. Specifica compositiva per questa prova: Studi a grafite di profili e punti di vista incompleti, una velatura blu-grigia scrostata e tocchi bruciati; fondo carta con ampie zone luminose. Testo lungo scritto a mano con misura, più pause, pochi segni senza collisioni. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "art-journal/C.png",
+    "preview": "preview/art-journal-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "d943ab2da252adb6b54066334a3fee86a29f213a5e1f92795299daa730396ed6",
+    "quote_visual_check": "esatta",
+    "observation": "Strati blu e ocra con grafite; corsivo leggibile, meno tormentato."
+  },
+  {
+    "id": "saturated-photo",
+    "name": "Saturated Photo",
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «La curiosità apre varchi.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Saturated Photo: Fotografia a toni continui a piena pagina, soggetto e fondo interamente virati in una singola tonalità intensa e altamente satura; ombre profonde, luci e mezzi toni leggibili, materia fotografica credibile. La frase grande si sovrappone direttamente alla fotografia, letterforms nitide e leggibili nelle aree tonali calme. Identità fondata sul viraggio monocromatico, non retino, non duotone a pallini, non motion blur. Nessun pannello, texture artificiale o logo. Specifica compositiva per questa prova: Fotografia macro di una fessura con luce fra due superfici metalliche, interamente rosso carminio saturo con ombre quasi nere; testo in crema chiara, sans condensata ma leggibile. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "saturated-photo/A.png",
+    "preview": "preview/saturated-photo-A.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "6c9bb1ad9ecdd403c6cde5c9a6da74ebaaa4629353317b46023c4952ca30819f",
+    "quote_visual_check": "esatta",
+    "observation": "Rosso saturo, fotografia continua e tipografia molto evidente."
+  },
+  {
+    "id": "saturated-photo",
+    "name": "Saturated Photo",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Saturated Photo: Fotografia a toni continui a piena pagina, soggetto e fondo interamente virati in una singola tonalità intensa e altamente satura; ombre profonde, luci e mezzi toni leggibili, materia fotografica credibile. La frase grande si sovrappone direttamente alla fotografia, letterforms nitide e leggibili nelle aree tonali calme. Identità fondata sul viraggio monocromatico, non retino, non duotone a pallini, non motion blur. Nessun pannello, texture artificiale o logo. Specifica compositiva per questa prova: Fotografia di una strada sinuosa che devia oltre una cresta, tutta in blu cobalto saturo, neri profondi, lettering bianco pesante, in diretto rapporto con la strada; ferma e nitida. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "saturated-photo/B.png",
+    "preview": "preview/saturated-photo-B.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "372bf5699e83c571be358765a8f29e95b005010471fd9f7f26dd43a9a6619a79",
+    "quote_visual_check": "esatta",
+    "observation": "Strada nitida e viraggio cobalto; efficace ma convenzionale."
+  },
+  {
+    "id": "saturated-photo",
+    "name": "Saturated Photo",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea una singola quote card editoriale completa, verticale 4:5, flat artwork direttamente a piena pagina (non mockup né griglia). Il solo testo da stampare, esattamente e una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano il testo nel prompt e NON vanno stampati. Conserva esattamente punteggiatura, accenti e maiuscole/minuscole; a capo naturali senza distorcere glifi. Nessuna attribuzione, firma, logo, testo aggiuntivo o nome dello stile. Stile Saturated Photo: Fotografia a toni continui a piena pagina, soggetto e fondo interamente virati in una singola tonalità intensa e altamente satura; ombre profonde, luci e mezzi toni leggibili, materia fotografica credibile. La frase grande si sovrappone direttamente alla fotografia, letterforms nitide e leggibili nelle aree tonali calme. Identità fondata sul viraggio monocromatico, non retino, non duotone a pallini, non motion blur. Nessun pannello, texture artificiale o logo. Specifica compositiva per questa prova: Fotografia ravvicinata di una lente attraverso la quale cambia il punto di vista su un ambiente; viraggio interamente viola intenso, ombre scure e sfumature fotografiche credibili. Testo chiaro grande, ben articolato sul campo tonale ampio. La frase deve rimanere il primo elemento leggibile anche su telefono.",
+    "file": "saturated-photo/C.png",
+    "preview": "preview/saturated-photo-C.jpg",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "73852c256f040441ed40a43278b1b550f9796fd6eb911f2a77f596b44d46c21b",
+    "quote_visual_check": "esatta",
+    "observation": "Lente e viola intenso; contrasto buono, formula fotografica generica."
+  }
+]

@@ -1,55 +1,71 @@
 Design Style:
   Name: Filament Collage
-  Status: Nome provvisorio; studio sperimentale nell'archivio di lavoro
+  Status: Profilo consolidato nello studio comparativo del 29 novembre 2026
   Concept: >
-    Una citazione dialoga con una figura o un oggetto costruito attraverso
-    frammenti fotografici, carta e campiture materiche. Filamenti sottili
-    attraversano la forma e il vuoto, creando una composizione ariosa e inquieta.
+    Collage editoriale arioso e controllato. Un soggetto riconoscibile,
+    costruito da frammenti fotografici e carta, dialoga con una citazione
+    composta tipograficamente. Filamenti lunghi, sottili e continui
+    attraversano e connettono la figura, i frammenti e lo spazio negativo.
+    Questa relazione filiforme è l'invariante visiva dello stile.
   Reference Basis:
-    Notes: note-prova-1.md
+    Notes: note-test-comparativo-20261129.md
     Transfer: >
-      Rielaborare filamenti liberi, contrasti fra fotografia o disegno e
-      campiture, texture puntuali e ampi vuoti delle due immagini. Non
-      riprodurre volti, soggetti, identità, gesti o composizioni specifici.
+      Rielaborare la tensione tra collage fotografico, trame locali, fili
+      continui e vuoto. Non riprodurre volti, soggetti, identità, gesti o
+      composizioni specifici dei riferimenti. Le prove comparative
+      consolidano la differenza da Art Journal: fotografia ricomposta,
+      rigore editoriale e linee connettive, non segno pittorico gestuale.
   Canvas:
     Ratio: '4:5'
     Output: Quote card editoriale piatta a piena pagina.
     Adaptation: Ricomporre frase, figura e traiettorie per ogni formato.
-  Mood: [Editoriale, Sospeso, Gestuale, Essenziale, Sperimentale]
+  Mood: [Editoriale, Sospeso, Controllato, Essenziale, Sperimentale]
   Color Palette:
     Fixed Colors: false
     Roles: >
-      Un fondo quieto, una figura a forte contrasto e una o due linee di
-      accento. Avorio, nero, grigi e rosso sono un esempio, non vincoli.
+      Un fondo quieto, una figura a forte contrasto e uno o due accenti
+      filiformi. Avorio, nero, grigi, rosso o blu sono esempi, non vincoli.
+      Scegliere toni in relazione alla citazione, con spazio negativo ampio.
   Typography:
     Quote: >
       La citazione è la prima lettura, sufficientemente grande e contrastata.
-      Scegliere il carattere in relazione alla frase, mantenendo una sequenza
-      chiara e spazi corretti. Preservare esattamente parole, maiuscole,
+      Usare tipografia editoriale composta, sobria e non manoscritta.
+      Scegliere carattere e ritmo in relazione alla frase, con a capo naturali,
+      spazi corretti e glifi integri. Preservare esattamente parole, maiuscole,
       accenti e punteggiatura una sola volta; non aggiungere virgolette.
-    Attribution: Solo se fornita o verificata, subordinata e leggibile.
+    Attribution: Solo se fornita o verificata, subordinata, leggibile e allineata a destra.
   Layout:
     Composition: >
-      Un soggetto riconoscibile interagisce con linee sottili, frammenti e
-      una quantità limitata di pattern. Variare posizione e scala secondo
-      la frase, lasciando consistenti intervalli di fondo.
+      Un solo nucleo figurativo riconoscibile, assemblato da ritagli
+      fotografici con bordi percepibili, carta e trame puntuali. Variare
+      posizione e scala secondo la frase, lasciando consistenti intervalli
+      di fondo quieto. Per citazioni lunghe, ampliare il campo tipografico
+      e ridurre la densità del collage senza rinunciare ai filamenti.
     Integration: >
-      I filamenti possono attraversare o uscire dalla figura; non devono
-      compromettere la lettura delle parole. La figura è subordinata alla
-      citazione senza ridursi a un'icona generica.
+      I fili collegano ritagli e spazi, possono attraversare o prolungare
+      la figura e non devono compromettere la lettura delle parole. La
+      figura è subordinata alla citazione, senza ridursi a un'icona
+      generica né a una semplice illustrazione separata.
   Imagery:
     Subject: >
       Persona, animale, oggetto o forma pertinenti alla citazione; il
       ritratto non è obbligatorio. Non usare volti riconoscibili o fotografie
       tratte dai riferimenti come contenuti riutilizzabili.
     Treatment: >
-      Combina frammenti fotografici, carta strappata, tessuti o superfici
-      stampate con pittura e silhouette. Rendere visibili i bordi e le
-      sovrapposizioni materiche; tratteggi, retini e punti restano locali.
+      Assemblare frammenti fotografici, carta strappata, tessuti o superfici
+      stampate. Rendere visibili bordi e sovrapposizioni materiche; il
+      fotomontaggio è costitutivo, non sostituibile con un disegno a mano
+      predominante. Tratteggi, retini e punti restano locali.
   Effects:
-    Lines: Sottili traiettorie gestuali a lunghezza e curvatura variabili.
+    Lines: >
+      Filamenti lunghi, sottilissimi e continui, simili a filo tessile o
+      china filiforme, con traiettorie calibrate che raccordano figura
+      e vuoto; non tratteggi, graffi, scarabocchi o svolazzi ornamentali.
     Space: Campi di carta o colore quieti che lasciano respirare figura e testo.
-    Exclusions: Niente pattern uniforme, cornici obbligatorie o filamenti che oscurano parole.
+    Exclusions: >
+      Nessuna pittura gestuale o tormentata, lettering manuale, impasto,
+      sfondo uniformemente decorato, cornice o elemento da quaderno.
+      Evitare filamenti che oscurano parole.
   Content Contract:
     quote: Citazione completa ed esatta, una sola volta.
     author: Solo se fornito o verificato.
@@ -57,8 +73,13 @@ Design Style:
   Production:
     Preferred Mode: generative
     Validation Status: >
-      Due prove con rondine e una frase breve. La prima aggiunge virgolette;
-      la seconda mostra carta, frammenti fotografici e retini, con frase
-      corretta e senza virgolette, ma il testo rimane su un blocco distinto.
-      Le superfici sono simulate; non sono verificate ripetibilità,
-      leggibilità mobile o resa con altre frasi e soggetti.
+      Tre generazioni indipendenti del 29 novembre 2026, con citazioni di
+      lunghezza crescente e soggetti differenti: una porta semiaperta, un
+      uccello in volo, un occhio con lente. Tutte e tre riportano la citazione
+      esatta nella verifica visiva registrata, con fotografia ricomposta,
+      tipografia composta, spazio negativo e filamenti connettivi.
+      La distinzione da Art Journal è riuscita nel confronto su tutte e tre
+      le frasi. I soggetti e i colori restano esempi. Le superfici sono
+      simulate; leggibilità a scala telefono su un dispositivo reale,
+      altri formati e ripetibilità su una popolazione più ampia non sono
+      certificati.

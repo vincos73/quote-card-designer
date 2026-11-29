@@ -1,9 +1,9 @@
 {
-  "catalog_version": "2026-10-29",
-  "v1_catalog_version": "0.5.0",
-  "generated_at_utc": "2026-10-29T18:41:58.336320+00:00",
+  "catalog_version": "2026-11-29",
+  "v1_catalog_version": "0.5.8",
+  "generated_at_utc": "2026-11-29T17:46:26.053217+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
-  "release_candidate_count": 103,
+  "release_candidate_count": 111,
   "release_candidate_ids": [
     "neon-collage",
     "digital-blueprint",
@@ -107,7 +107,15 @@
     "tech-mechanism",
     "eco-print",
     "oneline",
-    "notebook-sketch"
+    "notebook-sketch",
+    "neo-brutalism",
+    "type-and-line",
+    "filament-collage",
+    "art-journal",
+    "grottesco-editoriale-doppia-lettura",
+    "editorial-matrix",
+    "ascii-metamorphosis",
+    "code-veil"
   ],
   "experimental_count": 0,
   "experimental_ids": [],
@@ -249,12 +257,19 @@
     },
     {
       "style_id": "neo-industrial",
-      "source_gallery_asset": "assets/neo-industrial.jpg",
+      "source_native_png": "outputs/studio-industrial-editorial-2026-11-29/neo-industrial-stratificato/A.png",
+      "source_native_sha256": "d118b49887fb0841734ae1a6229520312aa2b7b90ca178c8c9f97f5a550a5378",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio Industrial & Editorial 2026-11-29, Neo Industrial stratificato, prova A",
       "asset_path": "assets/neo-industrial.jpg",
-      "asset_sha256": "f155e0acb1ba1fe403df7f179f44b0bf5c1b609a64a78e94f1e4d7675af1e294",
+      "asset_sha256": "c70a487f092907cd12caf85ef264b08c93d2f480dbd64343cc62b66e937cf6c0",
       "asset_width": 800,
       "asset_height": 1000,
-      "asset_bytes": 102704
+      "asset_bytes": 166450,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px",
+      "previous_asset_archive": "outputs/studio-industrial-editorial-2026-11-29/neo-industrial-attuale/preview-v1-precedente-20261129.jpg",
+      "previous_manifest_record_archive": "outputs/studio-industrial-editorial-2026-11-29/neo-industrial-attuale/asset-manifest-record-v1-precedente-20261129.json"
     },
     {
       "style_id": "wireframe-library",
@@ -1250,7 +1265,136 @@
       "asset_width": 800,
       "asset_height": 1000,
       "asset_bytes": 263908
+    },
+    {
+      "style_id": "neo-brutalism",
+      "source_native_png": "outputs/studio-candidati-2026-11-29/neo-brutalism/B.png",
+      "source_native_sha256": "6829431585f55aa0f631c6c8ae8fafc107c851469b296e6629940172c1a43d94",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio 2026-11-29, prova B",
+      "asset_path": "assets/neo-brutalism.jpg",
+      "asset_sha256": "0d8cff9f928f6ebfc0e8e2e98ea20f188746c7c56f043f16b84f6c26713bc60b",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 231171,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "type-and-line",
+      "source_native_png": "outputs/studio-candidati-2026-11-29/type-and-line/B.png",
+      "source_native_sha256": "21362173dc5e646944c322e72558e9b6112dddd575612006197ee62bfcffa4e1",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio 2026-11-29, prova B",
+      "asset_path": "assets/type-and-line.jpg",
+      "asset_sha256": "6afa0a8f9ff2e422c1efdbf9a972bebe3aa1f13c24724cc206ceaef990d4e8c6",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 183932,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "filament-collage",
+      "source_native_png": "outputs/studio-candidati-2026-11-29/filament-collage/B.png",
+      "source_native_sha256": "3cb8f7744bc95f2d2a910d6c6373597c23ad9180e41582567482f368ef8160c7",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio 2026-11-29, prova B",
+      "asset_path": "assets/filament-collage.jpg",
+      "asset_sha256": "3de7476550716d6a1327b873d153fe4dad8c5c7e53ad07b825406b9aa3a83dac",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 191042,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "art-journal",
+      "source_native_png": "outputs/studio-candidati-2026-11-29/art-journal/A.png",
+      "source_native_sha256": "271c19a6e700b83c18ebcd33b181807f24f8aa95873c1cf68d17552ea7c22cce",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio 2026-11-29, prova A",
+      "asset_path": "assets/art-journal.jpg",
+      "asset_sha256": "d70d05f6a5cc7bd417b06f5f71216aff8df7bdfbad9801f54263ce3b96252fa9",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 486694,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "grottesco-editoriale-doppia-lettura",
+      "source_native_png": "outputs/studio-modern-minimalism-2026-11-29/contrappunto-con-filetti/B.png",
+      "source_native_sha256": "6b6dfee9ee96f120a84445533ded24f55c414e84b6384b0f4612c2a8457dc109",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio Modern Minimalism 2026-11-29, revisione con filetti sfalsati, prova B",
+      "asset_path": "assets/grottesco-editoriale-doppia-lettura.jpg",
+      "asset_sha256": "d51f6ffb1b7a609e263a2ef6ad46b10d6093256cecadf58ed8780e740a064036",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 156508,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "editorial-matrix",
+      "source_native_png": "outputs/studio-industrial-editorial-2026-11-29/editorial-matrix-rifinito/B.png",
+      "source_native_sha256": "654f6f67f6f3ea6990d1f35b8fc0defbe90e942032bc0ee622cec96f012d47c5",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio Editorial Matrix rifinito 2026-11-29, prova B",
+      "asset_path": "assets/editorial-matrix.jpg",
+      "asset_sha256": "b526793d48ec3d5bdca43a85371a4da465c858eaf49b0b61300ab876f51c88b9",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 220921,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "ascii-metamorphosis",
+      "source_native_png": "outputs/studio-ascii-font-2026-11-29/validazione/ascii-metamorphosis/B.png",
+      "source_native_sha256": "45266f2025696d431fc26f97faef5f109297481eec86e112334ec39a5f465f9e",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, validazione ASCII Metamorphosis 2026-11-29, prova B",
+      "asset_path": "assets/ascii-metamorphosis.jpg",
+      "asset_sha256": "0272fd62d55807745f9fcbfd572bf2e2db1b78e975c694bd644e8e873e7c8ad7",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 377891,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "code-veil",
+      "source_native_png": "outputs/studio-code-veil-2026-11-29/A-r2.png",
+      "source_native_sha256": "55f7b3ad28e5f1e43286e46de34365cfa50ee14352a429df72aac10c5123c443",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio Code Veil 2026-11-29, prova A-r2 con velatura accentuata",
+      "asset_path": "assets/code-veil.jpg",
+      "asset_sha256": "0dba40f483a24193a06dfd5b1e8f72f0bf92fc1fdbaa47d4600493a3a11b533e",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 212190,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px"
     }
   ],
-  "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4"
+  "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4",
+  "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte.",
+  "local_release_update": {
+    "version": "0.5.8",
+    "base_version": "0.5.7",
+    "base_commit": "97d36d6f5239d8309a23663bc6f1d2629efad6fa",
+    "release_commit": null,
+    "new_style_ids": [
+      "grottesco-editoriale-doppia-lettura",
+      "editorial-matrix",
+      "ascii-metamorphosis",
+      "code-veil"
+    ],
+    "restored_style_ids": [
+      "ascii-editorial"
+    ],
+    "published": false
+  }
 }

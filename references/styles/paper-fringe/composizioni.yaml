@@ -1,0 +1,39 @@
+Composition Library:
+  Style Name: Paper Fringe
+  Selection:
+    Basis: >
+      Scegliere fra un asse centrale continuo e righe sfalsate in base al
+      ritmo della frase e allo spazio offerto dal formato.
+  Families:
+    - id: colonna-sull-orlo
+      Name: Colonna sull'orlo
+      Use When: La frase può raccogliersi in una colonna e chiudersi con un gruppo di parole forte.
+      Structure: >
+        Centrare le righe attraverso più strisce. Abbassare la conclusione
+        fino all'orlo della frangia, con una parte delle lettere sulla carta
+        colorata e una parte sul fondo chiaro. Far passare pochi bordi davanti
+        ai glifi nelle righe superiori.
+      Text Adaptation: >
+        Conservare le parole intere e variare la larghezza della colonna secondo
+        gli a capo naturali. Un nome presente chiude a destra al riparo dalle pieghe.
+      Format Adaptation: >
+        In verticale articolare più righe lungo la frangia. In un campo ampio
+        accorpare i gruppi e ricalibrare la lunghezza delle strisce perché il
+        cambio di fondo cada ancora sull'ultima riga.
+    - id: righe-sfalsate
+      Name: Righe sfalsate
+      Use When: Il testo ha due o più gruppi di senso che si possono leggere in successione nel quadrato.
+      Structure: >
+        Sfalsare lateralmente gli inizi delle righe lungo la frangia. Un primo
+        gruppo emerge davanti a più strisce, mentre nel successivo un margine
+        copre parte di una lettera. Gli spostamenti seguono il ritmo sintattico
+        e mantengono una lettura continua dall'alto in basso.
+      Text Adaptation: >
+        Per i gruppi lunghi ridurre lo scarto laterale e trovare un punto di
+        a capo. Tenere la punteggiatura visibile anche quando cade vicino a
+        un bordo verticale.
+      Format Adaptation: >
+        Nel quadrato regolare lo scarto fra le righe e lasciare visibili
+        alcuni lembi sul fondo. In verticale avvicinare gli assi e sviluppare
+        le righe in altezza. Nei formati larghi distribuire le strisce su
+        tutta la larghezza e ricalcolare gli incroci con le parole.

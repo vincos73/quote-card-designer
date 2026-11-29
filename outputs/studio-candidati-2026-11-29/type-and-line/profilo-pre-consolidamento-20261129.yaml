@@ -1,0 +1,59 @@
+Design Style:
+  Name: Type & Line
+  Concept: >
+    Due masse di lettere alte e strette si fronteggiano lungo i bordi del
+    manifesto. Un disegno geometrico a filo attraversa la pausa tra le parole
+    e prosegue sulle aste, cambiando contrasto nel punto di contatto.
+  Canvas:
+    Ratio: '4:5'
+    Output: Quote card tipografica a piena pagina.
+  Mood: [Nitido, Monumentale, Misurato]
+  Color Palette:
+    Selection: >
+      Scegliere la palette per il tono della frase o adottare i colori
+      richiesti. Assegnare un colore uniforme al fondo e un solo inchiostro,
+      ben distinto dal fondo, a tutta la citazione.
+    Line: >
+      Scegliere un tono leggibile per il filo sul campo aperto. Soltanto il
+      segmento che passa sulla lettera cambia contrasto, anche riprendendo
+      il colore del fondo. La campitura del glifo resta uniforme.
+  Typography:
+    Quote: >
+      Sans ultra-condensata da manifesto, di peso forte, con glifi disegnati
+      stretti e controforme alte e aperte. Usare maiuscole e minuscole
+      dell'originale. Correggere gli a capo o il corpo per la capienza e
+      mantenere le proporzioni, la crenatura ottica e gli spazi tra parole.
+    Attribution: >
+      Solo se fornita o verificata. Sans più piccola e visivamente leggera
+      su un asse destro, in una zona di fondo dove il filo lasci leggibile
+      il nome. In sua assenza restituire lo spazio alla composizione.
+  Layout:
+    Hierarchy: >
+      Le due masse appartengono alla stessa frase e ne conservano la sequenza.
+      Un intervallo ampio le distanzia. Un breve raccordo laterale è possibile
+      quando il testo contiene un gruppo adatto. Il perimetro della pagina
+      può tagliare il disegno, lasciando intere le parole.
+    Crossings: >
+      Disegnare insieme traiettorie e ingombri delle lettere. Almeno un tratto
+      attraversa il vuoto e incontra alcuni glifi. All'ingresso e all'uscita
+      di un'asta cambiare il contrasto del filo senza interromperne il percorso.
+      Preservare controforme, punteggiatura e accenti.
+  Elements:
+    Geometry: >
+      Scegliere un'unica famiglia geometrica per la frase e svilupparne una
+      relazione riconoscibile, per esempio tangenza, traslazione, rotazione
+      o apertura progressiva. Cerchi eccentrici, portali rettangolari aperti
+      e altri tracciati coerenti sono possibilità. La struttura e i suoi vuoti
+      devono poter essere seguiti con lo sguardo.
+  Effects:
+    Linework: Tratto molto sottile a spessore costante, nitido e continuo anche nel passaggio sui glifi.
+    Surface: Superficie piatta, con campiture uniformi e geometria a solo contorno.
+  Rules:
+    - Riprodurre una sola volta la citazione intera, con parole, ordine, maiuscole, minuscole e punteggiatura esatti.
+    - Assegnare le variazioni di contrasto al filo e conservare l'inchiostro comune dei gruppi di testo.
+    - Far percepire la pausa fra le masse anche dove il disegno attraversa il fondo.
+    - Inserire solo il contenuto testuale previsto.
+  Production:
+    Preferred Mode: generative
+    Method: Generare con ImageGen l'intera composizione, compresi i glifi, i fili e le loro intersezioni.
+Composition Library: composizioni.yaml

@@ -1,0 +1,54 @@
+Composition Library:
+  Style Name: Screened Forms
+  Selection:
+    Basis: >
+      Partire dal rapporto fra le parole e il volume. Un intreccio può
+      attraversare più lettere, una forma compatta può segnare una pausa,
+      due superfici contrapposte possono disegnare lo spazio di lettura.
+  Families:
+    - id: incrocio-con-il-volume
+      Name: Incrocio con il volume
+      Use When: La frase regge un confronto ravvicinato con una forma ampia.
+      Structure: >
+        Disporre la frase su un asse stabile e far arrivare il volume da
+        un lato. Limitare alle zone di contatto i passaggi da pieno a
+        contorno. Lasciare una pausa ampia sopra, sotto o sul fianco.
+      Text Adaptation: >
+        Tenere insieme i gruppi di senso. Se le righe si allungano,
+        ridurre per prima la sovrapposizione della figura e verificare
+        che le lettere a contorno conservino contrasto e spaziatura.
+      Format Adaptation: >
+        Nei formati larghi distanziare gli appoggi di testo e forma per
+        modulare il contatto. In verticale sfruttare il vuoto sopra e
+        sotto le righe.
+    - id: volume-compatto
+      Name: Volume compatto
+      Use When: Una riga corta apre uno spazio accanto alla frase.
+      Structure: >
+        Sistemare un solo volume piccolo nello spazio libero. Può sfiorare
+        un terminale o raggiungere appena una lettera. Due filetti possono
+        riprendere l'allineamento dell'oggetto e della riga.
+      Text Adaptation: >
+        Conservare le righe leggibili in inchiostro pieno. Se c'è un
+        incrocio a contorno, limitarlo a un dettaglio. Lasciare un margine
+        libero a destra per l'eventuale attribuzione.
+      Format Adaptation: >
+        Ricavare lo spazio per la forma dalle diverse lunghezze delle
+        righe nel quadrato e in verticale. In orizzontale, la forma può
+        occupare una pausa sul fianco del blocco.
+    - id: sotto-pressione
+      Name: Under Pressure
+      Use When: Il senso della frase può emergere dalla distanza fra due superfici, come accade con il peso, l'attesa o la tensione.
+      Structure: >
+        Disporre due masse ai lati di uno spazio aperto verso il bordo.
+        Richiamare il profilo di un taglio sulla faccia opposta. Variare la
+        distanza fra le facce in modo che la parte più ampia accolga le righe
+        e quella più stretta faccia avvertire il peso delle masse.
+      Text Adaptation: >
+        Comporre la citazione in piano, in una tinta uniforme sul fondo
+        libero. Dimensionare l'apertura sulla riga più lunga e lasciare aria
+        anche al punto finale. Riservare il retino alle superfici in rilievo.
+      Format Adaptation: >
+        In verticale si possono tagliare le masse al vivo sopra e sotto.
+        Se serve più spazio per leggere, ridurre i volumi a due porzioni
+        di bordo. In orizzontale si può allungare l'apertura lungo la riga.

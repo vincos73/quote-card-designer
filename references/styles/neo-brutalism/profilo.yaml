@@ -1,6 +1,6 @@
 Design Style:
   Name: "Neo Brutalism"
-  Status: "Profilo sperimentale della libreria locale"
+  Status: "Profilo selezionato per la release 0.5.7"
   Concept: >
     Una quote card schietta e giocosa costruita come un oggetto grafico:
     tipografia sans molto pesante, pochi blocchi cromatici piatti, contorni
@@ -150,7 +150,10 @@ Design Style:
       reference, su frasi diverse, palette diverse e due strutture, conservano
       testo e gerarchia. Contorni e ombre dure sono riconoscibili. Le campiture
       presentano leggere variazioni di superficie, non uniformità vettoriale
-      certificata. Restano da provare attribuzioni, altri formati e testi lunghi;
-      il progetto Behance non è stato ispezionato.
+      certificata. Il progetto Behance non è stato ispezionato. Nello studio comparativo
+      del 29 novembre 2026 tre nuove prove 4:5, breve, media e lunga,
+      conservano il testo letterale, le campiture e le ombre dure.
+      Restano da verificare attribuzioni, altri formati e leggibilità su
+      dispositivi reali.
 
 Composition Library: composizioni.yaml

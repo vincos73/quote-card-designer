@@ -1,0 +1,38 @@
+Composition Library:
+  Style Name: Type & Line
+  Selection:
+    Basis: >
+      Usare la sintassi e l'ingombro delle parole per scegliere i due appoggi
+      del testo. Scegliere poi la costruzione geometrica che può attraversarli.
+  Families:
+    - id: bordi-contrapposti
+      Name: Bordi contrapposti
+      Use When: La frase si distingue in un'apertura e una chiusa che reggono una pausa lunga.
+      Structure: >
+        Appoggiare la prima massa al bordo superiore e la seconda a quello
+        inferiore, lasciando respiro fra lettere e taglio. La costruzione
+        occupa parte dell'intervallo e incontra le due masse in punti diversi.
+      Text Adaptation: >
+        Distribuire le parole in gruppi di senso sulle due estremità. Se
+        occorrono altre righe, raccoglierle vicino alla rispettiva massa
+        perché il centro continui a scandire la pausa.
+      Format Adaptation: >
+        In verticale sfruttare l'altezza per distanziare i gruppi. In quadrato
+        o in orizzontale allargare il campo di ciascun gruppo e ridisegnare
+        le traiettorie in funzione della pausa disponibile.
+    - id: appoggi-sfalsati
+      Name: Appoggi sfalsati
+      Use When: Una frase invita a spostare lo sguardo da un lato all'altro fra inizio e conclusione.
+      Structure: >
+        Spostare l'apertura verso un angolo alto e la conclusione verso il lato
+        opposto, più in basso. Se la frase contiene un breve raccordo, questo
+        può entrare sul fianco libero al suo posto nella sequenza. La geometria
+        accompagna lo spostamento attraverso il campo aperto.
+      Text Adaptation: >
+        Regolare la distanza e lo scarto fra le masse per far riconoscere
+        subito quale gruppo segue. Accorpare un raccordo al gruppo vicino
+        quando la sua posizione isolata spezzerebbe la lettura.
+      Format Adaptation: >
+        Nel quadrato distribuire gli appoggi su una diagonale ampia. In un
+        formato stretto contenere lo scarto laterale; in un formato largo
+        dare più ampiezza all'intervallo e ricomporre il disegno.

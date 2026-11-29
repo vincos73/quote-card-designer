@@ -1,0 +1,50 @@
+[
+  {
+    "font": "bitmap",
+    "prompt": "Genera UNA quote card editoriale originale verticale 4:5, grafica piatta a piena pagina, non mockup. Unico testo da stampare, esattamente una volta: «La curiosità apre varchi.». Caporali delimitatori NON stampati. Nessun autore, firma, logo, etichetta, numero, metadato o microtesto inventato. Direzione ASCII puro: Una sola grande figura architettonica originale: un arco di pietra/portale in prospettiva, costruito INTERAMENTE da discreti microcaratteri ASCII in righe coerenti e passo fisso, senza sottofondo fotografico, senza toni continui, retino a puntini o pixel quadrati. Usa un alfabeto visivo discreto di segni stampabili come punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola. Differenze di densità, peso e occupazione delle celle rendono la luce e la forma percepibili. La figura si apre nel vuoto, appare riconoscibile da lontano e rivela glifi distinti a distanza ravvicinata. Ampio campo avorio, microglifi blu cobalto scuro, quote in nero, tutta la figura appartiene alla stessa grammatica digitale.. Mantieni il portale come soggetto e la figura grande nella metà inferiore, con campo quieto superiore dove comporre la frase su due righe naturali. Registro tipografico sperimentale Bitmap Display: La citazione usa una vera tipografia display a matrice di pixel quadrati, nitida, modulare, con una costruzione coerente e naturale per ogni glifo (stile digitale bitmap, non applicare una pixelatura distruttiva dopo l'impaginazione). Lettere leggibili e proporzionate, controforme aperte; accento grave di curiosità inequivocabile, punto visibile, spazi naturali fra parole. Corpo grande; evitare forme tanto sottili o distorte da confondere le lettere con i microglifi della figura. La citazione deve essere il primo livello leggibile, con margine ottico laterale e spaziatura naturale. Mai deformare i glifi per farli entrare: adatta corpo, a capo, zona del soggetto. No codice semantico, falsa interfaccia, barcode, neon, 3D, pseudo testo o altre scritte. Il font della citazione deve avere personalità grafica, senza copiare i caratteri o le composizioni dei manifesti di riferimento.",
+    "quote": "La curiosità apre varchi.",
+    "original": "/Users/vincos/Quote-Card-Designer/generated_images/exec-7d2891b6-24e1-4d14-8f82-5b62132bd6a3.png",
+    "file": "bitmap.png",
+    "sha256": "1712420c373ccc99a55027f110fb3b58241877f45ba853bc3d6e11620a4b45f0",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "quote_visual_check": "esatta",
+    "visual_observation": "Citazione esatta, sans digitale a pixel quadrati coerenti e forme leggibili; accento grave chiaro, spazi ampi. Figura interamente costruita da punti, croci, #, @ e altri microsegni in blu: visivamente pura ASCII-art. Passo delle righe non matematicamente uniforme nelle curve, ma nessuna evidente fotografia o superficie analogica. Registro più legato al mondo digitale.",
+    "method": "ImageGen independent generation",
+    "native_copy_verified": true
+  },
+  {
+    "font": "tech-mono",
+    "prompt": "Genera UNA quote card editoriale originale verticale 4:5, grafica piatta a piena pagina, non mockup. Unico testo da stampare, esattamente una volta: «La curiosità apre varchi.». Caporali delimitatori NON stampati. Nessun autore, firma, logo, etichetta, numero, metadato o microtesto inventato. Direzione ASCII puro: Una sola grande figura architettonica originale: un arco di pietra/portale in prospettiva, costruito INTERAMENTE da discreti microcaratteri ASCII in righe coerenti e passo fisso, senza sottofondo fotografico, senza toni continui, retino a puntini o pixel quadrati. Usa un alfabeto visivo discreto di segni stampabili come punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola. Differenze di densità, peso e occupazione delle celle rendono la luce e la forma percepibili. La figura si apre nel vuoto, appare riconoscibile da lontano e rivela glifi distinti a distanza ravvicinata. Ampio campo avorio, microglifi blu cobalto scuro, quote in nero, tutta la figura appartiene alla stessa grammatica digitale.. Mantieni il portale come soggetto e la figura grande nella metà inferiore, con campo quieto superiore dove comporre la frase su due righe naturali. Registro tipografico sperimentale Tech Mono: Citazione in originale font monospazio display tecnico squadrato, caratteri larghi abbastanza e pieni, terminali angolati e controforme nitide, peso medio-bold, simile a lettering progettato per sistemi digitali industriali; non il consueto carattere da macchina per scrivere sottile. Forma naturale di ciascun glifo e accento grave chiaro; nessuna compressione, allungamento o deformazione. La citazione deve essere il primo livello leggibile, con margine ottico laterale e spaziatura naturale. Mai deformare i glifi per farli entrare: adatta corpo, a capo, zona del soggetto. No codice semantico, falsa interfaccia, barcode, neon, 3D, pseudo testo o altre scritte. Il font della citazione deve avere personalità grafica, senza copiare i caratteri o le composizioni dei manifesti di riferimento.",
+    "quote": "La curiosità apre varchi.",
+    "original": "/Users/vincos/Quote-Card-Designer/generated_images/exec-009bbbd6-4af1-48f3-a08b-489446dae7c8.png",
+    "file": "tech-mono.png",
+    "sha256": "c77ccfef9da30a92ffaf16b62b903a30b9ebf540efef5e812fa58c169b71cf6a",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "quote_visual_check": "esatta",
+    "visual_observation": "Citazione completa ed esatta; display squadrato/angolare in corpo forte, allineamento e controforme nitidi, riconoscibile accento grave, spaziatura naturale. Arco chiaramente figurativo, glifi blu con trama a densità variabile e qualche variazione locale di passo, senza fotografia o campiture continue evidenti. Registro distintivo tecnico e congruente alla figura.",
+    "method": "ImageGen independent generation",
+    "native_copy_verified": true
+  },
+  {
+    "font": "serif-display",
+    "prompt": "Genera UNA quote card editoriale originale verticale 4:5, grafica piatta a piena pagina, non mockup. Unico testo da stampare, esattamente una volta: «La curiosità apre varchi.». Caporali delimitatori NON stampati. Nessun autore, firma, logo, etichetta, numero, metadato o microtesto inventato. Direzione ASCII puro: Una sola grande figura architettonica originale: un arco di pietra/portale in prospettiva, costruito INTERAMENTE da discreti microcaratteri ASCII in righe coerenti e passo fisso, senza sottofondo fotografico, senza toni continui, retino a puntini o pixel quadrati. Usa un alfabeto visivo discreto di segni stampabili come punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola. Differenze di densità, peso e occupazione delle celle rendono la luce e la forma percepibili. La figura si apre nel vuoto, appare riconoscibile da lontano e rivela glifi distinti a distanza ravvicinata. Ampio campo avorio, microglifi blu cobalto scuro, quote in nero, tutta la figura appartiene alla stessa grammatica digitale.. Mantieni il portale come soggetto e la figura grande nella metà inferiore, con campo quieto superiore dove comporre la frase su due righe naturali. Registro tipografico sperimentale Serif Display: Citazione in autentico serif display editoriale ad alto contrasto, molto espressivo e scultoreo, grazie acute e forme organiche contemporanee, robusto, leggibile ed elegante senza calligrafia o fronzoli. Un contrasto intenzionale fra la tipografia umanistica e la materia computazionale dell'immagine. Mantieni le minuscole, accenti e punteggiatura; niente proporzioni stravolte, lettere stirate, legature arbitrarie o tracking anomalo. La citazione deve essere il primo livello leggibile, con margine ottico laterale e spaziatura naturale. Mai deformare i glifi per farli entrare: adatta corpo, a capo, zona del soggetto. No codice semantico, falsa interfaccia, barcode, neon, 3D, pseudo testo o altre scritte. Il font della citazione deve avere personalità grafica, senza copiare i caratteri o le composizioni dei manifesti di riferimento.",
+    "quote": "La curiosità apre varchi.",
+    "original": "/Users/vincos/Quote-Card-Designer/generated_images/exec-4166e046-26dc-4ee8-994c-be82e4f759f0.png",
+    "file": "serif-display.png",
+    "sha256": "d9d56c7c812b46507ef4a8355055be1c35c7c253692b619652fb033cd345e786",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "quote_visual_check": "esatta",
+    "visual_observation": "Citazione completa ed esatta; display serif ad alto contrasto, grandi forme scolpite, accento grave inequivocabile. Lettere non evidentemente compresse o stirate, legature/spaziature visivamente naturali. Forte contrasto tra tipografia umanistica e glifi blu. Arco ben riconoscibile composto da microsegni e senza evidente immagine continua sottostante, anche se i segni localmente si addensano e cambiano direzione. Registro più editoriale e sorprendente.",
+    "method": "ImageGen independent generation",
+    "native_copy_verified": true
+  }
+]

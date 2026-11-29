@@ -1,0 +1,58 @@
+{
+  "version": "0.5.7",
+  "data": "2026-11-29",
+  "selezione": {
+    "inclusi": 107,
+    "candidati": 0,
+    "esclusi": 29,
+    "nuovi": [
+      "neo-brutalism",
+      "type-and-line",
+      "filament-collage",
+      "art-journal"
+    ],
+    "esclusi_su_richiesta": [
+      "serif-a-bande",
+      "raster-chorus",
+      "paper-fringe"
+    ],
+    "kinetic_impact": "non promosso",
+    "modern_minimalism": "in valutazione, non promosso",
+    "glyph_terrain_saturated_photo": "affinamento sperimentale separato"
+  },
+  "prove": {
+    "studio": "outputs/studio-candidati-2026-11-29/manifest.json",
+    "card_selezionate": 12,
+    "frasi_esatte": 12,
+    "formato": "1122 × 1402 px",
+    "controllo": "visivo; non certificazione su dispositivo fisico"
+  },
+  "pacchetto": {
+    "file": 262,
+    "stili": 107,
+    "librerie_compositive": 77,
+    "riferimenti_archivio_verificati_localmente": 46,
+    "test_superati": 18,
+    "sha256": "22dd3d191f4e57753f1fd9fee987b205204128ef6e6be8ae340f4d2fd455ea54"
+  },
+  "gallery_sviluppo": {
+    "stili": 136,
+    "anteprime": 313,
+    "categorie": 11,
+    "build_validata": true
+  },
+  "catalogo_locale": {
+    "stili": 107,
+    "categorie": 11,
+    "build_validata": true,
+    "asset_hash_verificati": true,
+    "smoke_dom_js_superato": true,
+    "test_browser_completo": "non eseguibile in sandbox (bind localhost EPERM; Chrome SIGABRT)"
+  },
+  "remoto": {
+    "base_verificata_identica_a_main": true,
+    "pubblicato_github": false,
+    "pubblicato_sites": false,
+    "skill_globale_installata": false
+  }
+}

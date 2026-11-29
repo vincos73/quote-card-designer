@@ -1,0 +1,38 @@
+[
+  {
+    "style": "ascii-metamorphosis",
+    "font": "Bitmap Display",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea UNA quote card editoriale originale verticale 4:5, composizione completa piatta a piena pagina, non mockup. Testo unico da stampare esattamente, una sola volta: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano, non stampare. Conserva parole, maiuscole/minuscole, accenti, virgola e punto. Nessun autore, logo, firma, data, codice, etichetta, numero, coordinate, pseudo interfaccia, barcode o altro testo inventato. Direzione ascii-metamorphosis con Bitmap Display: Lo stesso soggetto originale passa in una composizione unitaria da fotografia/incisione xerografica a toni analogici materici alla ricostruzione di quelle stesse regioni attraverso microcaratteri ASCII discreti riconoscibili e monospaziati su righe coerenti. Mantieni continuità di sagoma, luce e prospettiva; i glifi sostituiscono realmente una parte della figura, non un overlay arbitrario. La citazione è in autentica tipografia bitmap display digitale, glifi costruiti da moduli quadrati in una matrice coerente, corpo robusto e forme progettate per essere leggibili, non pixelatura casuale; rispetta accenti, spazi, proporzioni naturali del disegno, senza stirare o comprimere caratteri. Fondo grafite scuro, un nastro curvo in fotografia xerografica monocromatica chiara che devia e continua in campo di microglifi azzurri/ciano. La frase in bitmap display crema, non troppo piccola, occupa il campo quieto superiore e sinistro, divisa per senso su 4–5 righe leggibili. La figura scorre intorno alla pausa, senza sovrapporre glifi alle parole. Mantieni glifi autentici, leggibili e mai deformati: vietato comprimere, stirare, forzare tracking, giustificare artificialmente o adattare singole parole a un rettangolo; cambia corpo dell'intero registro, a capo, margini e dimensione dell'area figurativa. Lascia un margine ottico di almeno 6% circa per il testo, alta leggibilità su telefono, contrasti nitidi. Nessuna scritta addizionale, effetti glow, 3D o copie di composizioni esistenti.",
+    "native_source": "/Users/vincos/Quote-Card-Designer/generated_images/exec-9d1b57b8-bacc-4a7a-bb26-a7f5a8663526.png",
+    "file": "B.png",
+    "sha256": "45266f2025696d431fc26f97faef5f109297481eec86e112334ec39a5f465f9e",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "quote_visual_check": "esatta",
+    "font_visual_check": "bitmap display autentico nell’aspetto, glifi diritti, proporzioni naturali e leggibili; famiglia esatta non certificata",
+    "metamorphosis_visual_check": "Quote esatta; bitmap crema robusta, proporzioni naturali e accenti corretti. Unica strada sinuosa analogica xerografica che prosegue senza soluzione di continuità in microglifi ciano discreti; tratteggio stradale e sagoma rimangono coerenti. Il soggetto costruito da caratteri e la trasformazione sono chiaramente leggibili, non overlay uniforme. Nessun testo aggiuntivo.",
+    "retry": false
+  },
+  {
+    "style": "ascii-metamorphosis",
+    "font": "Bitmap Display",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea UNA quote card editoriale originale verticale 4:5, composizione completa piatta a piena pagina, non mockup. Testo unico da stampare esattamente, una sola volta: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano, non stampare. Conserva parole, maiuscole/minuscole, accenti, virgola e punto. Nessun autore, logo, firma, data, codice, etichetta, numero, coordinate, pseudo interfaccia, barcode o altro testo inventato. Direzione ascii-metamorphosis con Bitmap Display: Lo stesso soggetto originale passa in una composizione unitaria da fotografia/incisione xerografica a toni analogici materici alla ricostruzione di quelle stesse regioni attraverso microcaratteri ASCII discreti riconoscibili e monospaziati su righe coerenti. Mantieni continuità di sagoma, luce e prospettiva; i glifi sostituiscono realmente una parte della figura, non un overlay arbitrario. La citazione è in autentica tipografia bitmap display digitale, glifi costruiti da moduli quadrati in una matrice coerente, corpo robusto e forme progettate per essere leggibili, non pixelatura casuale; rispetta accenti, spazi, proporzioni naturali del disegno, senza stirare o comprimere caratteri. Fondo avorio, fotografia/incisione nera di un'architettura curva con ringhiera da una prospettiva insolita, in una porzione laterale o inferiore compatta; la stessa sagoma continua nei microglifi blu cobalto. Quote lunga in bitmap display nero nitido, righe naturali, margini sufficienti, corpo e interlinea leggibili anche con una frase di oltre 20 parole. Riduci l'immagine, non la naturalezza o leggibilità dei glifi; nessun'altra famiglia tipografica. Mantieni glifi autentici, leggibili e mai deformati: vietato comprimere, stirare, forzare tracking, giustificare artificialmente o adattare singole parole a un rettangolo; cambia corpo dell'intero registro, a capo, margini e dimensione dell'area figurativa. Lascia un margine ottico di almeno 6% circa per il testo, alta leggibilità su telefono, contrasti nitidi. Nessuna scritta addizionale, effetti glow, 3D o copie di composizioni esistenti.",
+    "native_source": "/Users/vincos/Quote-Card-Designer/generated_images/exec-1323a306-9eab-4535-890f-d2e0c8c1fcb5.png",
+    "file": "C.png",
+    "sha256": "94743f3a5be5933e37e40e30abeb34eec63e5b71420c639c04c0e28752f0c4bd",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "quote_visual_check": "esatta",
+    "font_visual_check": "bitmap display autentico nell’aspetto, glifi diritti, proporzioni naturali e leggibili; famiglia esatta non certificata",
+    "metamorphosis_visual_check": "Quote lunga esatta; bitmap nera robusta e leggibile, forme a matrice coerenti, righe naturali e margini adeguati, nessuna deformazione evidente. La stessa architettura curva e ringhiera continua in microglifi blu; la soglia presenta graduale sovrapposizione locale, ma nella parte digitale la materia analogica è effettivamente sostituita. Nessun testo aggiuntivo.",
+    "retry": false
+  }
+]

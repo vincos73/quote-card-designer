@@ -1,0 +1,38 @@
+[
+  {
+    "style": "ascii-puro",
+    "font": "Serif Display",
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "prompt": "Crea UNA quote card editoriale originale verticale 4:5, composizione completa piatta a piena pagina, non mockup. Testo unico da stampare esattamente, una sola volta: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali delimitano, non stampare. Conserva parole, maiuscole/minuscole, accenti, virgola e punto. Nessun autore, logo, firma, data, codice, etichetta, numero, coordinate, pseudo interfaccia, barcode o altro testo inventato. Direzione ascii-puro con Serif Display: Un'unica figura interamente costruita da microglifi stampabili discreti di pari passo, in righe coerenti: punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola. Varia densità e occupazione per rendere luce, ombra, forma e profondità; osservando da vicino si riconoscono i glifi, non puntini, pixel quadrati né foto sottostante. Citazione in originale serif display editoriale ad alto contrasto, scultoreo e robusto, autentiche grazie e proporzioni naturali, non script o font deformato. Il contrasto tra caratteri monumentali umanistici e microglifi digitali è l'invariante. Fondo grafite scuro uniforme, figura di un nastro che devia e si ricurva costruito completamente da glifi azzurro ghiaccio e grigio chiaro. Il campo digitale attraversa la metà inferiore e parte destra; una lunga apertura in alto a sinistra ospita la citazione in serif display crema, a righe naturali, con scala dominante ma non forzata. Mantieni glifi autentici, leggibili e mai deformati: vietato comprimere, stirare, forzare tracking, giustificare artificialmente o adattare singole parole a un rettangolo; cambia corpo dell'intero registro, a capo, margini e dimensione dell'area figurativa. Lascia un margine ottico di almeno 6% circa per il testo, alta leggibilità su telefono, contrasti nitidi. Nessuna scritta addizionale, effetti glow, 3D o copie di composizioni esistenti.",
+    "original": "/Users/vincos/Quote-Card-Designer/generated_images/exec-275b8145-1dfe-441b-ad2c-70ed7350bc86.png",
+    "file": "B.png",
+    "sha256": "a97bb3c87f42071a49cf54e5962a0669cbf9ccb76b9ad744fdd1367174348f2d",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "quote_visual_check": "esatta",
+    "visual_observation": "Citazione esatta e completa, compresi è, velocità, virgola e punto. Serif display robusto ad alto contrasto, grazie autentiche e proporzioni naturali; interlinea e spazi naturali, margine laterale leggibile. Nastro sinuoso azzurro ghiaccio/grigio su grafite costruito interamente con glifi discreti (#, @, %, +, *, :, .), nessun supporto fotografico, testo spurio o deformazione palese. La trama segue localmente la forma: resa grafica ASCII visiva, non griglia matematica certificata.",
+    "method": "ImageGen independent generation",
+    "native_copy_verified": true
+  },
+  {
+    "style": "ascii-puro",
+    "font": "Serif Display",
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "prompt": "Crea UNA quote card editoriale originale verticale 4:5, composizione completa piatta a piena pagina, non mockup. Testo unico da stampare esattamente, una sola volta: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali delimitano, non stampare. Conserva parole, maiuscole/minuscole, accenti, virgola e punto. Nessun autore, logo, firma, data, codice, etichetta, numero, coordinate, pseudo interfaccia, barcode o altro testo inventato. Direzione ascii-puro con Serif Display: Un'unica figura interamente costruita da microglifi stampabili discreti di pari passo, in righe coerenti: punti, due punti, asterischi, più, cancelletto, percentuale, chiocciola. Varia densità e occupazione per rendere luce, ombra, forma e profondità; osservando da vicino si riconoscono i glifi, non puntini, pixel quadrati né foto sottostante. Citazione in originale serif display editoriale ad alto contrasto, scultoreo e robusto, autentiche grazie e proporzioni naturali, non script o font deformato. Il contrasto tra caratteri monumentali umanistici e microglifi digitali è l'invariante. Fondo carta avorio chiaro, figura architettonica vista da una prospettiva insolita, una grande lente ad arco/curvatura con contorni e ombre formati soltanto da glifi blu cobalto, ritagliata sul margine basso/destra. La quote lunga in serif display nero con corpo proporzionato, righe naturali e interlinea ottica, occupa un ampio campo superiore/sinistro; lo spazio dell'immagine si adatta al testo. Non introdurre una seconda famiglia tipografica. Mantieni glifi autentici, leggibili e mai deformati: vietato comprimere, stirare, forzare tracking, giustificare artificialmente o adattare singole parole a un rettangolo; cambia corpo dell'intero registro, a capo, margini e dimensione dell'area figurativa. Lascia un margine ottico di almeno 6% circa per il testo, alta leggibilità su telefono, contrasti nitidi. Nessuna scritta addizionale, effetti glow, 3D o copie di composizioni esistenti.",
+    "original": "/Users/vincos/Quote-Card-Designer/generated_images/exec-8d8ced1b-7471-4836-9614-eab249a2fb9c.png",
+    "file": "C.png",
+    "sha256": "0b2685be793c99a826c8c9a4baf7c46cc0dd94630928dab9f89d9b45f4667811",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "quote_visual_check": "esatta",
+    "visual_observation": "Citazione esatta e completa con punto finale. Serif display nero robusto ad alto contrasto su avorio, corpo ampio nonostante la lunghezza; glifi di proporzioni naturali, interlinea ottica, nessuna deformazione palese. Figura architettonica in cobalto costruita interamente da microglifi discreti con densità variabile, nessun sottofondo fotografico né pseudo testo. Alcuni glifi lungo il bordo ruotano o si addensano localmente; la leggibilità del principio visivo rimane chiara, non una griglia ASCII testuale certificata.",
+    "method": "ImageGen independent generation",
+    "native_copy_verified": true
+  }
+]

@@ -1,37 +1,53 @@
 Composition Library:
   Style Name: Neo Industrial Editorial
   Selection:
-    Basis: Choose a semantic relationship for the quote, then distribute a coherent micrographic system around it.
-    Variation: Change the main text structure, cluster positions, density and orange role; do not copy a fixed template.
+    Basis: Choose a semantic or directional relationship, and build it across macrogeometry, dominant type and related micrographics.
+    Variation: Recompose shape profiles, axis angles, cluster positions, text placement and tonal contrast. Do not copy a fixed template.
   Families:
-    - id: distributed-scaffold
-      Name: Struttura distribuita
-      Use When: A strong short or medium phrase can carry the page through typography.
+    - id: angular-interlock
+      Name: Incastro di macroforme
+      Use When: A short or medium quotation can be framed by a broad directional engineered profile without compromising a large type scale.
       Structure: >
-        Large asymmetrical text occupies the main field. Several small related
-        graphic clusters activate distant margins and internal intervals,
-        connected through shared axes and partial rules. One orange transition
-        links a clause to the micrographic system.
+        A large translucent angular or stepped profile extends into the
+        main page field. One contrasting cropped plane or counterform is
+        optional. A dominant asymmetrical quotation occupies the quiet
+        area; three or four small clusters connect to selected joints and
+        text intervals using partial axes, thin construction lines or arcs.
+        The large geometry is clearly more than a marginal decoration.
       Text Adaptation: >
-        Preserve semantic groups and allow unequal line widths. Expand quiet
-        reading space for long text before reducing the type.
-      Format Adaptation: Recompose the scaffold and cluster distribution to the useful axes of the requested ratio.
-    - id: signal-band
-      Name: Fascia di segnale
-      Use When: The phrase contains an action, reversal or decisive clause.
+        Arrange the quotation as natural semantic groups with unequal line
+        widths. Move or resize macroforms and clusters to free quiet
+        space before proportionally reducing the quotation. Never force-fit.
+      Format Adaptation: Recompose profile cuts and link axes to the dimensions of the requested ratio while retaining all three scales.
+    - id: directional-planes
+      Name: Piani direzionali stratificati
+      Use When: The quotation expresses change, movement, opposition or direction.
       Structure: >
-        A selective orange field anchors the decisive clause inside a broader
-        grey composition. Fine rules and small micrographics occupy both the
-        surrounding grey modules and an internal interval, avoiding a simple
-        banner framed by decoration.
-      Text Adaptation: Keep the sentence continuous in reading order and size the coloured field around the semantic group.
-      Format Adaptation: Change the band orientation, proportions and module relationships for each format.
-    - id: technical-margins
-      Name: Margini attivi e giunto interno
-      Use When: A longer quotation needs a relatively quiet, continuous text area.
+        One or two broad recessed engineered planes intersect, offset or
+        change direction through a defined angular joint or step. Avoid
+        smooth decorative diagonal bands. Strong proportional quotation
+        type occupies a controlled tonal field. Three or four separated
+        clusters and fine partial axes make the structural joint visible;
+        at least one axis or cluster relates to an internal interval in
+        the quotation. One orange signal node is optional.
+      Text Adaptation: >
+        Keep successive clauses in a continuous reading sequence and make
+        room by changing the geometric field. Do not imitate the old
+        orange signal band, stretch letters or force tracking.
+      Format Adaptation: Recompose direction, plane proportions and construction lines according to the ratio rather than rotating or scaling a frozen layout.
+    - id: extended-quiet-field
+      Name: Campo stratificato e giunto interno
+      Use When: A longer quotation requires a substantial uninterrupted reading field.
       Structure: >
-        A calm quotation block is supported by unequal technical margins with
-        small schematics and calibration marks. One internal alignment, cut
-        or typographic interval brings the same graphic logic into the page.
-      Text Adaptation: Increase the text area and simplify the marks while retaining several distributed clusters.
-      Format Adaptation: Reallocate the active margins and internal joint instead of shrinking an existing layout.
+        A large pale engineered macroform with a controlled curvature or
+        angular transition extends into selected spaces behind the quote.
+        A darker cropped counterform may add contrast, but do not leave
+        the macrogeometry exclusively in a frame around the margins.
+        Three or four coherent small clusters support the construction;
+        at least one link enters an internal interval, avoiding a
+        decorative perimeter of repeated marks.
+      Text Adaptation: >
+        Expand the quiet reading field and simplify the large profile and
+        local micrographic detail. Preserve natural words, optical margins
+        and readable scale even when this reduces graphic density.
+      Format Adaptation: Redistribute the quiet zones, macroform transitions and small linked groups while preserving the three scales and internal joint.

@@ -1,0 +1,61 @@
+Design Style:
+  Name: Paper Fringe
+  Concept: >
+    Una frangia di carta colorata scende sulla pagina. Le aste di una grande
+    frase nera affiorano sopra alcune strisce e scompaiono per brevi tratti
+    sotto altre. I tagli irregolari e gli intervalli di fondo chiaro rendono
+    visibile il bordo della carta.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto tipografico a piena pagina.
+  Mood: [Grafico, Tattile, Ritmico]
+  Color Palette:
+    Selection: >
+      Scegliere i colori delle carte a ogni nuova frase. Individuare nel testo
+      un'immagine concreta, una sensazione o un cambio di tono e ricavarne
+      tinte, luminosità e accostamenti. Una palette esplicitamente richiesta
+      ha la precedenza. Nel prompt specificare i colori scelti per quella card.
+    Roles: >
+      Fondo chiaro a vista nei varchi e oltre l'orlo. Per il testo usare nero
+      di partenza (#121212) e accostarlo a carte su cui le parole restano
+      leggibili. Distribuire le tinte delle strisce in gruppi diseguali,
+      lasciando che alcuni colori ritornino lungo la frangia.
+  Typography:
+    Quote: >
+      Sans serif neo-grottesca di grande corpo, con forme nette e spaziatura
+      naturale. Disporre i gruppi di senso in righe orizzontali serrate,
+      lasciando aria sufficiente ad accenti e discendenti. Adeguare corpo e
+      a capo alle parole più lunghe, conservando le proporzioni delle lettere.
+    Attribution: >
+      Solo se fornita o verificata. Comporre il nome in sans più piccola e
+      leggera, allineata a destra in uno spazio libero dai tagli.
+    Link: >
+      Usare soltanto un indirizzo effettivo, fornito o richiesto e verificato.
+      Assegnargli un registro piccolo e leggibile, distinto dalla frase e dall'autore.
+  Layout:
+    Fringe: >
+      Affiancare le strisce in verticale a partire dal bordo alto. Quasi tutte
+      attraversano gran parte del quadro. In alto accostare i colori senza
+      interstizi. Verso il piede, piccole deviazioni dei lembi e lunghezze
+      diverse aprono fessure chiare e disegnano un orlo irregolare.
+    Overlap: >
+      Impaginare insieme frase e frangia. Alcune strisce passano sotto le
+      lettere; su altre il bordo nasconde un breve tratto di asta o curva.
+      Scegliere passaggi da cui l'occhio possa ricostruire subito i glifi.
+      Lasciare liberi segni distintivi, punteggiatura e parole brevi.
+  Elements:
+    Strips: >
+      Carta opaca tagliata a lunghe strisce di larghezza variabile. Alternare
+      code dritte e tagli appena obliqui. Qualche punta può mostrare una
+      piccola piega e un lembo del verso.
+  Effects:
+    Surface: Campiture opache e bordi nitidi. Rendere le pieghe attraverso la sagoma del taglio.
+  Rules:
+    - Conservare l'intera citazione, con maiuscole, minuscole, accenti e punteggiatura.
+    - Verificare in miniatura che ogni parola si legga anche nei passaggi coperti.
+    - Tenere le strisce prevalentemente verticali e distinguere la loro materialità attraverso tagli e orlo.
+    - Inserire soltanto il contenuto testuale previsto.
+  Production:
+    Preferred Mode: generative
+    Method: Generare con ImageGen l'intera composizione, comprese la carta, le lettere e le loro sovrapposizioni.
+Composition Library: composizioni.yaml

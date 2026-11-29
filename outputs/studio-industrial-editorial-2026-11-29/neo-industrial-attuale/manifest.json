@@ -1,0 +1,51 @@
+{
+  "direction": "neo-industrial-attuale",
+  "date": "2026-11-29",
+  "source": "ImageGen, tre generazioni indipendenti; prompt integrali dall'array prompts-secondo-studio.json (direction neo-industrial-attuale). Copie native senza modifiche.",
+  "review": "Verifica visiva dei PNG interi e confronto accoppiato a miniature 320×400; nessuna certificazione del font, non misurazione di glifi.",
+  "results": [
+    {
+      "test": "A",
+      "quote": "La curiosità apre varchi.",
+      "prompt": "Genera UNA quote card editoriale originale, verticale 4:5, piatta a piena pagina. Testo unico esatto: «La curiosità apre varchi.». Caporali delimitatori non stampati; nessuna attribuzione, numero, pseudodato, titolo, firma, logo o altro testo. Stile Neo Industrial Editorial ATTUALE: grafica industriale editoriale su grigio con arancio segnale e inchiostro quasi nero, tipografia neo-grotesk bold proporzionale, citazione completa dominante e leggibile. Rete DISTRIBUITA di pochi piccoli gruppi di micrografica ingegnerizzata: nodi di routing, terminali, parentesi, ticks di calibrazione senza valori, crocini, barrette astratte. Condivisione di assi, spessori e terminali; almeno un raccordo affianca un intervallo interno della frase. Resta aria tra i gruppi, griglia in gran parte implicita. Le micrografiche sono piccole, nessuna grande forma astratta che attraversa il fondo, nessun oggetto tecnico gigantesco, nessun wireframe, foto, grunge o neon. Famiglia compositiva struttura distribuita: fondo grigio medio-freddo opaco, citazione nero grafite forte ma naturale. Tre piccoli gruppi separati: una matrice di punti con parentesi aperte nella zona alta, due assi parziali con un nodo arancione in un intervallo vicino alla tipografia, un piccolo schema di routing con terminali nella zona bassa. L'arancione è solo segnale in un punto o modulo, non una macroforma. Spazio negativo ampio, niente reticolo uniforme. Bordi netti, sottili linee guida, superfici opache. Preserva le proporzioni naturali di ogni glifo; MAI comprimi, allunghi, deformi o alteri tracking per riempire uno spazio. Risolvi la capienza con corpo, a capo e spostamento dei segni, margini ottici sufficienti. Leggibilità mobile.",
+      "native_path": "/Users/vincos/Quote-Card-Designer/generated_images/exec-6b3528b1-7203-48fa-a3fd-95d72a39a898.png",
+      "file": "A.png",
+      "qa": "Testo e punteggiatura riprodotti esattamente. Neo-grotesk molto bold ma glifi senza deformazioni evidenti; margine destro sufficiente, leggermente stretto rispetto a quello sinistro. Tre gruppi distinti: punti e parentesi in alto, asse con nodo arancione nell’intervallo, routing inferiore. Più essenziale, aderente al profilo attuale.",
+      "comparison": "La stratificata A è più dinamica e sofisticata per macroforma azzurra tagliata e contrasto a tre scale; l'attuale A è più assertiva, pulita e specificamente tecnica, con micrografica più evidente. Preferenza stratificata come composizione alternativa, non sostituzione.",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "b088dae7efe11dc875e87d259fd999fc8277287554032c4573576cd50a0e5390"
+    },
+    {
+      "test": "B",
+      "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+      "prompt": "Genera UNA quote card editoriale originale, verticale 4:5, piatta a piena pagina. Testo unico esatto: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». Caporali delimitatori non stampati; nessuna attribuzione, numero, pseudodato, titolo, firma, logo o altro testo. Stile Neo Industrial Editorial ATTUALE: grafica industriale editoriale su grigio con arancio segnale e inchiostro quasi nero, tipografia neo-grotesk bold proporzionale, citazione completa dominante e leggibile. Rete DISTRIBUITA di pochi piccoli gruppi di micrografica ingegnerizzata: nodi di routing, terminali, parentesi, ticks di calibrazione senza valori, crocini, barrette astratte. Condivisione di assi, spessori e terminali; almeno un raccordo affianca un intervallo interno della frase. Resta aria tra i gruppi, griglia in gran parte implicita. Le micrografiche sono piccole, nessuna grande forma astratta che attraversa il fondo, nessun oggetto tecnico gigantesco, nessun wireframe, foto, grunge o neon. Famiglia fascia di segnale: fondo grigio neutro opaco, frase prominente nera, la clausola «ma il coraggio di deviare.» nel suo posto corretto all'interno della frase, valorizzata da una campitura rettangolare arancio segnale sovrapposta alla griglia implicita. Intorno pochi raggruppamenti tecnici piccoli e distanti, con terminali e tratti parziali, incluso un cluster in un intervallo interno. Nessuna grande macroforma trasparente. Bordi netti, sottili linee guida, superfici opache. Preserva le proporzioni naturali di ogni glifo; MAI comprimi, allunghi, deformi o alteri tracking per riempire uno spazio. Risolvi la capienza con corpo, a capo e spostamento dei segni, margini ottici sufficienti. Leggibilità mobile.",
+      "native_path": "/Users/vincos/Quote-Card-Designer/generated_images/exec-497ede5b-c8eb-490d-9706-8c5c07b6efa5.png",
+      "file": "B.png",
+      "qa": "Testo e punteggiatura esatti. Glifi naturali, corpo nerissimo, tracking visivamente compatto ma senza schiacciamenti evidenti. Fascia arancione sottolinea la vera seconda clausola, micrografica distribuita sull’alto, nell’interstizio e a fondo. Segni legati al contenuto e nessun pseudodato.",
+      "comparison": "L'attuale B ha maggiore carattere rispetto alla stratificata B: la fascia di segnale organizza semanticamente il periodo e i nodi tecnici sono più chiari; la variante stratificata è elegante ma le macroforme oblique sembrano campiture decorative generiche.",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "d26a4bc32d2a4a7fc270d25c3a728bfdecd7abf5c30bb059024f060eab2255c1"
+    },
+    {
+      "test": "C",
+      "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+      "prompt": "Genera UNA quote card editoriale originale, verticale 4:5, piatta a piena pagina. Testo unico esatto: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». Caporali delimitatori non stampati; nessuna attribuzione, numero, pseudodato, titolo, firma, logo o altro testo. Stile Neo Industrial Editorial ATTUALE: grafica industriale editoriale su grigio con arancio segnale e inchiostro quasi nero, tipografia neo-grotesk bold proporzionale, citazione completa dominante e leggibile. Rete DISTRIBUITA di pochi piccoli gruppi di micrografica ingegnerizzata: nodi di routing, terminali, parentesi, ticks di calibrazione senza valori, crocini, barrette astratte. Condivisione di assi, spessori e terminali; almeno un raccordo affianca un intervallo interno della frase. Resta aria tra i gruppi, griglia in gran parte implicita. Le micrografiche sono piccole, nessuna grande forma astratta che attraversa il fondo, nessun oggetto tecnico gigantesco, nessun wireframe, foto, grunge o neon. Famiglia margini attivi e giunto interno: fondo grigio tecnico chiaro, testo lungo nero in blocco con righe naturali e margini adeguati. Tre gruppi minuti di micrografica industriale in punti differenti (una parentesi di costruzione con ticks non numerati, una microsequenza nodale e due barrette), un piccolo accento arancio che segnala un raccordo interno della frase. Il sistema è leggibile tra le pause ma non è una cornice. Nessuna macroforma gigante o retino uniforme. Bordi netti, sottili linee guida, superfici opache. Preserva le proporzioni naturali di ogni glifo; MAI comprimi, allunghi, deformi o alteri tracking per riempire uno spazio. Risolvi la capienza con corpo, a capo e spostamento dei segni, margini ottici sufficienti. Leggibilità mobile.",
+      "native_path": "/Users/vincos/Quote-Card-Designer/generated_images/exec-9c3b88bd-eb2c-4af0-88d6-8fe7e198dd15.png",
+      "file": "C.png",
+      "qa": "Citazione lunga esatta, tutti gli accenti e il punto presenti. Lettere proporzionali; spaziatura lievemente ampia nell’intervallo 'certezze e iniziamo' e margine destro in alcune righe ristretto, non distorsione rilevata. Asse arancione interno affianca la giuntura fra clausole; segni piccoli differenziati in alto e in basso. Buona fedeltà al profilo.",
+      "comparison": "La stratificata C conserva il testo su area più ariosa e ha una migliore modulazione di masse, ma la grande curva diventa quasi una cornice e la micrografica è più periferica. L'attuale C è più diretta e tecnica, con un raccordo interno più riuscito; margini e capienza da affinare.",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "c8dca370b63ff1dbbf754b93eb484337c3b9ccda3a0a4ea6b2ce6409d76bbb28"
+    }
+  ],
+  "conclusion": "Conservare il Neo Industrial attuale come nucleo, aggiungere una famiglia compositiva stratificata controllata invece di sostituirlo. La B attuale è la più incisiva; la A stratificata mostra il potenziale distintivo dell'espansione; C mista. Mantenere libertà cromatica (grigi, arancio di segnale, ghiaccio) senza farne un obbligo di composizione."
+}

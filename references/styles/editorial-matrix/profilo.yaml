@@ -1,0 +1,190 @@
+Design Style:
+  Name: Editorial Matrix
+  Status: Included in local V1 selection 0.5.8, approved by the user on 29 November 2026
+  Concept: >
+    A contemporary editorial poster built as a visibly irregular matrix.
+    Successive groups of the quotation provide the main typographic masses;
+    a single, bounded photographic crop forms a necessary visual
+    counterweight. Thin structural axes, staggered text alignments and one
+    or two small meaningful nonverbal signs connect the unequal modules.
+    The composition has the hierarchy and rhythm of experimental editorial
+    design, without pretending to be a magazine cover, an industrial
+    blueprint or a technical interface.
+  Reference Basis:
+    Notes: note-studio-2026-11-29.md
+    Transfer: >
+      Transfer the relation between unequal editorial modules, staggered
+      sentence groups, visible construction lines, photographic contrast
+      and restrained nonverbal accents. Recompose these relationships for
+      every quotation. Do not reproduce the reference poster, its original
+      photography, slogans, brands, marks, metadata or exact placement.
+      The reference is not a permanent image input.
+    Distinction: >
+      Unlike Neo Swiss, both the visible irregular matrix and a bounded
+      photographic counterpoint are structural invariants rather than
+      optional embellishments. Unlike Industrial Grid or Neo Industrial,
+      the axes serve editorial hierarchy and the photograph, not simulated
+      specifications, technical drawings or instrument readouts. Unlike
+      collage styles, modules are crisp and architectonic rather than
+      cut-and-paste fragments, torn papers or loosely overlaid images.
+  Canvas:
+    Ratio: '4:5'
+    Output: One finished flat editorial quote card, full bleed
+    Adaptation: Recompose the visible axes, typographic masses and photograph for each ratio.
+  Mood: [Editorial, Precise, Bold, Rhythmic, Photographic, Contemporary]
+  Color Palette:
+    Fixed Colors: false
+    Starting Palette:
+      Paper: '#F4F0E8'
+      Ink: '#151515'
+      Signal: '#E53828'
+    Roles:
+      Ground: Quiet light paper or an equivalent clean contrasting field
+      Typography: A primary dark reading ink and an optional contrasting accent
+      Construction: A delicate low-contrast ink for the visible grid
+      Photograph: High-contrast duotone, normally sharing the accent and a dark ink
+      Graphic Sign: The primary or accent ink, in a small supporting role
+    Selection: >
+      Choose a coherent palette for the quotation, with the reading contrast
+      settled first. One deliberate spot color normally unifies the photo
+      and the meaningful accent. Vermilion, cobalt and other suitable hues
+      are alternatives rather than mandatory colors.
+  Typography:
+    Primary:
+      Style: Proportional contemporary neo-grotesk sans serif, bold and clearly legible
+      Proportions: >
+        Absolute rule: preserve the natural designed proportions and forms
+        of every glyph. Never stretch, squeeze, artificially condense,
+        widen, shear, distort or otherwise reshape individual letters or
+        words to fit a cell. Never force justification, tracking or
+        irregular word spacing to achieve equal line widths. Do not treat
+        narrower characters as a substitute for reflowing the composition.
+      Spacing: >
+        Real word spaces, coherent natural kerning, comfortable line
+        spacing and intact counters. Keep optically adequate clearance
+        around every glyph and punctuation mark, including at cell edges
+        and where an axis runs nearby. Aim for outer typographic margins
+        of about 6–8% of canvas width, adapted to composition and ratio.
+      Scale: >
+        Use monumental but natural type for the principal reading groups.
+        A meaningful change of scale, weight or accent can articulate a
+        decisive semantic group; no need for all lines to match the same
+        width or touch all cell borders. Reduce the complete group
+        proportionally when fitting demands it.
+    Case: Preserve exactly the supplied capitalization, accents and punctuation.
+    Hierarchy: >
+      Allocate consecutive semantic groups to different matrix intervals,
+      using size and alignment rather than arbitrary distortion to make
+      the rhythm evident. A dense long quotation can use quieter registers
+      of consistent scale. The beginning and the continuation must be
+      unambiguous and every word must retain its natural order.
+    Fitting Priority: >
+      First reflow meaningful groups and line breaks; then change cell
+      widths, axes, photo size or crop and graphic-sign positions; if
+      necessary reduce the entire typographic register proportionally.
+      Recompose from the outset for a long phrase. Natural ragged line ends
+      are preferable to force-fitting. Never crop, overlap or deform text,
+      never remove words or punctuation, and do not sacrifice legibility
+      to maintain a fixed photograph size or apparent alignment.
+    Attribution: >
+      Only a supplied or reliably verified author name may be included.
+      Preserve it verbatim, keep it subordinate and align it to the right
+      on a genuine matrix axis. When there is no attribution, use the space
+      in the overall composition rather than inventing a label.
+  Layout:
+    Invariants:
+      - Unequal structural modules with thin visible axes, continuous or selectively interrupted
+      - Sequential groups of the same quotation, with intentional staggered axes and clear reading order
+      - A bounded, meaningful high-contrast duotone photograph occupying its own matrix module
+      - One or two restrained nonverbal signs coordinated by the same construction
+      - Clearly legible natural letterforms and optically sufficient margins
+    Matrix: >
+      Establish an asymmetric network of unequal editorial intervals.
+      Larger cells give the phrase room to breathe; smaller cells hold
+      the photograph, a restrained sign or deliberately empty space.
+      Align real edges of typography, photograph and graphic signs to
+      common axes. Let some rules continue across the field and some
+      terminate at meaningful joints. Keep rules behind or beside text;
+      do not draw them across the visible letterforms. Avoid a uniform
+      cell-by-cell checkerboard, equal panels and ornamental lines that
+      neither align nor connect the actual composition.
+    Density: >
+      Preserve the dominance of the quotation and an intentional contrast
+      between a principal reading area and the smaller visual module.
+      White space and unequal margins make the matrix perceptible; a cell
+      does not need a filler mark merely because it is empty.
+    Integration: >
+      The photo has a deliberate shared edge or axis with the typography;
+      neither is framed as a separate poster. A sign may occupy an internal
+      interval or a small adjacent module and echo the subject or semantic
+      transition. The image must not cover, obscure or replace the letters.
+  Imagery:
+    Required: true
+    Role: >
+      One bounded rectangular photographic crop is a structural
+      counterpoint within the matrix, not a decorative thumbnail, border,
+      background or typographic fill.
+    Subject: >
+      Choose an original photographic subject specifically for the
+      meaning of the quotation. It can be architectural, human, organic,
+      urban or material; interpretation need not be literal. The photo
+      must remain recognizable as photography at the card's reading size.
+    Treatment: >
+      A deliberately cropped, high-contrast expressive duotone photograph,
+      typically occupying about 15–25% of the page. Allow a compact module
+      for a long phrase rather than competing with the text. Keep the
+      image's edges clean and aligned to the visible matrix.
+    Provenance: >
+      A newly generated photo fragment is not an authentic documentary
+      photograph. Do not reproduce the image or subjects of the style
+      reference, and do not carry incidental legible signage or branding
+      from either a reference or the generated scene.
+  Graphic Elements:
+    Repertoire:
+      - Fine visible structural axes defining unequal editorial cells
+      - One small solid color plane, point, arrow, simple abstract sign or other meaningful nonverbal accent
+      - A second small sign or brief filet only when it concretely balances or connects the composition
+    Restraint: >
+      Use one or two such nonverbal accents, selected from the sense of the
+      phrase or the visual relationship with the photograph. These are
+      neither fake captions nor repeated motifs from the reference.
+      No registration target, calibration ruler, barcode, measurement scale,
+      schematic nodes, invented coordinate or interface icon.
+  Surface:
+    Medium: Clean matte printed editorial graphic
+    Depth: Flat typographic and photographic juxtaposition, scale contrast and negative space
+    Texture: Optional subtle paper character; keep the typography, grid and photograph clear
+  Content Contract:
+    Quotation: Verbatim and complete, exactly once; retain words, case, accents and punctuation
+    Other Text: Only explicitly supplied authentic supporting text or attribution; no invented microtext
+    Signature: Only if explicitly requested; preserve user-supplied assets and wording
+    Identity: No copied logos, brands, watermarks, poster-series identifiers or creator handles
+    Exclusions: >
+      No faux metadata, serial numbers, coordinate pairs, dates, editorial
+      headings, category labels, stand-in captions, unreadable strings,
+      pseudo-text or arbitrary numbering. An entire quote remains a single
+      sentence sequence even when its groups occupy different cells.
+  Rules:
+    - The irregular visible matrix and one bounded duotone photo are both indispensable.
+    - Use complete native-proportion proportional neo-grotesk glyphs; never distort type to fit.
+    - No artificial tracking, forced justification, tight collisions or clipping; reflow the composition instead.
+    - Preserve the full quote in a single unambiguous sequence and make it the dominant reading level.
+    - Keep photographic contrast, graphic signs and structural axes subordinate to readability.
+    - Build an editorial, not industrial or technical, grid and avoid invented information.
+    - Treat palette, scale, cell sizes and photograph placement as adaptable, not as a copied fixed composition.
+    - No mockups, overlays that obscure words, 3D extrusion, drop shadows or gratuitous effects.
+  Validation:
+    Tested: >
+      Three independently generated short, medium and long quotations in
+      the first Editorial Matrix study, with red and cobalt duotone
+      photographic modules and irregular visible axes. Text matches the
+      original quotes and no fake microtext was observed.
+    Limits: >
+      Initial proofs have very tight typographic margins and some local
+      spacing or density concerns. The user approved the visual direction,
+      with an explicit requirement never to deform letters to fit. The
+      stricter fitting rule must govern all future outputs; the first study
+      does not certify that every typographic contour and metric is natural.
+      Other formats, color treatments and long-text solutions remain to
+      be evaluated independently.
+Composition Library: composizioni.yaml

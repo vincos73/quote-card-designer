@@ -1,0 +1,63 @@
+Design Style:
+  Name: Screened Forms
+  Concept: >
+    Un volume tridimensionale retinato incontra una grande frase da manifesto.
+    La luce fa emergere la profondità attraverso i punti d'inchiostro. Dove
+    il volume incrocia alcune lettere, il pieno può lasciare il posto al
+    contorno e far vedere la stampa sottostante.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto tipografico su carta opaca.
+  Mood: [Grafico, Tattile, Scultoreo]
+  Color Palette:
+    Selection: >
+      Scegliere a ogni card il colore della carta, l'inchiostro tipografico
+      e le tinte del volume a partire dal tono o dall'immagine della frase.
+      Una palette richiesta ha la precedenza. Accostare poche tinte, con
+      contrasto sufficiente anche dove la figura incontra le lettere.
+    Roles: >
+      La carta affiora nelle luci del retino e nelle pause della composizione.
+      La citazione ha un inchiostro uniforme. Nei punti in ombra sul volume
+      il contorno può riprendere il colore chiaro della carta.
+  Typography:
+    Quote: >
+      Sans condensata di grande corpo e peso forte, con controforme aperte,
+      spazi naturali tra parole e a capo secondo il senso. Usare proporzioni
+      coerenti anche quando si alternano lettere piene e a contorno.
+    Attribution: >
+      Se fornita o verificata, comporre l'attribuzione su un asse destro,
+      in corpo minore e su carta libera, al riparo da retino e linee di costruzione.
+  Layout:
+    Hierarchy: >
+      Impaginare figura e frase insieme. La frase resta leggibile per intero
+      e occupa il primo piano. Il volume può attraversare parte della
+      composizione oppure stare in un piccolo spazio laterale, secondo il
+      senso e l'ingombro del testo.
+    Crossing: >
+      Se si usa il contorno, farlo coincidere con il disegno e la linea di base
+      del glifo pieno. Limitare il cambio a pochi incroci leggibili, dove
+      resta chiaro il passaggio da una lettera alla successiva.
+  Elements:
+    Form: >
+      Scegliere a ogni generazione un volume con silhouette riconoscibile.
+      Anelli, prismi cavi, nastri piegati e forme organiche sono possibilità.
+      Decidere scala e posizione dalla frase, anche con un semplice accento
+      sul bordo di una riga. Le forme cave conservano aperture ben visibili.
+    Construction: >
+      Pochi filetti sottili possono collegare gli allineamenti del testo e
+      della figura. Un tratto interrotto può accompagnare la silhouette.
+      Tenerli subordinati e lasciare ampie superfici libere.
+  Effects:
+    Screen: >
+      Costruire luce e ombra con punti regolari a diametro variabile. Nelle
+      ombre il retino converge verso l'inchiostro pieno e nelle luci riaffiora
+      la carta. La direzione della luce rende leggibile la forma anche in piccolo.
+    Surface: Grana discreta da stampa su carta opaca. Volume e testo condividono la stessa superficie.
+  Rules:
+    - Conservare parole, ordine, maiuscole, minuscole, accenti e punteggiatura.
+    - Rendere leggibili gli incroci in miniatura e proteggere i segni distintivi delle lettere.
+    - Usare soltanto il testo previsto per la card.
+  Production:
+    Preferred Mode: generative
+    Method: Generare con ImageGen la composizione completa, inclusi lettering, retino e incroci.
+Composition Library: composizioni.yaml

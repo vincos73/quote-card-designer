@@ -18,6 +18,10 @@ archive_assets:
 - references/styles/decollage/prova-originale.png
 - references/styles/glitch-editorial/esempio-2.png
 - references/styles/glitch-editorial/esempio.png
+- references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/Archivo-OFL.txt
+- references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/Archivo-VF.ttf
+- references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/LibreCaslonText-OFL.txt
+- references/styles/grottesco-editoriale-doppia-lettura/impaginatore/fonts/LibreCaslonText-VF.ttf
 - references/styles/ink-drip/esempio.png
 - references/styles/marker-editorial/prova-1.png
 - references/styles/marker-editorial/prova-2.png

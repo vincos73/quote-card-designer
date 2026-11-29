@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.6
+catalog_version: 0.5.8
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -330,8 +330,9 @@ styles:
   - neo-industrial
   - neo industrial
   - neo-industrial graphic design
-  summary: 'Tipografia forte su grigio e arancio preferenziali, con pochi gruppi di micrografica industriale
-    distribuiti nella pagina: nodi, terminali, parentesi e segni di calibrazione.'
+  summary: Tipografia monumentale, macroforme tecniche astratte traslucide e micrografica industriale
+    distribuita, collegate da assi e archi sottili. Palette grigio, grafite e azzurro ghiaccio, con arancio
+    segnale facoltativo.
   tags:
   - modulare
   - tecnico
@@ -340,6 +341,9 @@ styles:
   - editoriale
   - micrographics
   - micrografica industriale
+  - macroforme
+  - stratificazione
+  - assi costruttivi
   profile: references/styles/neo-industrial/profilo.yaml
 - id: wireframe-library
   family: disegno-tecnico
@@ -613,8 +617,9 @@ styles:
   - ascii editorial
   - ascii art
   - arte ascii
-  summary: Un’immagine figurativa costruita con caratteri monospace apre il campo della citazione, anch’essa
-    in mono bold. Densità, glifi e vuoti creano una composizione condivisa.
+  - ascii puro
+  summary: Figura costruita integralmente da microglifi stampabili; citazione in monospace editoriale
+    robusto, con proporzioni naturali e gerarchia di scala fra testo e immagine computazionale.
   tags:
   - ascii
   - monospace
@@ -622,6 +627,8 @@ styles:
   - figurativo
   - computazionale
   - editoriale
+  - typewriter
+  - grotesk mono
   profile: references/styles/ascii-editorial/profilo.yaml
 - id: organic
   family: illustrazione-decorazione
@@ -1850,3 +1857,171 @@ styles:
   - testo protagonista
   - scrittura a mano
   profile: references/styles/notebook-sketch/profilo.yaml
+- id: neo-brutalism
+  family: tipografia-editoriale
+  name: Neo Brutalism
+  aliases:
+  - neo brutalism
+  - neo-brutalism
+  - neobrutalism
+  - neubrutalism
+  - neobrutalismo
+  summary: 'Tipografia sans molto pesante, blocchi di colore piatto, contorni neri marcati e ombre dure
+    spostate; scarti e incastri danno energia alla citazione senza comprometterne la lettura.
+
+    '
+  tags:
+  - tipografico
+  - neobrutalismo
+  - contorni netti
+  - ombre dure
+  - campiture piatte
+  - palette variabile
+  profile: references/styles/neo-brutalism/profilo.yaml
+- id: type-and-line
+  family: tipografia-editoriale
+  name: Type & Line
+  aliases:
+  - type and line
+  - tipografia e filo geometrico
+  summary: Grandi lettere strette occupano due bordi del manifesto. Un contorno sottile attraversa lo
+    spazio fra le parole e cambia contrasto sulle aste. Forma e colori seguono la frase.
+  tags:
+  - tipografia
+  - manifesto
+  - ultra-condensata
+  - contorni geometrici
+  - spazio vuoto
+  - palette variabile
+  profile: references/styles/type-and-line/profilo.yaml
+- id: filament-collage
+  family: collage-fotomontaggio
+  name: Filament Collage
+  aliases:
+  - collage con filamenti
+  - collage filiforme
+  - fragment collage
+  summary: 'Collage fotografico arioso e controllato: frammenti, bordi di carta e filamenti lunghi e sottili
+    collegano una figura ricomposta; tipografia editoriale composta e ampi spazi vuoti.'
+  tags:
+  - collage
+  - fotografia frammentata
+  - filamenti
+  - ritagli
+  - carta
+  - tipografia editoriale
+  - spazio negativo
+  profile: references/styles/filament-collage/profilo.yaml
+- id: art-journal
+  family: illustrazione-decorazione
+  name: Art Journal
+  aliases:
+  - diario artistico
+  - diario d'artista
+  - arte su carta
+  - tecnica mista gestuale
+  summary: 'Pagina d’artista introspettiva in tecnica mista: disegno incompleto, grafite, pittura e abrasioni
+    stratificate con lettering gestuale, senza collage fotografico riconoscibile.'
+  tags:
+  - diario artistico
+  - lettering a mano
+  - grafite
+  - pittura
+  - tecnica mista
+  - materia
+  - gestuale
+  - disegno
+  profile: references/styles/art-journal/profilo.yaml
+- id: grottesco-editoriale-doppia-lettura
+  family: tipografia-editoriale
+  name: Modern Minimalism
+  aliases:
+  - grottesco editoriale
+  - enfasi tipografica
+  - poster a doppia scala
+  - grottesco tipografico
+  - grottesco editoriale a doppia lettura
+  - modern minimalism
+  - contrappunto editoriale
+  - editorial counterpoint
+  - filetti sfalsati
+  summary: 'Contrappunto editoriale: una sola citazione in neo-grottesca regular/medium, con una parola
+    semantica monumentale in serif corsivo autentico e inchiostro d’accento. Griglia implicita a quattro
+    colonne, spazio negativo asimmetrico e, quando utili, filetti sottili sfalsati senza cornici.'
+  tags:
+  - tipografico
+  - grottesco
+  - editoriale
+  - modernista
+  - doppia lettura
+  - palette variabile
+  - minimalismo
+  - asimmetria
+  - sans-serif
+  - contrappunto editoriale
+  - serif display corsivo
+  - filetti sottili
+  - filetti sfalsati
+  - spazio negativo
+  profile: references/styles/grottesco-editoriale-doppia-lettura/profilo.yaml
+- id: editorial-matrix
+  family: tipografia-editoriale
+  name: Editorial Matrix
+  aliases:
+  - editorial matrix
+  - matrice editoriale
+  - griglia editoriale fotografica
+  - modular editorial
+  summary: Tipografia monumentale su assi sfalsati, matrice editoriale irregolare visibile, fotografia
+    ritagliata in bicromia e pochi segni non verbali. Proporzioni naturali dei glifi e margini ottici
+    inderogabili.
+  tags:
+  - tipografia
+  - editoriale
+  - matrice
+  - griglia visibile
+  - fotografia
+  - bicromia
+  - asimmetria
+  - proporzioni naturali
+  - contrasto di scala
+  profile: references/styles/editorial-matrix/profilo.yaml
+- id: ascii-metamorphosis
+  family: cultura-digitale
+  name: ASCII Metamorphosis
+  aliases:
+  - ascii metamorphosis
+  - metamorfosi ascii
+  - conversione analogico-digitale
+  - ascii ibrido
+  summary: Un’unica figura passa dalla materia fotografica o stampata alla ricostruzione con microglifi
+    ASCII, conservando continuità di forma e prospettiva. Citazione in Bitmap Display nitido e leggibile.
+  tags:
+  - ascii
+  - metamorfosi
+  - bitmap display
+  - fotografia
+  - microglifi
+  - analogico digitale
+  - editoriale
+  - computazionale
+  profile: references/styles/ascii-metamorphosis/profilo.yaml
+- id: code-veil
+  family: fotografia-atmosfere
+  name: Code Veil
+  aliases:
+  - code veil
+  - velatura di codice
+  - fotografia con codice
+  - coded photography
+  summary: Fotografia a toni continui a piena pagina con velatura di microcaratteri digitali ben evidente
+    e semitrasparente, localizzata nella luce o sulle superfici; citazione sovrapposta in colore libero.
+  tags:
+  - fotografia
+  - codice
+  - microglifi
+  - velatura
+  - sovraimpressione
+  - editoriale
+  - fotografia digitale
+  profile: references/styles/code-veil/profilo.yaml

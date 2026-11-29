@@ -1,0 +1,44 @@
+id: ascii-editorial
+release_candidate: true
+production_mode: generative
+family: tipografia-editoriale
+name: ASCII Editorial
+aliases:
+- ascii
+- ascii editorial
+- ascii art
+- arte ascii
+- ascii puro
+summary: Figura costruita integralmente da microglifi stampabili; la citazione in serif display editoriale
+  crea un contrappunto visivo tra tipografia espressiva e immagine computazionale.
+tags:
+- ascii
+- monospace
+- caratteri
+- figurativo
+- computazionale
+- editoriale
+- serif display
+- contrappunto tipografico
+profile: references/styles/ascii-editorial/profilo.yaml
+notes: references/styles/ascii-editorial/note.md
+example_prompt: references/styles/ascii-editorial/prompt-esempio.md
+example_count: 4
+v1_shortlisted: false
+gallery_snapshot: sites-v60
+search_terms: ASCII Editorial ASCII puro figura interamente costruita da microglifi monospace stampabili
+  serif display editoriale contrappunto tipografico computazionale figurativo caratteri densità
+example: references/styles/ascii-editorial/gallery-v60/ascii-editorial.jpg
+example_text: Le idee crescono quando cambiano prospettiva.
+example_label: Storico · mono e glifi
+featured_example: 2
+example_2: outputs/studio-ascii-font-2026-11-29/ascii-puro/serif-display.png
+example_2_text: La curiosità apre varchi.
+example_2_label: Serif Display · arco di glifi
+example_3: outputs/studio-ascii-font-2026-11-29/validazione/ascii-puro/B.png
+example_3_text: Non è la velocità a cambiare la direzione, ma il coraggio di deviare.
+example_3_label: Serif Display · nastro di glifi
+example_4: outputs/studio-ascii-font-2026-11-29/validazione/ascii-puro/C.png
+example_4_text: Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a
+  osservare il mondo da una prospettiva che non avevamo considerato.
+example_4_label: Serif Display · prospettiva

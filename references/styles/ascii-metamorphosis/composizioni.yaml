@@ -1,0 +1,49 @@
+Composition Library:
+  Style Name: ASCII Metamorphosis
+  Selection:
+    Basis: Choose one figurative subject and a transformation relationship that enrich the quote while preserving continuity between analog and character-built regions.
+    Variation: Change subject, crop, transformation axis, boundary, density, spacing and reading field; preserve the Bitmap Display quotation register and use one family at a time.
+  Families:
+    - id: continuous-transformation
+      Name: Trasformazione continua
+      Use When: A phrase can share the page with one large recognizable subject undergoing reconstruction.
+      Structure: >
+        A substantial analog region and a substantial region built
+        exclusively of discrete printable glyphs form a single continuous
+        subject. A clear boundary or gradual passage reveals how the
+        figure is reconstructed, with shared edges, perspective and tone.
+        Position the dominant bitmap quotation in an opening adjacent to
+        the transforming figure rather than over character noise.
+      Text Adaptation: >
+        Expand the quiet field by moving, cropping or reducing the
+        figurative mass. Reflow the quotation into semantic groups and
+        proportionally adjust the display type instead of deforming glyphs.
+      Format Adaptation: Recompose the axis of transformation and reading field for the requested ratio; never cut away the evidence of both regions.
+    - id: directional-reconstruction
+      Name: Ricostruzione direzionale
+      Use When: The quote evokes movement, direction, change or opposition.
+      Structure: >
+        One elongated or directional subject runs through the page as a
+        visual movement, alternating analog tone and structured glyph
+        construction at a meaningful joint or transition. Both regions
+        remain part of the same recognizable shape. Place the large bitmap
+        quotation in the quiet field that opens beside the image.
+      Text Adaptation: >
+        Direct the subject around the quotation, rather than around each
+        word. Keep natural letterforms and a continuous reading sequence;
+        adapt subject scale and directional path before reducing type.
+      Format Adaptation: Rebalance the direction, conversion boundary and quiet field so the transformation remains continuous at the new ratio.
+    - id: cropped-material-study
+      Name: Studio materico ritagliato
+      Use When: A long quote or an unusual viewpoint benefits from a smaller but clear figurative study.
+      Structure: >
+        A deliberate crop at the side or bottom shows a coherent subject
+        with distinguishable analog and character-built portions. Preserve
+        a shared contour or structural detail at their boundary and avoid
+        a photographic backdrop underneath the reconstructed glyph field.
+        The quiet reading field occupies the larger share of the page.
+      Text Adaptation: >
+        Reduce or relocate the figurative study to retain robust bitmap
+        quote lettering, natural line breaks and optical margins. Maintain
+        the transformation at native detail even when its area is smaller.
+      Format Adaptation: Redistribute the crop and reading field; keep the cropped subject recognizable and retain a legible analog-to-glyph boundary.

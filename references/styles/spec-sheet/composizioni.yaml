@@ -1,0 +1,63 @@
+Composition Library:
+  Style Name: Spec Sheet
+  Selection:
+    Basis: >
+      Un gesto che si svolge nel tempo si presta a un titolo e a un disegno
+      disposti in registri successivi. Una frase di orientamento o scoperta
+      può svilupparsi accanto a un campo continuo di linee. Una rotazione
+      o uno scarto diventano visibili confrontando più elementi in fila.
+  Families:
+    - id: tavola-in-due-registri
+      Name: Tavola in due registri
+      Use When: La frase evoca un ritmo, una successione o un segno che si può isolare.
+      Structure: >
+        Far attraversare al titolo più colonne del primo registro. Nel
+        secondo dare al disegno un campo largo e poco profondo. Un'onda
+        o una sequenza di segni possono attraversarlo per intero. Spostare
+        il campione verso un margine e richiamare nel ritaglio una particolarità
+        del tracciato. Quando il senso emerge dal particolare, tenere
+        piccola la vista intera e allargare il
+        dettaglio in una fascia a tutta pagina. Il titolo può chiuderla.
+        Lasciare aria fra titolo, campo e campione.
+      Text Adaptation: >
+        Per una frase breve si possono sfalsare due righe su colonne vicine.
+        Con più parole riportare le righe su un margine comune e ridurre
+        l'altezza del campo illustrato. Conservare il gruppo sintattico e
+        la punteggiatura sulla stessa linea quando lo spazio lo consente.
+      Format Adaptation: >
+        In verticale sovrapporre i due registri. Nel quadrato ridurre le
+        pause laterali. In orizzontale si può affiancare il campione al
+        disegno, mantenendo un asse comune con l'attacco del titolo.
+    - id: fascia-di-rilievo
+      Name: Fascia di rilievo
+      Use When: Una trama, un percorso o la struttura di un oggetto possono accompagnare lo sguardo lungo la pagina.
+      Structure: >
+        Occupare una fascia verticale con il disegno, per esempio un campo
+        di curve di livello. Al suo fianco aprire una zona chiara in cui
+        comporre la frase. Un piccolo riquadro riprende una svolta o un
+        incrocio della figura. Allinearne un bordo con una riga del titolo.
+      Text Adaptation: >
+        Una riga breve può superare il confine della fascia dove il fondo
+        offre contrasto. Per una frase lunga portare il testo nel campo libero,
+        allargandolo a spese della fascia. Proteggere l'ordine di lettura
+        e lo spazio per la fonte quando è presente.
+      Format Adaptation: >
+        In verticale lasciare che la fascia raggiunga il bordo del foglio.
+        In orizzontale sfruttare la larghezza per accostare la vista d'insieme
+        e il campione. In quadrato regolare il taglio della figura mantenendo
+        riconoscibile il dettaglio ripreso.
+    - id: sequenza-e-variazione
+      Name: Sequenza e variazione
+      Use When: La frase suggerisce un cambiamento osservabile rispetto a una forma che si ripete.
+      Structure: >
+        Ripetere una figura su un asse, quindi mostrarla dopo un solo
+        cambiamento riconoscibile. Riprendere quest'ultima silhouette in
+        grande. Un particolare asimmetrico permette di seguirne la posizione.
+      Text Adaptation: >
+        Allineare l'attacco di una riga a un elemento della sequenza.
+        Conservare la frase su righe orizzontali e distanziare le parole
+        anche quando il disegno suggerisce una rotazione o uno scarto.
+      Format Adaptation: >
+        Nel ritratto collocare l'ingrandimento sotto la sequenza. Nel
+        quadrato o in orizzontale accostare le due viste sfruttando un
+        asse comune. Ridurre il numero di ripetizioni se i segni si confondono.

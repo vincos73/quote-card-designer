@@ -1,0 +1,52 @@
+Composition Library:
+  Style Name: Code Veil
+  Selection:
+    Basis: Choose a photographic subject, a surface-related code region and a clear text field that enrich the quotation together.
+    Variation: Vary photographic genre, crop, light, palette, code density, opacity, direction and text placement; preserve the clearly visible but translucent code signature and use one family at a time.
+  Families:
+    - id: macro-surface-veil
+      Name: Velatura di superficie
+      Use When: A short or medium quote benefits from tactile detail, close observation or a sensory metaphor.
+      Structure: >
+        A large recognizable macro-photographic subject spans the image.
+        A broad coherent field of translucent monospaced signs follows
+        its surface, translucency or local light. Selected highlights or
+        quieter areas softly reduce glyph density. Place the quotation
+        over a calmer part of the photograph without a separate panel.
+      Text Adaptation: >
+        Preserve a generous field for the text by adjusting crop,
+        illumination and veil placement; use proportional type and
+        semantic line breaks, never distorted letterforms.
+      Format Adaptation: Recompose the crop and code-bearing area while retaining substantial photographic detail and visibly recognizable code.
+    - id: directional-landscape-veil
+      Name: Velatura direzionale
+      Use When: The quote evokes direction, movement, change or discovery.
+      Structure: >
+        A landscape or urban scene has a clear photographic direction
+        and depth. Tiny translucent digital signs emerge across selected
+        surfaces such as a path, water, rocks or reflections, with
+        varying density and coherent perspective. Maintain the full
+        photographic tones beneath the veil. Position the quote in an
+        open part of the photograph such as a quiet sky or distant field.
+      Text Adaptation: >
+        Adjust the photographic direction and calm field to accommodate
+        quote length. Choose contrast-appropriate ink and natural
+        proportions; do not reduce the text merely to retain a particular
+        horizon or veil placement.
+      Format Adaptation: Rebalance the directional axis, reading area and veil without losing the continuous photographic scene.
+    - id: reflective-reading-field
+      Name: Riflessi e campo di lettura
+      Use When: A long quotation or contemplative thought needs substantial clear reading space.
+      Structure: >
+        A calm continuous-tone photographic field, such as an architectural
+        reflection, translucent material or quiet landscape, fills the
+        canvas. Localize visible code in selected planes or reflective
+        surfaces alongside or away from the reading field. Keep the
+        photograph recognizable beneath the code and the large coherent
+        reading field photographic rather than a flat text box.
+      Text Adaptation: >
+        Increase the quieter photographic area and reflow the entire
+        quote into natural semantic lines with optical margins. Retain
+        a clearly visible code signature without reducing legibility or
+        squeezing the type.
+      Format Adaptation: Redistribute the reflective or textured surfaces and quiet field for the ratio while maintaining both code visibility and comfortable margins.

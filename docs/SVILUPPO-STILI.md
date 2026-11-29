@@ -140,3 +140,11 @@ Grid, Ethereal Editorial, Faceted Ink, Halftone Editorial sperimentale e Literar
 Editorial. Non pubblicare la build completa su Sites senza una richiesta che
 comprenda anche questi studi. GitHub può contenere tutti gli esperimenti anche
 quando il sito mantiene una selezione diversa.
+
+## Selezione locale 0.5.7 · 29 novembre 2026
+
+Approvati Neo Brutalism, Type & Line, Filament Collage e Art Journal: 107 stili selezionati. Kinetic Impact non promosso. Serif Stripes, Raster Chorus e Paper Fringe passano dai candidati agli esclusi, conservando i materiali. Stato locale: 136 stili, 107 inclusi, 0 candidati e 29 esclusi. [Note release](../releases/0.5.7.md). La pubblicazione Sites e l’installazione globale restano separate.
+
+## Selezione locale 0.5.8 · 29 novembre 2026
+
+Su richiesta dell'utente entrano in V1 tutti i quattro candidati: Modern Minimalism, Editorial Matrix, ASCII Metamorphosis e Code Veil. ASCII Editorial torna al monospace storico, mantenendo gli affinamenti nella costruzione esclusivamente a microglifi e il divieto di deformazione tipografica. Restano distinte la metamorfosi con Bitmap Display e la velatura fotografica di Code Veil. La libreria conta 139 stili: 111 inclusi, zero candidati e 28 esclusi. Il pacchetto 0.5.7 resta conservato come artefatto precedente. [Note 0.5.8](../releases/0.5.8.md).

@@ -1,0 +1,52 @@
+{
+  "version": "0.5.8",
+  "date": "2026-11-29",
+  "selection": {
+    "included": 111,
+    "candidates": 0,
+    "excluded": 28,
+    "added_style_ids": [
+      "grottesco-editoriale-doppia-lettura",
+      "editorial-matrix",
+      "ascii-metamorphosis",
+      "code-veil"
+    ]
+  },
+  "ascii_editorial": {
+    "typography": "Bold monospaced typewriter or grotesk mono",
+    "historical_asset_restored_byte_identical": true,
+    "serif_tests_retained_as_historical": true
+  },
+  "package": {
+    "styles": 111,
+    "composition_libraries": 80,
+    "files": 275,
+    "archive_resources_verified": 50,
+    "tests_passed": 18,
+    "sha256": "1227e52ef500b299feb8c19c8790ec2aa476b4e2a17310108938f837d4c437be",
+    "previous_package_sha256_unchanged": true
+  },
+  "development_gallery": {
+    "styles": 139,
+    "previews": 329,
+    "categories": 11,
+    "build_validated": true
+  },
+  "v1_catalog": {
+    "styles": 111,
+    "categories": 11,
+    "build_validated": true,
+    "asset_checksums_verified": true,
+    "browser_full_test": "not run in current task"
+  },
+  "remote": {
+    "github_base_identical_to_local": true,
+    "new_release_published": false,
+    "new_sites_published": false,
+    "previous_site_deployments_verified": {
+      "development": 71,
+      "public_catalog": 9
+    },
+    "global_skill_updated": false
+  }
+}

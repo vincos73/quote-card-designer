@@ -1,0 +1,81 @@
+# BOZZA DI SVILUPPO — non sostituisce il profilo di catalogo e non è inclusa nella release.
+Design Style:
+  Name: Saturated Photo
+  Working Subtitle: Scraped Emulsion
+  Status: Proposta sperimentale, da approvare
+  Concept: >-
+    Trasformare la fotografia monocromatica satura in una superficie editoriale
+    incisa. La citazione emerge dall'asportazione dell'emulsione cromatica nel
+    piano dell'immagine: caratteri tipografici robusti, opachi, formati da
+    abrasioni parallele e piccoli bordi irregolari, non stampati sopra.
+    La resa continua della fotografia e l'intervento sulla superficie
+    devono essere entrambi riconoscibili.
+  Canvas:
+    Ratio: '4:5'
+    Output: Una sola card, fotografia continua a piena pagina.
+  Mood: [Fotografico, Cromatico, Materico, Intenso, Editoriale]
+  Color Palette:
+    Fixed Colors: false
+    Photography: >-
+      Un'unica tinta intensamente satura, scelta in funzione della frase,
+      estesa a soggetto e sfondo. Conservare le ombre profonde, i mezzi
+      toni e le alte luci tonali, senza zone in colori fotografici originali.
+    Lettering: >-
+      Il substrato rivelato deve essere opaco e molto contrastato,
+      normalmente avorio o una tonalità chiara neutra; non è un effetto
+      luminoso. Scegliere posizione e area tonale in modo da mantenere ogni
+      lettera leggibile.
+  Typography:
+    Quote: >-
+      Lettere editoriali sans serif robuste e naturalmente proporzionate,
+      in caratteri riconoscibili, come se le forme fossero state ottenute con
+      abrasioni asciutte ripetute e ravvicinate della pellicola
+      fotografica. Il nucleo chiaro resta prevalentemente continuo;
+      graffi sottili visibili all'interno, scaglie minime e contorni
+      irregolari danno fisicità senza deformare il glifo. Non ricorrere
+      alla scrittura corsiva o a un font rovinato casualmente.
+      Riprodurre la citazione esatta una sola volta.
+    Layout: >-
+      Comporre foto e testo insieme. L'area tonale scura nasce dalla
+      fotografia, non da un pannello sovrapposto. Usare margini sicuri,
+      centratura ottica, spaziatura naturale e interlinea sufficiente.
+      La fotografia rimane visibile dietro e fra le lettere.
+      Nei testi lunghi dare priorità a un corpo maggiore e a una
+      superficie di lettura più estesa, riducendo intensità e finezza
+      del graffio ma non il contrasto del nucleo del glifo.
+    Attribution: Solo se fornita o verificata, più piccola, leggibile, allineata a destra.
+  Imagery:
+    Subject: >-
+      Oggetti, persone, paesaggi o dettagli in relazione alla citazione.
+      La composizione deve evocare un'immagine fotografica reale a
+      toni continui, non frammentata.
+    Treatment: >-
+      Immaginare una stampa fotografica monolitica rivestita di
+      emulsione colorata e graffiata soltanto nei glifi. Il graffio è sul
+      piano piatto della stampa, non sugli oggetti rappresentati.
+      Non estendere il danno all'intera fotografia; poche tracce
+      marginali possono essere coerenti, senza diventare decorazione.
+    Exclusions:
+      - Nessuna scritta digitale pulita sovrapposta come semplice poster.
+      - Nessun retino, lettering al pennello, gesso, vernice, colatura, neon, chrome o calligrafia.
+      - Nessun fondo opaco, cornice, etichetta, collage o testo extra.
+      - Non imitare una fotografia di documentazione di un graffito su metallo o parete.
+  Distinction:
+    Duotone Halftone: fotografia a tono continuo in una tinta; niente retino.
+    Handwritten: lettere composte, non gesto calligrafico o manoscritto.
+    Art Journal: un'unica fotografia satura, intervento circoscritto alle lettere; niente strati pittorici, cancellature, disegni.
+    Filament Collage: nessun ritaglio né sistemi di linee o filamenti.
+  Content Contract:
+    quote: Citazione completa ed esatta una volta.
+    author: Solo se fornito o verificato.
+    other_text: Nessun marchio, etichetta, firma, data o virgolette esterne non richieste.
+  Production:
+    Preferred Mode: generative
+    Provenance: Simulazione ImageGen, non stampa fisica né servizio fotografico documentato.
+    Validation Status: >-
+      Tre prove A/B/C indipendenti su citazioni brevi, medie e lunghe,
+      corrette e leggibili nelle miniature 300 x 375 px. In A il
+      materiale rappresentato può sembrare direttamente inciso;
+      in B e C la sovrapposizione sul piano fotografico appare meglio
+      riconoscibile. Non sono verificati attribuzioni, nuovi formati,
+      varianti cromatiche ulteriori o ripetibilità su nuovi soggetti.

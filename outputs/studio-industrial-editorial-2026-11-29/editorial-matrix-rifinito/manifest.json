@@ -1,0 +1,86 @@
+{
+  "title": "Editorial Matrix – rifinito e correzione A",
+  "date": "2026-11-29",
+  "generator": "ImageGen",
+  "method": "4 generazioni indipendenti; A-r2 riprova A, senza immagine di riferimento",
+  "tests": [
+    {
+      "direction": "editorial-matrix-rifinito",
+      "test": "A",
+      "quote": "La curiosità apre varchi.",
+      "prompt": "Genera UNA quote card originale verticale 4:5, grafica editoriale flat artwork a piena pagina. L'unico testo stampato, una sola volta, esattamente: «La curiosità apre varchi.». I caporali non sono testo da stampare; nessun'altra scritta, sigla, data, numero, coordinata, logo, firma o metadato inventato. Stile Editorial Matrix: una griglia editoriale visibile irregolare e sottile, con assi sfalsati e celle asimmetriche; tipografia monumentale in gruppi di senso sequenziali appartenenti alla stessa frase; una fotografia originale ritagliata in un modulo rettangolare limitato e in bicromia, ad alto contrasto; un massimo di 1–2 contrappunti grafici NON verbali e pertinenti, senza falsi dati. La foto non è sfondo né decorazione, ma controcampo della matrice. Fondo avorio carta e nero con un accento rosso vermiglio. Il testo «La curiosità / apre varchi.» è disposto in due nitidi gruppi su assi diversi, tipografia neo-grotesk bold non condensata, con uno spazio misurato intorno ai glifi, mai a filo del bordo. Un riquadro fotografico compatto bicromatico rosso/nero di un'apertura di architettura sta in una cella bassa laterale; foto e testo si rispondono. In una cella libera un solo piccolo segno rosso e un breve filetto. Niente immagini sotto le lettere. VINCOLO TIPOGRAFICO ASSOLUTO: caratteri neo-grotesque proporzionali, forme e larghezze autentiche e coerenti, non distorte. MAI deformare, schiacciare, allungare o comprimere lettere per fare entrare una parola nello spazio; niente tracking artificiale, giustificazione forzata, parole appiccicate, testo a filo dei limiti. Usa almeno un margine ottico laterale di circa 6–8% della larghezza per il testo, anche nei gruppi grandi; lascia spazio presso le linee della griglia. Cambia corpi complessivi, a capo, dimensione dei moduli e ritaglio foto prima di sacrificare i glifi. Nessuna linea sovrapposta alle lettere, lettura dall'alto al basso chiara, contrasto nitido, superficie opaca. Non copiare l'impaginazione del manifesto fornito.",
+      "source_file": "/Users/vincos/Quote-Card-Designer/generated_images/exec-01d78f56-d3c1-48dd-85be-b3083385ef4f.png",
+      "file": "A.png",
+      "sha256": "c4d1f717638b4ece11cadce21784fa98370f55ad7b7df97131d2572c996c4189",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "copy_matches_native": true,
+      "quote_visual_check": "esatta",
+      "visual_qa": "Citazione esatta, immagine coerente e suddivisione in due blocchi leggibili. Rispetto alla prima versione c’è maggior respiro e il varco fotografico abita una vera cella, ma il gruppo superiore appare lievemente inclinato/prospettico, con baseline non orizzontale. RESPINTA come esempio definitivo del vincolo di non deformazione; mantenuta a scopo documentale.",
+      "recommended": false,
+      "typographic_verification": "visuale, non misurazione font"
+    },
+    {
+      "direction": "editorial-matrix-rifinito",
+      "test": "B",
+      "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+      "prompt": "Genera UNA quote card originale verticale 4:5, grafica editoriale flat artwork a piena pagina. L'unico testo stampato, una sola volta, esattamente: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali non sono testo da stampare; nessun'altra scritta, sigla, data, numero, coordinata, logo, firma o metadato inventato. Stile Editorial Matrix: una griglia editoriale visibile irregolare e sottile, con assi sfalsati e celle asimmetriche; tipografia monumentale in gruppi di senso sequenziali appartenenti alla stessa frase; una fotografia originale ritagliata in un modulo rettangolare limitato e in bicromia, ad alto contrasto; un massimo di 1–2 contrappunti grafici NON verbali e pertinenti, senza falsi dati. La foto non è sfondo né decorazione, ma controcampo della matrice. Fondo crema e inchiostro nero con accent cobalto scuro. La citazione è divisa per senso: apertura in sans bold nera su righe ampie e naturali e chiusa «ma il coraggio di deviare.» nel modulo inferiore, in cobalto con proporzioni naturali. Un riquadro fotografico di strada curva in bicromia blu-nera occupa un modulo a destra, senza sottrarre aria alla tipografia. Una piccola linea/freccia astratta coerente con il percorso, in una cella separata. Recupera spazio riducendo il riquadro o il corpo intero del registro, non comprimendo i glifi. VINCOLO TIPOGRAFICO ASSOLUTO: caratteri neo-grotesque proporzionali, forme e larghezze autentiche e coerenti, non distorte. MAI deformare, schiacciare, allungare o comprimere lettere per fare entrare una parola nello spazio; niente tracking artificiale, giustificazione forzata, parole appiccicate, testo a filo dei limiti. Usa almeno un margine ottico laterale di circa 6–8% della larghezza per il testo, anche nei gruppi grandi; lascia spazio presso le linee della griglia. Cambia corpi complessivi, a capo, dimensione dei moduli e ritaglio foto prima di sacrificare i glifi. Nessuna linea sovrapposta alle lettere, lettura dall'alto al basso chiara, contrasto nitido, superficie opaca. Non copiare l'impaginazione del manifesto fornito.",
+      "source_file": "/Users/vincos/Quote-Card-Designer/generated_images/exec-46d219fc-1e03-40f4-a73d-fe128c198e10.png",
+      "file": "B.png",
+      "sha256": "654f6f67f6f3ea6990d1f35b8fc0defbe90e942032bc0ee622cec96f012d47c5",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "copy_matches_native": true,
+      "quote_visual_check": "esatta",
+      "visual_qa": "Citazione esatta e gruppi neri/cobalto sequenziali. Fotografia bicromatica e segno direzionale separati, forte firma Matrix. Migliore aria rispetto alla prima versione, anche se i fine riga in prossimità della griglia e del bordo inferiore restano stretti. Le lettere non mostrano evidente deformazione, ma il controllo è visivo e non metrico e la matrice ha linee oblique. Utilizzabile come esempio, con riserva sui margini.",
+      "recommended": true,
+      "typographic_verification": "visuale, non misurazione font"
+    },
+    {
+      "direction": "editorial-matrix-rifinito",
+      "test": "C",
+      "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+      "prompt": "Genera UNA quote card originale verticale 4:5, grafica editoriale flat artwork a piena pagina. L'unico testo stampato, una sola volta, esattamente: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali non sono testo da stampare; nessun'altra scritta, sigla, data, numero, coordinata, logo, firma o metadato inventato. Stile Editorial Matrix: una griglia editoriale visibile irregolare e sottile, con assi sfalsati e celle asimmetriche; tipografia monumentale in gruppi di senso sequenziali appartenenti alla stessa frase; una fotografia originale ritagliata in un modulo rettangolare limitato e in bicromia, ad alto contrasto; un massimo di 1–2 contrappunti grafici NON verbali e pertinenti, senza falsi dati. La foto non è sfondo né decorazione, ma controcampo della matrice. Fondo avorio chiaro, nero e rosso cupo. Distribuisci il testo lungo in 2–3 gruppi consecutivi allineati a un sistema modulare leggibile, senza dover trasformare parole in titoli a tutta larghezza. Una breve enfasi cromatica può evidenziare una parola, purché appaia solo una volta nella sua posizione, senza cambio arbitrario di larghezza/forma. La foto in bicromia nero-rosso di un'architettura da prospettiva insolita abita un modulo compatto laterale o inferiore, non supera un quinto della pagina. Priorità alla frase, ai margini e alla naturalezza delle righe. VINCOLO TIPOGRAFICO ASSOLUTO: caratteri neo-grotesque proporzionali, forme e larghezze autentiche e coerenti, non distorte. MAI deformare, schiacciare, allungare o comprimere lettere per fare entrare una parola nello spazio; niente tracking artificiale, giustificazione forzata, parole appiccicate, testo a filo dei limiti. Usa almeno un margine ottico laterale di circa 6–8% della larghezza per il testo, anche nei gruppi grandi; lascia spazio presso le linee della griglia. Cambia corpi complessivi, a capo, dimensione dei moduli e ritaglio foto prima di sacrificare i glifi. Nessuna linea sovrapposta alle lettere, lettura dall'alto al basso chiara, contrasto nitido, superficie opaca. Non copiare l'impaginazione del manifesto fornito.",
+      "source_file": "/Users/vincos/Quote-Card-Designer/generated_images/exec-511935e0-cb44-465c-a610-a1075d7794d9.png",
+      "file": "C.png",
+      "sha256": "6e01cf15d1f5fa4049ab5189c753dcf38661e4f3169f79d94966a8f019775cdc",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "copy_matches_native": true,
+      "quote_visual_check": "esatta",
+      "visual_qa": "Citazione lunga esatta, nessun refuso o aggiunta. Composizione in tre moduli, caratteri apparentemente naturali e maggiore ariosità rispetto alla prova precedente; fotografia bicromatica legata al cambio di prospettiva. Griglia inclinata, ma baseline della tipografia visivamente orizzontali. L’ampiezza del blocco inferiore è al limite, senza evidente compressione. Miglior prova su frase lunga.",
+      "recommended": true,
+      "typographic_verification": "visuale, non misurazione font"
+    },
+    {
+      "direction": "editorial-matrix-rifinito",
+      "test": "A-r2",
+      "quote": "La curiosità apre varchi.",
+      "prompt": "Genera UNA quote card originale verticale 4:5, grafica editoriale flat artwork a piena pagina. L'unico testo stampato, una sola volta, esattamente: «La curiosità apre varchi.». I caporali non sono testo da stampare; nessun'altra scritta, sigla, data, numero, coordinata, logo, firma o metadato inventato. Stile Editorial Matrix: una griglia editoriale visibile irregolare e sottile, con assi sfalsati e celle asimmetriche; tipografia monumentale in gruppi di senso sequenziali appartenenti alla stessa frase; una fotografia originale ritagliata in un modulo rettangolare limitato e in bicromia, ad alto contrasto; un massimo di 1–2 contrappunti grafici NON verbali e pertinenti, senza falsi dati. La foto non è sfondo né decorazione, ma controcampo della matrice. Fondo avorio carta e nero con un accento rosso vermiglio. Il testo «La curiosità / apre varchi.» è disposto in due nitidi gruppi su assi diversi, tipografia neo-grotesk bold non condensata, con uno spazio misurato intorno ai glifi, mai a filo del bordo. Un riquadro fotografico compatto bicromatico rosso/nero di un'apertura di architettura sta in una cella bassa laterale; foto e testo si rispondono. In una cella libera un solo piccolo segno rosso e un breve filetto. Niente immagini sotto le lettere. VINCOLO TIPOGRAFICO ASSOLUTO: caratteri neo-grotesque proporzionali, forme e larghezze autentiche e coerenti, non distorte. MAI deformare, schiacciare, allungare o comprimere lettere per fare entrare una parola nello spazio; niente tracking artificiale, giustificazione forzata, parole appiccicate, testo a filo dei limiti. Usa almeno un margine ottico laterale di circa 6–8% della larghezza per il testo, anche nei gruppi grandi; lascia spazio presso le linee della griglia. Cambia corpi complessivi, a capo, dimensione dei moduli e ritaglio foto prima di sacrificare i glifi. Nessuna linea sovrapposta alle lettere, lettura dall'alto al basso chiara, contrasto nitido, superficie opaca. Non copiare l'impaginazione del manifesto fornito. CORREZIONE CRITICA: la tipografia DEVE essere composta su linee di base perfettamente ORIZZONTALI, con ogni lettera verticale e diritta, come un font vettoriale autentico. Assolutamente ZERO prospettiva, inclinazione, obliquità, torsione, convergenza, skew, warp o deformazione. Anche l'intera card è un piano grafico frontale, senza prospettiva o inclinazione. La griglia è ortogonale: solo linee perfettamente orizzontali o verticali, con celle e allineamenti sfalsati ma non obliqui. Mantieni il blocco della frase leggermente più piccolo di quanto faresti normalmente e dai margini ampi, almeno 8–10% del lato, senza toccare linee, celle o bordi. Non arrivare a filo del modulo; se necessario, riduci uniformemente il corpo o vai a capo. La tipografia resta monumentale ma non forza lo spazio.",
+      "source_file": "/Users/vincos/Quote-Card-Designer/generated_images/exec-46fc8213-cf68-45f1-ab53-849852d331f1.png",
+      "file": "A-r2.png",
+      "sha256": "5c5c315807672ee9fec148a793bf7d1ad8578ec260a17f59e54ea950def5f629",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "copy_matches_native": true,
+      "quote_visual_check": "esatta",
+      "visual_qa": "Citazione esatta. Correzione indipendente: griglia ortogonale e baseline orizzontali, caratteri diritti, quote suddivise in due celle con margini più ampi e spaziature visivamente naturali. Fotografia rossa/nera in cella autonoma. Nessuna deformazione prospettica evidente. Raccomandata come sostituta dell’A respinta.",
+      "recommended": true,
+      "typographic_verification": "visuale, non misurazione font"
+    }
+  ],
+  "approved_examples_suggested": [
+    "A-r2.png",
+    "B.png",
+    "C.png"
+  ],
+  "decision": "A.png conserva il tentativo con prospettiva apparente; non suggerito come campione. Nessun profilo o catalogo ufficiale modificato."
+}

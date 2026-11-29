@@ -1,0 +1,142 @@
+Design Style:
+  Name: ASCII Metamorphosis
+  Status: "Incluso nella selezione V1 locale 0.5.8; direzione Bitmap Display approvata il 29 novembre 2026"
+  Concept: >
+    One recognizable original figurative subject genuinely transforms from
+    an analog image with continuous tonal or inked material into a digital
+    reconstruction made exclusively of discrete printable characters.
+    Shape, light, perspective and visual identity continue through the
+    transition. A dominant quotation in designed Bitmap Display typography
+    gives the card a distinct reading register and reinforces the analog-to-
+    digital transformation.
+  Reference Basis:
+    Notes: note-studio-2026-11-29.md
+    Transfer: >
+      Translate the visual continuity of a single subject through analog
+      material and character construction, the variable glyph density, and
+      the contrast of reading scale. Choose an original subject and layout;
+      never reproduce reference wording, logos, markings, pseudo-interface
+      details or exact compositions.
+  Canvas:
+    Ratio: '4:5'
+    Output: One finished flat editorial quote card
+    Adaptation: Recompose the analog region, character reconstruction, transition and quiet reading field for the requested format.
+  Mood: [Computational, Material, Editorial, Transformative, Photographic, Precise]
+  Color Palette:
+    Fixed Colors: false
+    Structure: >
+      Use one quiet ground with a strong contrast between the quotation
+      and the background. A restrained analog tone and a deliberate ink
+      for the character reconstruction distinguish the two regions. The
+      contrast can be tonal or chromatic; do not require cobalt on every
+      card. Keep the quotation dominant if its ink shares a figurative color.
+    Test Palette:
+      Paper: '#F3EFE6'
+      Analog: '#171816'
+      Glyphs: '#1749B8'
+      Quote: '#171816'
+  Typography:
+    Quotation:
+      Style: Authentic designed Bitmap Display typography with coherent modular glyph construction, robust readable letterforms and natural designed proportions
+      Role: The complete quotation, dominant and immediately readable
+    Image Characters:
+      Style: Discrete printable monospaced characters of coherent local size, advance and row spacing
+      Alphabet: ' .,:;+-=*/|#%@'
+      Role: Nonverbal graphic cells forming selected portions of the figurative subject, not additional text or code
+    Hierarchy: >
+      Keep the quotation substantially larger than the tiny figurative
+      characters. Bitmap typography has a real, internally coherent
+      designed modular structure; it is not an arbitrary rasterization,
+      pixel filter or distorted conventional font. Use one coherent
+      quotation register; preserve accents, punctuation, open counters
+      and clear word spacing.
+    Fit: >
+      Never squeeze, stretch, skew, deform, artificially condense, force
+      tracking or justify type to fill a module. Adjust semantic line
+      breaks, the proportional size of the whole quotation, margins and
+      figure placement instead. Avoid making long quotes jagged, too small
+      or unreadable in order to retain an oversized image.
+    Attribution: >
+      If supplied, preserve it exactly in a smaller, quieter and readable
+      register right-aligned on a clear edge. If absent, omit the attribution
+      and reclaim the space.
+  Layout:
+    Invariants:
+      - One recognizable original subject whose identity is continuous between an analog tonal or inked region and a region built exclusively from printable characters
+      - An observable boundary, gradual passage or coherent interleaving where analog material is actually replaced by discrete glyph construction
+      - Variations in character occupancy or weight describe light, contour, shadow and volume in the reconstructed region
+      - A dominant designed Bitmap Display quotation in a quiet, high-contrast reading field with optical margins
+      - A shared spatial relationship between the transforming figure and the complete quotation
+    Integration: >
+      Place the transformation where it can be understood as one coherent
+      figure: the contour, viewpoint and direction must connect the analog
+      and character regions. Neither region is an isolated unrelated image.
+      Let the transformation and the visual mass open a quiet reading area
+      rather than obscuring the quotation or creating a fixed title-over-
+      picture template.
+    Variation: >
+      Choose original subjects, relationships, crops, transformation
+      directions and proportions according to the quotation. Vary the
+      relative sizes of analog and character-built regions to keep the
+      transformation legible. Neither an architectural arch nor a simple
+      50/50 split is required.
+  Imagery:
+    Subject: Selected from the quotation, context or explicit user preference
+    Analog Region: >
+      A photographic, engraved, xerographic or inked material region with
+      coherent continuous tones or marks and a recognizable form. It may
+      retain visual texture, but it must not underlie the entire figure
+      as a complete image covered by characters.
+    Character Region: >
+      Replace selected regions of that same subject with discrete
+      printable glyphs. Vary glyph occupancy, weight and spacing within
+      coherent local rows to depict the subject's tones and contours.
+      Individual signs must remain distinguishable from generic halftone
+      dots, a pixel grid or random typography.
+    Transition: >
+      Preserve the same subject's geometry, lighting and perspective across
+      the transition. Character regions may detach or dissolve at edges,
+      provided they replace the analog material rather than merely forming
+      a decorative text overlay. An abrupt, stepped or gradual boundary is
+      valid when the continuity remains apparent.
+  Effects:
+    Surface: Flat print, with optional restrained analog paper or xerographic grain in the analog region
+    Depth: Described through analog tones and discrete character density rather than decorative 3D rendering
+    Character Quality: Sharp identifiable printable signs; no blur, texture that obliterates the glyphs, glow or arbitrary pixels
+  Content Contract:
+    Quotation: Verbatim and complete, once, preserving capitalization, accents and punctuation
+    Image Signs: Nonverbal graphic texture drawn from a limited printable alphabet
+    Supporting Content: Only explicitly supplied words or attribution; no invented support text, metadata or signatures
+    Identity: No imitated brands, reference names, logos, watermark text or marks
+  Rules:
+    - Make the analog and character-built regions one recognizable subject with genuine visual continuity.
+    - Replace analog material with discrete glyph construction in selected regions; never merely lay text or dots on a complete photograph.
+    - Use designed, coherent Bitmap Display type for the quotation, not arbitrary pixelation of a different font.
+    - Preserve naturally proportioned letterforms, semantic line breaks, optical margins and word spacing; never force-fit or distort type.
+    - Keep the complete quotation immediately readable, clear of the image characters.
+    - Keep the figurative microglyphs visibly distinct from the display type; use character density rather than a generic bitmap illustration.
+    - Do not include invented microtext, codes, measurements, serials, metadata, UI controls, coordinates, QR codes, barcodes, logos or brand identities.
+    - Avoid neon, generic futuristic interface styling, fake screen artifacts, decorative data panels and a mockup or 3D poster.
+    - Recompose figure, conversion boundary, text and palette for the specific quote and format.
+    - Do not claim an editable ASCII file, an exact character-by-character reconstruction or a specific font identity from a generated raster image.
+  Validation:
+    Tested: >
+      Three exploratory analog-to-character transformations and
+      comparative display-register variations on the short architectural-
+      arch quotation; Bitmap Display approved. Two further independent
+      medium and long Bitmap Display quotations preserve exact text,
+      visually natural designed proportions and coherent transitions
+      between analog and discrete character-built regions.
+    Requirement: Inspect native detail for recognizable characters, continuity of the subject, actual replacement of analog material, and legibility of the quotation.
+    Limit: >
+      ImageGen yields a visual simulation, not a certified ASCII conversion.
+      A gradual transition can show a localized overlap near the boundary,
+      provided the character region genuinely replaces analog material.
+      Exact font identity, glyph metrics, character matrix alignment,
+      physical print and cross-format reliability are unverified; report
+      observed limitations.
+  Reference Policy: >
+    Visual references provide calibration of the relationship between
+    analog imagery and printable character construction only. The profile
+    is self-contained; permanent image dependencies are not established.
+Composition Library: composizioni.yaml

@@ -1,0 +1,134 @@
+Design Style:
+  Name: Code Veil
+  Status: "Incluso nella selezione V1 locale 0.5.8; direzione fotografica con codice più evidente approvata il 29 novembre 2026"
+  Concept: >
+    One full-bleed continuous-tone photographic scene remains visually
+    intact beneath a clearly discernible, selective translucent veil of
+    tiny monospaced digital signs. The code appears to emerge from the
+    light, surfaces, contours or optical depth of the photographed
+    subject. The quotation is the dominant editorial reading layer,
+    directly over the photograph in a color chosen for contrast.
+  Reference Basis:
+    Notes: note-studio-2026-11-29.md
+    Transfer: >
+      Translate the optical coexistence of a recognizable photograph and
+      a regular, translucent binary or microglyph texture. Choose original
+      photography, crops, palette and typographic placement; never
+      reproduce reference wording, subject, branding or exact layout.
+  Canvas:
+    Ratio: '4:5'
+    Output: One finished flat photographic editorial quote card
+    Adaptation: Recompose the photographic crop, code-bearing surfaces and clear reading field for the requested format.
+  Mood: [Photographic, Sensory, Editorial, Digital, Atmospheric, Precise]
+  Color Palette:
+    Fixed Colors: false
+    Structure: >
+      Derive the palette from the photographic scene. Choose a translucent
+      code color that is perceptible against the specific surfaces and a
+      quotation ink that contrasts with its local photographic field.
+      Neither white text nor blue or green code is mandatory. Use coherent
+      photographic tones and keep quotation legibility stronger than
+      the microglyph layer.
+    Test Palette:
+      Photo: Amber, warm pink and muted burgundy
+      Glyphs: Warm translucent cream
+      Quote: Deep burgundy
+  Typography:
+    Quotation:
+      Style: Editorial sans serif of natural designed proportions, medium to semibold or a suitable contrasting register
+      Role: The complete quotation, immediately readable directly over the photo
+    Image Characters:
+      Style: Discrete tiny monospaced digital signs in coherent local rows
+      Alphabet: '01.,:;/+{}'
+      Role: Nonsemantic graphic code texture with no claim of executable code or real data
+    Hierarchy: >
+      Keep the quotation much larger than the digital signs. Maintain
+      moderate, clearly discernible code contrast and density across
+      selected photographic surfaces, so the characteristic texture reads
+      even in a gallery preview without competing with the main quote.
+      Preserve the photographic information underneath. Keep a clear
+      visual distinction between the two typographic scales.
+    Fit: >
+      Never squeeze, stretch, skew, deform, artificially condense or force
+      tracking or justification to fit the quote. Recompose the crop and
+      reading area, adjust the font size proportionally and use semantic
+      line breaks. Preserve natural word spacing, accents, punctuation
+      and optical margins, including on long quotations.
+    Attribution: >
+      If supplied, preserve it exactly in a smaller, quieter and readable
+      register right-aligned on a clear edge. If absent, omit it.
+  Layout:
+    Invariants:
+      - A recognizable full-bleed continuous-tone photograph, including underneath every code-bearing region
+      - A clearly visible selective translucent texture of small printable digital signs, organized into coherent local rows
+      - Code-bearing regions follow the light, contours, surfaces, perspective or depth of the photo rather than covering the image uniformly
+      - A complete dominant quotation in natural typographic proportions, directly on a clear photographic field without a text panel
+      - Strong local contrast, optical margins and a coherent relationship between image, code and quote
+    Integration: >
+      Let the photographic subject and crop suggest where the code-bearing
+      region belongs. Vary glyph density or opacity between neighboring
+      photographic areas, preserve enough clean and unmarked photo for
+      visual relief, and reserve a quiet field for the complete text.
+      The veil should read as an integrated optical or material feature
+      rather than a generic wallpaper pasted onto a separate image.
+    Variation: >
+      Choose recognizable original subjects, lighting, crops, colors,
+      perspectives and text placement according to the quote. A macro
+      surface, a directional landscape or an architectural reflection may
+      each be suitable. Vary the location, shape and scale of the veil
+      while preserving its visibility in the final card.
+  Imagery:
+    Subject: Selected from the quotation, context or explicit user preference
+    Photography: >
+      A credible photographic scene with continuous tonal information,
+      natural or deliberate photographic light, material detail, color,
+      texture and plausible depth. Avoid illustrated subjects or an image
+      made from print marks in place of continuous photography.
+    Code Veil: >
+      Place individually recognizable small binary digits or related
+      printable marks into coherent local rows over one or more broad
+      selected portions of the photograph. Use medium, controlled contrast
+      and variable translucent density so the code is clearly perceptible
+      at ordinary gallery-preview scale. Its boundaries and variation may
+      follow surfaces, light, reflection, contours and perspective.
+      Keep the underlying photo fully recognizable and continuous even
+      beneath the densest code field. Do not convert photo regions to
+      ASCII representations or obscure their material and tonal detail.
+  Effects:
+    Surface: Photographic color and plausible photographic texture, optionally with restrained analog grain
+    Depth: Created by the photograph and its optical relationships, not a rendered interface or mockup
+    Code Quality: Recognizable individually spaced microglyphs in coherent rows, not arbitrary dots, noise, exaggerated glow or a uniform pattern
+  Content Contract:
+    Quotation: Verbatim and complete, once, preserving capitalization, accents and punctuation
+    Image Signs: Nonsemantic binary digits or simple printable sign texture, not literal data or source code
+    Supporting Content: Only explicitly supplied words or attribution; no invented support text, numbers, metadata or signatures
+    Identity: No reference names, logos, brands, watermarks or imitated marks
+  Rules:
+    - Preserve a dominant photographic image with continuous tones visible beneath every code-bearing area.
+    - Make the translucent code signature evident even in gallery preview; do not let it fade into invisible decoration.
+    - Keep the code subordinate to the photographic information and quotation, with no opaque substitution or uniform all-over wallpaper.
+    - Use a clear editorial quotation without a mandatory type color, text panel, bitmap transformation or artificial distortion.
+    - Preserve the exact quote, semantic line breaks, optical margins and natural letterforms; never force-fit or deform the letters.
+    - Avoid generic Matrix-green styling, neon, arbitrary pixelation, heavy glitch, dashboards, fake metadata, interface controls, serials, QR codes and barcodes.
+    - Distinguish Code Veil from ASCII Editorial, in which glyphs construct the subject, and ASCII Metamorphosis, which replaces part of the analog subject with glyph construction.
+    - Choose new photographic subjects, palettes, overlays and reading fields for each quote and requested ratio.
+    - Do not claim a real camera photograph, certified data, specific font identity or exact code sequence from a generated raster image.
+  Validation:
+    Tested: >
+      Three independent 4:5 generations with short, medium and long
+      quotations, followed by two targeted ImageGen edits increasing the
+      prominence of the code. The A-r2 macro and B-r2 coastal road are the
+      approved direction; C tests the architectural reflection and
+      long-quote layout. All five quotes were visually checked as exact.
+    Requirement: Inspect the complete quote, code visibility at gallery-preview scale, discrete signs, underlying photographic detail and optical margins.
+    Limit: >
+      ImageGen produces simulated photography and code. The edits are
+      generative rather than pixel-identical overlays, and exact glyph
+      data, font identity, font metrics, print quality and cross-format
+      reliability are not certified. Long quotations require particular
+      care with optical margins.
+  Reference Policy: >
+    Visual references calibrate the coexistence of continuous-tone
+    photography and translucent digital signs. The profile is
+    self-contained, with no permanent external image dependency.
+Composition Library: composizioni.yaml

@@ -1,0 +1,33 @@
+Composition Library:
+  Style Name: Serif Stripes
+  Selection:
+    Basis: Scegliere la struttura in base agli a capo naturali e alle pause interne alla frase.
+  Families:
+    - id: colonna-centrata
+      Name: Colonna centrata
+      Use When: Le parole o i gruppi di senso hanno lunghezze abbastanza diverse da scandire il manifesto.
+      Structure: >
+        Centrare otticamente le righe su un asse comune. Le fasce attraversano
+        il blocco a diverse altezze; un incrocio affiora nel bianco accanto a
+        una riga corta, un altro lascia leggere il cambio di piano su una riga lunga.
+      Text Adaptation: >
+        Allargare le righe intorno alle parole più lunghe. Con una frase breve
+        lavorare in grande, tenendo interi i glifi e lasciando leggibile lo
+        spazio che separa le parole.
+      Format Adaptation: >
+        In verticale sviluppare la colonna in altezza. Se il campo si allarga,
+        riunire i gruppi che si leggono insieme e spostare gli incroci sui nuovi bordi.
+    - id: bandiera-sinistra
+      Name: Righe a bandiera
+      Use When: Una frase scorre per gruppi di parole e chiude con una cadenza più lunga.
+      Structure: >
+        Allineare gli attacchi delle righe a sinistra. Lo spazio che si apre
+        a destra delle righe brevi dà risalto alla diagonale più ripida.
+        Fare attraversare alle altre bande altezze diverse del testo.
+      Text Adaptation: >
+        Spezzare la frase seguendo la voce, tenendo insieme i gruppi di senso.
+        Lasciare spazio ai discendenti e al punto finale. Un eventuale nome
+        chiude a destra su bianco o su un tratto di colore uniforme.
+      Format Adaptation: >
+        Nel quadrato sfruttare la larghezza della riga più lunga. In verticale
+        aggiungere un a capo e spostare gli incroci sui nuovi vuoti laterali.

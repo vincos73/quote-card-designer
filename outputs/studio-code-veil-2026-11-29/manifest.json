@@ -1,0 +1,77 @@
+[
+  {
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "specific": "Fotografia macro originale di un petalo translucido color ambra/arancio pallido, in controluce naturale, con superficie morbida e sfumature di verde salvia profondo nello sfondo sfocato. Sul petalo e solo in una porzione del gradiente luminoso affiorano righe fini di microcaratteri semitrasparenti color crema fredda; densità e opacità diminuiscono dolcemente prima dei bordi. La citazione grande in neo-grotesk naturale medium o semibold, color prugna/nero-bordeaux, direttamente sulla zona luminosa relativamente calma della fotografia, a due o tre righe e senza pannello. Una fotografia sensoriale, non un'illustrazione.",
+    "prompt": "Crea UNA quote card editoriale originale verticale 4:5, full-bleed flat artwork, non mockup. Il solo testo verbale grande da stampare, esattamente una sola volta, è: «La curiosità apre varchi.». I caporali sono delimitatori e non devono comparire. Conserva maiuscole/minuscole, accenti, parole, punteggiatura. Nessun autore, firma, logo, numero di serie, data, etichetta, barra di stato, metadato o microtesto inventato. Stile sperimentale Code Veil: una fotografia a toni continui AUTENTICAMENTE FOTOGRAFICA, a piena pagina, con colori e materia credibili, luce naturale, profondità di campo e grana di pellicola molto delicata e non obbligatoria. La fotografia rimane visibile sotto una trama selettiva di codice informatico non semantico, una velatura di microcaratteri monospaziati discreti, piccolissimi (0, 1, ., :, +, { }, /) in righe regolari, con colore contrastato ma opacità bassa o media; nasce e sfuma in funzione dei valori tonali, delle superfici o dei contorni di alcune aree della foto. Non è la costruzione ASCII del soggetto, non sostituisce porzioni della fotografia, non è un effetto Matrix verde, dashboard, glitch o retino a puntini. Il prossimo livello è la citazione editoriale in sovraimpressione, nitida, leggibile, con colore liberamente scelto in funzione del fondo, senza obbligo di bianco o palette fissa. Usa forme autentiche di font e non comprimere o deformare lettere, niente tracking/giustificazione forzati; regola corpo, a capo, posizionamento e densità dei microglifi per contrasto e respiro. Fotografia macro originale di un petalo translucido color ambra/arancio pallido, in controluce naturale, con superficie morbida e sfumature di verde salvia profondo nello sfondo sfocato. Sul petalo e solo in una porzione del gradiente luminoso affiorano righe fini di microcaratteri semitrasparenti color crema fredda; densità e opacità diminuiscono dolcemente prima dei bordi. La citazione grande in neo-grotesk naturale medium o semibold, color prugna/nero-bordeaux, direttamente sulla zona luminosa relativamente calma della fotografia, a due o tre righe e senza pannello. Una fotografia sensoriale, non un'illustrazione. Nessun riquadro di testo, logo, pseudo-UI, effetti neon, 3D o decorazioni estranee. Non riprodurre il fiore, la palette o l'impaginazione dell'immagine fornita; trasferisci il principio della velatura fotografica.",
+    "file": "A.png",
+    "sha256": "6f673d29d36ad33631664d702d0d5ce4d0290dc822086cef7c0aebc6d2019afe",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "method": "ImageGen independent generation",
+    "quote_visual_check": "esatta",
+    "observation": "Fotografia macro dominante; code veil selettivo, un po’ troppo discreto in miniatura."
+  },
+  {
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "specific": "Fotografia originale cinematografica di una strada o sentiero sinuoso costiero al crepuscolo, con profondità naturale, indaco, grigio ardesia, azzurro freddo e delicati riflessi. Sulla porzione della strada e sui riflessi della superficie affiora una trama di piccolissimi zeri e uni e pochi segni di punteggiatura, in opacità contenuta, come informazioni visibili sotto la superficie fotografica; nessun codice su tutto il fotogramma uniforme. La citazione sovraimpressa, grande neo-grotesk naturale semibold, giallo burro caldo ad alto contrasto con il cielo/spazio scuro quieto. Ordine chiaro su poche righe, nessuna cornice.",
+    "prompt": "Crea UNA quote card editoriale originale verticale 4:5, full-bleed flat artwork, non mockup. Il solo testo verbale grande da stampare, esattamente una sola volta, è: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». I caporali sono delimitatori e non devono comparire. Conserva maiuscole/minuscole, accenti, parole, punteggiatura. Nessun autore, firma, logo, numero di serie, data, etichetta, barra di stato, metadato o microtesto inventato. Stile sperimentale Code Veil: una fotografia a toni continui AUTENTICAMENTE FOTOGRAFICA, a piena pagina, con colori e materia credibili, luce naturale, profondità di campo e grana di pellicola molto delicata e non obbligatoria. La fotografia rimane visibile sotto una trama selettiva di codice informatico non semantico, una velatura di microcaratteri monospaziati discreti, piccolissimi (0, 1, ., :, +, { }, /) in righe regolari, con colore contrastato ma opacità bassa o media; nasce e sfuma in funzione dei valori tonali, delle superfici o dei contorni di alcune aree della foto. Non è la costruzione ASCII del soggetto, non sostituisce porzioni della fotografia, non è un effetto Matrix verde, dashboard, glitch o retino a puntini. Il prossimo livello è la citazione editoriale in sovraimpressione, nitida, leggibile, con colore liberamente scelto in funzione del fondo, senza obbligo di bianco o palette fissa. Usa forme autentiche di font e non comprimere o deformare lettere, niente tracking/giustificazione forzati; regola corpo, a capo, posizionamento e densità dei microglifi per contrasto e respiro. Fotografia originale cinematografica di una strada o sentiero sinuoso costiero al crepuscolo, con profondità naturale, indaco, grigio ardesia, azzurro freddo e delicati riflessi. Sulla porzione della strada e sui riflessi della superficie affiora una trama di piccolissimi zeri e uni e pochi segni di punteggiatura, in opacità contenuta, come informazioni visibili sotto la superficie fotografica; nessun codice su tutto il fotogramma uniforme. La citazione sovraimpressa, grande neo-grotesk naturale semibold, giallo burro caldo ad alto contrasto con il cielo/spazio scuro quieto. Ordine chiaro su poche righe, nessuna cornice. Nessun riquadro di testo, logo, pseudo-UI, effetti neon, 3D o decorazioni estranee. Non riprodurre il fiore, la palette o l'impaginazione dell'immagine fornita; trasferisci il principio della velatura fotografica.",
+    "file": "B.png",
+    "sha256": "c1ddca5c47d76c694efdd9cbfa5bd244623d9638cd9ac04925512daea03c02d0",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "method": "ImageGen independent generation",
+    "quote_visual_check": "esatta",
+    "observation": "Fotografia credibile e contrasto del giallo; codice poco presente a scala ridotta."
+  },
+  {
+    "test": "C",
+    "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+    "specific": "Fotografia originale editoriale di una grande facciata vetrata vista obliquamente con riflessi di cielo, luce diffusa e una parte ampia, luminosa e poco movimentata; palette naturale grigio azzurro, bianco caldo, riflessi lilla/argento, elementi architettonici reali. Su alcuni vetri e riflessi compaiono righe ultrafini di microcaratteri traslucidi (cobalto/grigio) che seguono i piani e la densità luminosa, mentre altri vetri restano puramente fotografici. La lunga citazione direttamente sovraimpressa nella zona calma chiara, in un carattere neo-grotesk proporzionale nero carbone o viola scurissimo, corpo generoso e a capo naturali. La fotografia deve rimanere dominante anche se si riduce l'area della trama per lasciare contrasto al testo.",
+    "prompt": "Crea UNA quote card editoriale originale verticale 4:5, full-bleed flat artwork, non mockup. Il solo testo verbale grande da stampare, esattamente una sola volta, è: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». I caporali sono delimitatori e non devono comparire. Conserva maiuscole/minuscole, accenti, parole, punteggiatura. Nessun autore, firma, logo, numero di serie, data, etichetta, barra di stato, metadato o microtesto inventato. Stile sperimentale Code Veil: una fotografia a toni continui AUTENTICAMENTE FOTOGRAFICA, a piena pagina, con colori e materia credibili, luce naturale, profondità di campo e grana di pellicola molto delicata e non obbligatoria. La fotografia rimane visibile sotto una trama selettiva di codice informatico non semantico, una velatura di microcaratteri monospaziati discreti, piccolissimi (0, 1, ., :, +, { }, /) in righe regolari, con colore contrastato ma opacità bassa o media; nasce e sfuma in funzione dei valori tonali, delle superfici o dei contorni di alcune aree della foto. Non è la costruzione ASCII del soggetto, non sostituisce porzioni della fotografia, non è un effetto Matrix verde, dashboard, glitch o retino a puntini. Il prossimo livello è la citazione editoriale in sovraimpressione, nitida, leggibile, con colore liberamente scelto in funzione del fondo, senza obbligo di bianco o palette fissa. Usa forme autentiche di font e non comprimere o deformare lettere, niente tracking/giustificazione forzati; regola corpo, a capo, posizionamento e densità dei microglifi per contrasto e respiro. Fotografia originale editoriale di una grande facciata vetrata vista obliquamente con riflessi di cielo, luce diffusa e una parte ampia, luminosa e poco movimentata; palette naturale grigio azzurro, bianco caldo, riflessi lilla/argento, elementi architettonici reali. Su alcuni vetri e riflessi compaiono righe ultrafini di microcaratteri traslucidi (cobalto/grigio) che seguono i piani e la densità luminosa, mentre altri vetri restano puramente fotografici. La lunga citazione direttamente sovraimpressa nella zona calma chiara, in un carattere neo-grotesk proporzionale nero carbone o viola scurissimo, corpo generoso e a capo naturali. La fotografia deve rimanere dominante anche se si riduce l'area della trama per lasciare contrasto al testo. Nessun riquadro di testo, logo, pseudo-UI, effetti neon, 3D o decorazioni estranee. Non riprodurre il fiore, la palette o l'impaginazione dell'immagine fornita; trasferisci il principio della velatura fotografica.",
+    "file": "C.png",
+    "sha256": "4e0fbc9c8cd698e59a0aff75a5a44a0cc0826b0f38cd45770fa30dadf917a17b",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "method": "ImageGen independent generation",
+    "quote_visual_check": "esatta",
+    "observation": "Trama integrata nei riflessi dei vetri; ottima tenuta del testo lungo, ma margine destro piuttosto stretto."
+  },
+  {
+    "test": "A",
+    "quote": "La curiosità apre varchi.",
+    "dir": "Rendi il campo di microcaratteri sul petalo più fitto e leggibile: righe compatte di 0 e 1 in una matrice coerente, contrasto medio in crema chiara sulla parte più aranciata del petalo, con zone più chiare e trasparenti nei riflessi luminosi; occupa una larga porzione riconoscibile del petalo senza trasformarlo in ASCII o nasconderne venature, materia e luce. Mantieni liberi i toni direttamente dietro il testo dove serve contrasto.",
+    "prompt": "Editing mirato di questa quote card, non ricomporre il progetto. Conserva la fotografia, la sua luce, palette, crop, testo, colore, impaginazione, margini, caratteri naturali e la frase esatta «La curiosità apre varchi.» una sola volta, senza aggiungere caporali o altre scritte. Unica modifica: rendi più evidente la velatura di codice grafico non semantico, restando assolutamente fotografico. Rendi il campo di microcaratteri sul petalo più fitto e leggibile: righe compatte di 0 e 1 in una matrice coerente, contrasto medio in crema chiara sulla parte più aranciata del petalo, con zone più chiare e trasparenti nei riflessi luminosi; occupa una larga porzione riconoscibile del petalo senza trasformarlo in ASCII o nasconderne venature, materia e luce. Mantieni liberi i toni direttamente dietro il testo dove serve contrasto. Non trasformare la foto in glifi, non usare neon, interfacce o codici inventati leggibili come dati. Non aggiungere elementi. Il testo resta il primo livello di lettura.",
+    "file": "A-r2.png",
+    "sha256": "55f7b3ad28e5f1e43286e46de34365cfa50ee14352a429df72aac10c5123c443",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "method": "ImageGen targeted edit",
+    "quote_visual_check": "esatta",
+    "observation": "Velatura più fitta e riconoscibile sulla superficie del petalo; testo e materia restano ben leggibili."
+  },
+  {
+    "test": "B",
+    "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+    "dir": "Rendi il campo di piccoli caratteri 0 e 1 nella strada e su una fascia della roccia circa due volte più riconoscibile, con righe coerenti e più fitte e inchiostro azzurro-grigio chiaro semitrasparente: non un reticolo sovrapposto uniforme, ma densità variabile come uno strato che affiora nella fotografia. Non alterare il cielo e non invadere il testo giallo.",
+    "prompt": "Editing mirato di questa quote card, non ricomporre il progetto. Conserva la fotografia, la sua luce, palette, crop, testo, colore, impaginazione, margini, caratteri naturali e la frase esatta «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.» una sola volta, senza aggiungere caporali o altre scritte. Unica modifica: rendi più evidente la velatura di codice grafico non semantico, restando assolutamente fotografico. Rendi il campo di piccoli caratteri 0 e 1 nella strada e su una fascia della roccia circa due volte più riconoscibile, con righe coerenti e più fitte e inchiostro azzurro-grigio chiaro semitrasparente: non un reticolo sovrapposto uniforme, ma densità variabile come uno strato che affiora nella fotografia. Non alterare il cielo e non invadere il testo giallo. Non trasformare la foto in glifi, non usare neon, interfacce o codici inventati leggibili come dati. Non aggiungere elementi. Il testo resta il primo livello di lettura.",
+    "file": "B-r2.png",
+    "sha256": "ca1c79c93adf63ca36215f2a498bc7cb02434f24c25174b79561f1afd4fb8de2",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "method": "ImageGen targeted edit",
+    "quote_visual_check": "esatta",
+    "observation": "Campo di microcaratteri più visibile sulla strada e sulla roccia; fotografia e citazione conservano la gerarchia."
+  }
+]

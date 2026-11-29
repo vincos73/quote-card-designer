@@ -1,0 +1,35 @@
+[
+  {
+    "test": "A",
+    "file": "A.png",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "c456950c34e25db1a2614d0130631bbebb75e9ecd4d3feb28d2e7678b8565112",
+    "verifica_testuale": "esatto",
+    "verifica_miniatura": "leggibile"
+  },
+  {
+    "test": "B",
+    "file": "B.png",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "c334672e39e15e486b7745c7b1400fb4ba56cb430019d92aa1f3df3ea97f1d1d",
+    "verifica_testuale": "esatto",
+    "verifica_miniatura": "leggibile"
+  },
+  {
+    "test": "C",
+    "file": "C.png",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "3f5a2c1eb9d03c30af9150ec5ed004e9b31d85ee01b51aa750faf01e43a3d7dd",
+    "verifica_testuale": "esatto",
+    "verifica_miniatura": "leggibile"
+  }
+]

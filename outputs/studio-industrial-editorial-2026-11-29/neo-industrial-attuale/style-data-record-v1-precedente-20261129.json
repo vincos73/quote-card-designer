@@ -1,0 +1,21 @@
+{
+  "id": "neo-industrial",
+  "index": 16,
+  "name": "Neo Industrial Editorial",
+  "aliases": [
+    "neoindustriale",
+    "neoindustrial",
+    "neo-industriale",
+    "neo-industrial",
+    "neo industrial",
+    "neo-industrial graphic design"
+  ],
+  "summary": "Tipografia forte su grigio e arancio preferenziali, con pochi gruppi di micrografica industriale distribuiti nella pagina: nodi, terminali, parentesi e segni di calibrazione.",
+  "family": "disegno-tecnico",
+  "familyName": "Disegno tecnico e wireframe",
+  "exampleLabel": "1 · Micrographics essenziali",
+  "availability": "included",
+  "asset": "assets/neo-industrial.jpg",
+  "width": 800,
+  "height": 1000
+}

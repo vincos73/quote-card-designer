@@ -1,0 +1,9 @@
+Create the complete final artwork for one Italian typographic quote card, full bleed, portrait 4:5 (1024 × 1280). Use the supplied festival poster only as a visual study of typography and colour layering. Replace all of its content. Print this new text exactly, with no quotation marks or attribution, in this line order:
+LA CITTÀ
+CAMBIA
+PASSO
+DOPO IL
+TRAMONTO.
+
+Think of the vast, delicate black roman capitals of a cultural poster, with very fine wedge serifs, strong vertical stems, elegant thick-thin modulation, a generous round O and confident spacing. Upright type, all lines horizontal, optically centered, natural differences in line length at a similar scale. Let this tower of type almost fill the sheet. Set the final word comfortably within the margins, leaving room for its period. Preserve the grave accent of À with headroom.
+On pure white, precisely five very wide edge-to-edge planar stripes travel along independent axes, leaving irregular islands of white. A steep vermilion diagonal plunges from upper left to lower right behind the letters; a shallower cyan-blue stripe cuts down across it, behind type. A spring-green stripe slightly ascends near the upper lines, a lemon-yellow slash sweeps from lower left toward right, and a pink stripe crosses low, nearly horizontal. Let these latter three sometimes print over the type: the parts of black strokes under a stripe visibly become a darker hue of that stripe, retaining enough contrast to read instantly. In other places the black is crisply in front. Use crisp flat ink with parallel edges, constant width, no shadows, no gradients, no scuffs or physical tape. Bands continue right out of the frame. They are autonomous marks, never labels or highlights following a word. Keep all letters complete inside the page, no quotes or mockup, no borders, no additional lettering, small print, names, logos or symbols. The lettering and its intersections ARE the image.

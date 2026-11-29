@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-29",
+  "method": "Three independent ImageGen outputs using exact stored prompts; native PNG copied byte-for-byte, no image editing. Visual QA; scale ratios approximate, no exact typeface verification.",
+  "records": [
+    {
+      "direction": "scala-radicale",
+      "test": "A",
+      "quote": "La curiosità apre varchi.",
+      "keyword": "curiosità",
+      "source": "generated_images/exec-4d8c73ea-0278-48f2-a176-170b40ff55f2.png",
+      "output": "outputs/studio-modern-minimalism-2026-11-29/scala-radicale/A.png",
+      "previous": "outputs/studio-candidati-2026-11-29/grottesco-editoriale-doppia-lettura/A.png",
+      "sha256": "eb2d372e0405726a54262b4448268bc0d92b4fd6d99666d112e666ac095e1a5c",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "visual_qa": {
+        "fidelity": "Pass: testo esatto, accento e punto preservati; nessun testo spurio.",
+        "emphasis": "curiosità è una sola occorrenza, dominante sia per colore sia per peso/scala; circa 2× l’altezza ottica del raccordo, inferiore al 2,5–3,2× richiesto. Lettere più condensate del raccordo; non si può certificare stessa famiglia.",
+        "composition": "Asse sinistro per La, focus monumentale centrale, chiusa allineata a destra. Pausa asimmetrica convincente, sebbene margini laterali stretti (~3–4%); nessuna collisione o taglio. Lettura verticale naturale.",
+        "difference": "Prima: blocco uniforme in due righe, accento verde su apre varchi e filetto. Ora: gerarchia radicale di una parola, assenza di filetto e chiusa marcata su secondo asse.",
+        "verdict": "Molto più carattere del precedente; controllare margini e proporzioni su parola di nove lettere."
+      }
+    },
+    {
+      "direction": "scala-radicale",
+      "test": "B",
+      "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+      "keyword": "coraggio",
+      "source": "generated_images/exec-9dc1ca55-01ca-4023-9c31-a9efb0852b92.png",
+      "output": "outputs/studio-modern-minimalism-2026-11-29/scala-radicale/B.png",
+      "previous": "outputs/studio-candidati-2026-11-29/grottesco-editoriale-doppia-lettura/B.png",
+      "sha256": "5766c5e1871916c0ef509b7ac855ca709bdbb3946cbe469e17a5e2c11e248bc5",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "visual_qa": {
+        "fidelity": "Pass: testo esatto, è, velocità, virgola e punto presenti; nessun testo spurio.",
+        "emphasis": "coraggio è una sola occorrenza, in black arancione dominante: contrasto ottico circa 3×, entro l’obiettivo. Letterforms più condensate del raccordo ma leggibili.",
+        "composition": "Apertura crema in tre righe a sinistra, coraggio grande, chiusa in basso a destra. Lettura non ambigua e spazio negativo ampio; margini della parola dominante ~4–5%.",
+        "difference": "Prima: blocco molto pesante e due filetti, enfasi su tre parole. Ora: singola parola monumentale, raccordo medium, due assi e nessun filetto.",
+        "verdict": "Prova più compiuta del linguaggio; carattere netto senza ornamenti."
+      }
+    },
+    {
+      "direction": "scala-radicale",
+      "test": "C",
+      "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+      "keyword": "prospettiva",
+      "source": "generated_images/exec-5b454e32-edbc-4c82-85ac-5daca3d7aa73.png",
+      "output": "outputs/studio-modern-minimalism-2026-11-29/scala-radicale/C.png",
+      "previous": "outputs/studio-candidati-2026-11-29/grottesco-editoriale-doppia-lettura/C.png",
+      "sha256": "e03697d14dcf4f999efb9d35c9ff4a6fa0637b718f1c969d67f3b47647cec89f",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "visual_qa": {
+        "fidelity": "Pass: intera citazione esatta, punto presente; nessun testo spurio.",
+        "emphasis": "prospettiva è una sola occorrenza, bordeaux black, circa 2,2–2,5× rispetto al raccordo: capienza di parola lunga condiziona scala. Più compressa del testo corrente; attenzione a bordi e interlettera quasi a contatto.",
+        "composition": "Apertura in 5 righe, focus su una riga, chiusa in due righe allineate a sinistra (ammesso dal prompt). Ordine leggibile; minore asimmetria rispetto ad A/B. Nessuna collisione manifesta.",
+        "difference": "Prima: blocco uniforme pesante con filetti, evidenziazione cromatica di tre parole. Ora: peso più leggero per il raccordo, singola parola molto più grande e colorata; meno distintiva di A/B per densità e asse unico.",
+        "verdict": "Ottima capienza; la direzione regge la frase lunga ma qui somiglia ancora a un poster tipografico comune."
+      }
+    }
+  ]
+}

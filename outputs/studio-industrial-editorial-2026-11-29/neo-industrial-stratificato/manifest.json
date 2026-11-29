@@ -1,0 +1,76 @@
+{
+  "direction": "neo-industrial-stratificato",
+  "name": "Neo Industrial evoluto",
+  "date": "2026-11-29",
+  "status": "experimental tests; no official profile or catalog edits",
+  "mobile_preview": "Visual inspection of copies downsampled to 320x400; no changes to native PNGs.",
+  "entries": [
+    {
+      "test": "A",
+      "quote": "La curiosità apre varchi.",
+      "prompt": "Crea UNA quote card editoriale originale verticale 4:5, composizione completa piatta a piena pagina, non mockup. Il solo testo da stampare è ESATTAMENTE questa frase, una sola volta: «La curiosità apre varchi.». Non stampare i caporali che delimitano il testo. Mantieni maiuscole/minuscole, parole, accenti e punteggiatura, senza inventare attribuzione, logo, firma, titoli, numeri, etichette, coordinate o altri testi. Stile sperimentale Neo Industrial evoluto: Grafica editoriale industriale stratificata, opaca, piatta. TRE SCALE INTEGRATE: 1) una o due grandi macroforme tecniche astratte non alfabetiche, traslucide o parzialmente ritagliate dal bordo, con profili di taglio geometrici, campiture a bassa opacità e timida grana di stampa; 2) citazione monumentale in neo-grotesk bold proporzionale, dominante, nitida e ben separata dal fondo; 3) 3–4 gruppi realmente piccoli di micrografica ingegnerizzata coerente (nodi con terminali, parentesi aperte, crocini di calibrazione, barrette astratte senza valori) collegati da pochi assi sottilissimi parziali, linee guida e archi di costruzione che attraversano azioni e vuoti. La grande forma recede, non è un oggetto tecnico illustrato o una lettera extra. Non tutto è una texture, non tutto è una griglia uniforme; le linee collegano elementi spazialmente lontani. Niente icone sparse senza funzione, niente HUD, circuiti luminosi, meccanismi reali o fotografia. Specifica di questa prova: Fondo carta grigio-azzurro chiarissimo, gigantesco profilo astratto a incastro di piani geometrici smerlati, azzurro ghiaccio traslucido, che si sviluppa in diagonale dalla parte alta destra verso il centro, una massa grafite parzialmente tagliata al margine inferiore; frase nera, su campo quieto centrale-sinistro; tre cluster microscopici di nodi e crocini in rapporto con gli assi. Nessun arancio obbligatorio. Proporzioni naturali dei glifi, spazi normali fra parole, alta leggibilità e contrasto a livello mobile. Non riprodurre composizioni o identità dei riferimenti. Niente sovrapposizioni che occultano i glifi, niente fotografia se non prevista nella direzione, ombre, mockup, estrusione o elementi tridimensionali.",
+      "source": "/Users/vincos/Quote-Card-Designer/generated_images/exec-a09f6c3e-5dd4-484d-97c4-9e8170456b98.png",
+      "output": "/Users/vincos/Quote-Card-Designer/outputs/studio-industrial-editorial-2026-11-29/neo-industrial-stratificato/A.png",
+      "sha256": "d118b49887fb0841734ae1a6229520312aa2b7b90ca178c8c9f97f5a550a5378",
+      "source_sha256": "d118b49887fb0841734ae1a6229520312aa2b7b90ca178c8c9f97f5a550a5378",
+      "copy_verified": true,
+      "dimensions_px": [
+        1122,
+        1402
+      ],
+      "quote_verbatim_visual_check": "PASS: accenti, punteggiatura, maiuscole/minuscole e parole esatte; una sola occorrenza, nessun testo spurio.",
+      "qa": {
+        "three_scales": "Molto nette: macroforma fredda angolare a destra, tipografia centrale dominante, gruppi di crocini/nodi/barrette sottili con archi e assi distanti.",
+        "micrographics": "Tre cluster principali coerenti; microsegni senza pseudo-metadata.",
+        "mobile_320px": "Testo integralmente leggibile. Microsegni e grana recedono correttamente; i profili azzurri restano distinti.",
+        "flaws": "L’arco superiore e quello inferiore rischiano una simmetria decorativa; il gruppo di barrette è genericamente tecnico, non semantico.",
+        "assessment": "La più riconoscibile come estensione del Neo Industrial: forma astratta strutturale, non semplice texture."
+      }
+    },
+    {
+      "test": "B",
+      "quote": "Non è la velocità a cambiare la direzione, ma il coraggio di deviare.",
+      "prompt": "Crea UNA quote card editoriale originale verticale 4:5, composizione completa piatta a piena pagina, non mockup. Il solo testo da stampare è ESATTAMENTE questa frase, una sola volta: «Non è la velocità a cambiare la direzione, ma il coraggio di deviare.». Non stampare i caporali che delimitano il testo. Mantieni maiuscole/minuscole, parole, accenti e punteggiatura, senza inventare attribuzione, logo, firma, titoli, numeri, etichette, coordinate o altri testi. Stile sperimentale Neo Industrial evoluto: Grafica editoriale industriale stratificata, opaca, piatta. TRE SCALE INTEGRATE: 1) una o due grandi macroforme tecniche astratte non alfabetiche, traslucide o parzialmente ritagliate dal bordo, con profili di taglio geometrici, campiture a bassa opacità e timida grana di stampa; 2) citazione monumentale in neo-grotesk bold proporzionale, dominante, nitida e ben separata dal fondo; 3) 3–4 gruppi realmente piccoli di micrografica ingegnerizzata coerente (nodi con terminali, parentesi aperte, crocini di calibrazione, barrette astratte senza valori) collegati da pochi assi sottilissimi parziali, linee guida e archi di costruzione che attraversano azioni e vuoti. La grande forma recede, non è un oggetto tecnico illustrato o una lettera extra. Non tutto è una texture, non tutto è una griglia uniforme; le linee collegano elementi spazialmente lontani. Niente icone sparse senza funzione, niente HUD, circuiti luminosi, meccanismi reali o fotografia. Specifica di questa prova: Fondo grigio freddo medio, una macroforma geometrica astratta di sezione smussata in grigio scuro trasparente attraversa diagonalmente la pagina e una seconda più chiara la contrasta; un piccolo accento arancio segnale su un singolo nodo o tratto, non fascia obbligatoria. Quote nera forte, su più righe, in campo quieto; micrografica collegata agli intervalli del testo, fra cui profilo tecnico aperto e reticolo di 5 nodi, nessun numero. Proporzioni naturali dei glifi, spazi normali fra parole, alta leggibilità e contrasto a livello mobile. Non riprodurre composizioni o identità dei riferimenti. Niente sovrapposizioni che occultano i glifi, niente fotografia se non prevista nella direzione, ombre, mockup, estrusione o elementi tridimensionali.",
+      "source": "/Users/vincos/Quote-Card-Designer/generated_images/exec-90e07faa-7356-4c7c-92a3-57e4c333b2fc.png",
+      "output": "/Users/vincos/Quote-Card-Designer/outputs/studio-industrial-editorial-2026-11-29/neo-industrial-stratificato/B.png",
+      "sha256": "289e0c34a70f6275f1e7e2668dc313bcd2e1c5cc57b7f0866a9d0bfce81d828f",
+      "source_sha256": "289e0c34a70f6275f1e7e2668dc313bcd2e1c5cc57b7f0866a9d0bfce81d828f",
+      "copy_verified": true,
+      "dimensions_px": [
+        1122,
+        1402
+      ],
+      "quote_verbatim_visual_check": "PASS: accenti, punteggiatura, maiuscole/minuscole e parole esatte; una sola occorrenza, nessun testo spurio.",
+      "qa": {
+        "three_scales": "Nitide, ma macroforma diagonale meno articolata; grande citazione su cinque righe e microsegni perimetrali.",
+        "micrographics": "Assi con crocini, nodi, parentesi, barrette e unico punto arancione.",
+        "mobile_320px": "Citazione leggibile; lieve riduzione del contrasto percettivo su grigio medio, microsegni presenti.",
+        "flaws": "Fasce diagonali morbide piuttosto generiche; decorazione astratta meno tecnica. Nessuna interazione precisa col testo oltre agli allineamenti.",
+        "assessment": "Variazione valida ma meno specifica; difendere la geometria tecnico-astratta di A per evitare un template generico."
+      }
+    },
+    {
+      "test": "C",
+      "quote": "Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.",
+      "prompt": "Crea UNA quote card editoriale originale verticale 4:5, composizione completa piatta a piena pagina, non mockup. Il solo testo da stampare è ESATTAMENTE questa frase, una sola volta: «Le idee migliori nascono quando smettiamo di difendere le nostre certezze e iniziamo a osservare il mondo da una prospettiva che non avevamo considerato.». Non stampare i caporali che delimitano il testo. Mantieni maiuscole/minuscole, parole, accenti e punteggiatura, senza inventare attribuzione, logo, firma, titoli, numeri, etichette, coordinate o altri testi. Stile sperimentale Neo Industrial evoluto: Grafica editoriale industriale stratificata, opaca, piatta. TRE SCALE INTEGRATE: 1) una o due grandi macroforme tecniche astratte non alfabetiche, traslucide o parzialmente ritagliate dal bordo, con profili di taglio geometrici, campiture a bassa opacità e timida grana di stampa; 2) citazione monumentale in neo-grotesk bold proporzionale, dominante, nitida e ben separata dal fondo; 3) 3–4 gruppi realmente piccoli di micrografica ingegnerizzata coerente (nodi con terminali, parentesi aperte, crocini di calibrazione, barrette astratte senza valori) collegati da pochi assi sottilissimi parziali, linee guida e archi di costruzione che attraversano azioni e vuoti. La grande forma recede, non è un oggetto tecnico illustrato o una lettera extra. Non tutto è una texture, non tutto è una griglia uniforme; le linee collegano elementi spazialmente lontani. Niente icone sparse senza funzione, niente HUD, circuiti luminosi, meccanismi reali o fotografia. Specifica di questa prova: Fondo chiaro grigio/avorio, forma enorme azzurro polvere trasparente e un frammento nero di stampa solo ai margini; la citazione lunga domina in corpo proporzionato su campo chiaro senza collisioni, struttura fine a tre gruppi piccoli con terminali e crocini ai margini, ma almeno un raccordo interno. Mantieni le tre scale senza ridurre la leggibilità. Proporzioni naturali dei glifi, spazi normali fra parole, alta leggibilità e contrasto a livello mobile. Non riprodurre composizioni o identità dei riferimenti. Niente sovrapposizioni che occultano i glifi, niente fotografia se non prevista nella direzione, ombre, mockup, estrusione o elementi tridimensionali.",
+      "source": "/Users/vincos/Quote-Card-Designer/generated_images/exec-8c5b8c5c-d645-414e-81b5-f6b973cb907c.png",
+      "output": "/Users/vincos/Quote-Card-Designer/outputs/studio-industrial-editorial-2026-11-29/neo-industrial-stratificato/C.png",
+      "sha256": "fa779a677746a836d4d9937c20585c139d0eab61eb6f4247c941c4c9bfa8f5ba",
+      "source_sha256": "fa779a677746a836d4d9937c20585c139d0eab61eb6f4247c941c4c9bfa8f5ba",
+      "copy_verified": true,
+      "dimensions_px": [
+        1122,
+        1402
+      ],
+      "quote_verbatim_visual_check": "PASS: accenti, punteggiatura, maiuscole/minuscole e parole esatte; una sola occorrenza, nessun testo spurio.",
+      "qa": {
+        "three_scales": "Distinguibili: grande arco azzurro a bassa opacità, blocco tipografico lungo, micrografica di crocini/terminali/barrette.",
+        "micrographics": "Quattro zone piccole perimetrali collegate da linee e archi. Nessun microtesto spurio.",
+        "mobile_320px": "L’intera frase lunga rimane leggibile a 320x400 grazie al contrasto netto; righe dense e margini laterali piuttosto tirati.",
+        "flaws": "Le macroforme diventano quasi una cornice ad arco decorativa; il raccordo interno richiesto è debole. Le barrette/crocini ripetuti richiedono controllo per non diventare ornamentali.",
+        "assessment": "Buona tenuta sui testi lunghi: non è semplicemente una texture, anche se l’impronta tecnica è più debole che in A."
+      }
+    }
+  ],
+  "conclusion": "A è il campione più incisivo; B e C provano la tenuta del principio su lunghezze diverse. La firma industriale deve dipendere da macroforme geometriche tecniche a bassa opacità e micrografica selettiva, non da bande ripetute."
+}

@@ -1,99 +1,128 @@
 Design Style:
   Name: Neo Industrial Editorial
-  Status: "Incluso nel catalogo V1 il 26 ottobre 2026"
+  Status: "Stile incluso nella selezione V1 dal 26 ottobre 2026; revisione stratificata approvata il 29 novembre 2026"
   Concept: >
-    Industrial editorial typography supported by a distributed network of
-    small engineered graphics. Micro schematics, routing nodes, calibration
-    marks, brackets and compact signal modules appear at several points of
-    the page. Shared angles, line weights and spacing make them one system
-    around the quotation, with strong contrast between large type and fine detail.
+    A flat industrial editorial poster structured across three interdependent
+    visual scales: one or two large abstract engineered forms recede behind
+    a dominant quotation; several small technical micrographic clusters
+    articulate selected axes and connect distant areas of the page. The
+    macrogeometry gives the poster a distinctive architectural character,
+    while precise type, small details and quiet intervals establish its rhythm.
+    Neither a generic decorative background nor a technical interface.
+  Reference Basis:
+    Notes: note-studio-2026-11-29.md
+    Transfer: >
+      Translate the relation between oversized cropped or translucent abstract
+      forms, large typographic masses, fine construction axes and distributed
+      micrographics. Choose new geometries and spatial relationships for each
+      quotation; do not reproduce the reference composition, identities,
+      typography, logos, marks, wording or metadata.
   Canvas:
     Ratio: '4:5'
     Output: A single flat editorial quote card, full bleed
-    Adaptation: Recompose the text and the distributed graphic system for each ratio.
-  Mood:
-    - Industrial
-    - Precise
-    - Editorial
-    - Assertive
-    - Systematic
-    - Tactile
+    Adaptation: Recompose macroforms, quotation and fine connecting axes for each ratio.
+  Mood: [Industrial, Precise, Editorial, Assertive, Systematic, Stratified, Tactile]
   Color Palette:
-    Preference: Neutral greys with signal orange and near-black ink
+    Preference: Cool neutral greys, icy blue and graphite; signal orange optional
     Background:
-      Primary: '#B6B8B7'
-      Light: '#E5E6E2'
+      Primary: '#D8DEE1'
+      Light: '#EBEDE9'
+      Medium: '#ADB3B6'
+    Macroforms:
+      Ice Blue: '#9FC5DA'
+      Slate: '#87969E'
+      Graphite: '#343F46'
     Ink:
       Primary: '#151817'
       Inverse: '#F1F0E9'
     Accent:
-      Signal Orange: '#FF5C1A'
+      Optional Signal Orange: '#FF5C1A'
     Roles: >
-      Grey carries the main field. Near black carries the quotation and
-      construction layer. Orange identifies a meaningful clause, transition,
-      axis or selected module. It may form a band or a small field, but does
-      not become obligatory decoration behind every line. Light and dark
-      versions are valid; explicit palette requests replace these defaults.
+      A cool grey field anchors the quotation. Large blue-grey or graphite
+      forms remain tonal, translucent or recessed, preserving a decisive
+      contrast between the quote and its surroundings. Orange is optional;
+      when used it identifies a small selected node, joint or transition,
+      never an obligatory band behind the text. Light and dark variations
+      are valid; explicit palette requests replace these defaults.
   Typography:
     Primary:
       Style: Bold proportional industrial grotesk, natural glyph proportions
-      Role: Complete quotation and its strongest semantic group
+      Role: Complete quotation, dominant and immediately readable
     Secondary:
       Style: Technical monospace or restrained squared sans serif
-      Role: Supplied supporting content, attribution or a deliberate quotation register
+      Role: Only supplied supporting content or attribution
     Case: Preserve the supplied capitalization and punctuation.
     Hierarchy: >
-      Large type is the immediate first read. Vary scale by semantic function,
-      not to fill every line to the same width. Secondary verbal content must
-      remain readable; use nonverbal graphic marks for the smallest details.
+      Set the quotation in one coherent reading sequence. Vary type size
+      only when it conveys semantic hierarchy; preserve normal spacing,
+      unequal natural line widths and generous optical clearance from
+      visual elements and edges.
+    Fit: >
+      Never squeeze, stretch, distort or artificially condense individual
+      glyphs, skew type or force tracking or justification to fill a module.
+      Change line breaks, overall type size, graphic areas or placement
+      instead. Maintain natural word spacing and a clear contrast.
     Attribution: >
-      If supplied, preserve it exactly in a smaller, quieter register aligned
-      to a clear right edge. If absent, omit its module and recover the space.
+      If supplied, preserve it exactly in a smaller and quieter register
+      aligned to a clear right edge. If absent, omit the attribution and
+      recover the space.
   Layout:
     Invariants:
-      - A dominant and complete quotation with a clear reading sequence
-      - Several spatially separated clusters of industrial micrographics
-      - At least one graphic cluster connected to an internal interval or axis
-      - A shared grid, terminal vocabulary and controlled line-weight hierarchy
-      - Breathing space around letters despite the distributed detail
+      - One or two large non-alphabetic abstract engineered macroforms, cropped and/or translucent
+      - Complete quotation in natural proportional sans type as the dominant middle scale
+      - Three to four separated small technical micrographic clusters using a coherent vocabulary
+      - Fine partial construction axes, arcs or guidance lines connecting distinct areas
+      - At least one internal relation between a micrographic cluster and a typographic interval or macroform joint
+      - Quiet space and high contrast immediately around all letters
     Integration: >
-      Small graphic groups locate typographic edges, bridge intervals, point
-      toward a semantic transition or relate two modules. Place them at
-      different depths in the page rather than exclusively in a footer or
-      in a symmetrical border. Leave some areas intentionally quiet.
+      Large geometric planes extend into the page as a coherent substrate,
+      not isolated corner ornaments or a decorative border. They may
+      approach or recede behind the text without obscuring it. Fine axes
+      and arcs define a construction relationship between selected
+      macroform joints and small distant clusters. Avoid accidental
+      collisions with letters and favour asymmetrical, meaningful gaps.
     Scale: >
-      Micrographics remain small relative to the quotation. A medium diagram
-      can occasionally join the system, but a giant central object must not
-      replace the distributed visual signature.
+      The three scales must remain clearly distinguishable. Macroforms
+      establish the visual character without becoming the illustration
+      or an additional letter; typography carries the message; micrographics
+      stay genuinely small and selectively articulate spatial relationships.
+      Prefer simple, precise clusters to dense local diagrams.
     Preferred Density: >
-      Essential and restrained. Prefer a few small, widely separated groups,
-      often around three, with ample empty field between them. Simplify each
-      local schematic before adding another cluster. Richer detail is an
-      explicit variation rather than the default.
+      Use three or four small related groups and a few deliberate long fine
+      axes. Macroforms occupy a significant portion of the page, but quiet
+      reading areas and intervals remain ample. Reduce the complexity of
+      forms before reducing the scale or legibility of the quotation.
     Grid: >
-      Use selective fine rules, open frames, cropped axes and modular intervals.
-      The grid may remain mostly implicit; avoid a uniform visible grid over
-      every surface and avoid arbitrary symbol scatter.
+      Share angle families, radii, line weights and alignment axes without
+      imposing a uniform visible grid. Axes can be horizontal, vertical,
+      diagonal or arcuate, but their endpoints and crossings should relate
+      to the surrounding geometry. Avoid boxes dividing the entire page.
   Elements:
+    Macroforms:
+      - Oversized cropped or translucent angular engineered silhouette with stepped or beveled profile cuts
+      - Broad abstract technical plane with a defined geometric joint or directional change
+      - One or two intersecting or offset architectural geometric surfaces at a restrained tonal contrast
+      - A controlled curved profile with an angular cut or joint, avoiding generalized decorative waves
     Micrographics:
       - Small node-and-line routing diagrams with precise terminals
-      - Compact orthographic outlines, profile cuts and construction studies
-      - Open corner brackets, cropped frames and alignment crosses
+      - Compact orthographic outlines, profile cuts and abstract construction studies
+      - Open brackets, alignment crosses and partial frames
       - Unnumbered calibration ticks and measurement-like extension lines
-      - Short abstract bar groups and dot matrices carrying visual rhythm
-      - Small solid tabs, circles and geometric signal modules
+      - Short abstract bar groups, solid tabs and dot matrices
     Relationships: >
-      Select a small vocabulary and repeat its angles, radii, terminal shapes,
-      gaps and stroke weights across the page. Each cluster should have a
-      local purpose and a visible relationship to the typography or grid.
+      Repeat a small vocabulary of angles, radii, terminals, gaps and
+      stroke weights across the macroforms, axes and clusters. The same
+      geometry should be legible at different scales. Add a distant cluster
+      only if its relation to another element or a shared axis is apparent.
     Subject Policy: >
-      Choose schematic subjects from the phrase. A robot, turbine, component
-      or factory is never obligatory. The drawings are graphic studies, not
-      claims of engineering accuracy or functioning hardware.
+      Abstract engineered forms are not alphabetic glyphs, machinery
+      illustrations, photographs or representations of functioning hardware.
+      The quotation can inform a directional, spatial or structural
+      relationship; a factory, robot or technical object is not required.
   Surface:
-    Medium: Matte printed graphics on neutral grey or light technical paper
-    Texture: Restrained fine grain or dry ink, with crisp type and linework
-    Depth: Flat layering, outline-versus-solid contrast and selective overlap
+    Medium: Matte printed editorial graphics on cool neutral technical paper
+    Texture: Restrained print grain or dry-ink texture, with crisp type and lines
+    Depth: Flat layering through overlapping translucid and solid planes, tonal separation and selective cropping
     Typography: Flat printed letters, without bevels, extrusion or cast shadows
   Content Contract:
     Quotation: Verbatim and complete, once, including punctuation
@@ -103,21 +132,28 @@ Design Style:
       coordinates, scores, dates, system status or certification claims.
     Identity: Do not transfer names, logos, watermark text or organizational marks from references.
   Rules:
-    - Keep industrial micrographics distributed across several points of each card.
-    - Make the quotation the dominant first reading level.
-    - Preserve consistency of terminals, angles and line weights across small clusters.
-    - Use orange deliberately within a preferably grey visual system.
-    - Choose line breaks and scale for meaning before filling modules.
-    - Avoid fake data, pseudo-code, barcodes, safety marks and invented labels.
-    - Avoid decorative gears, hazard tape, distressed concrete and a mandatory machine emblem.
-    - Avoid a uniform sticker sheet or a headline with all detail confined to the border.
-    - Recompose the graphic network for new text, format and palette.
+    - Preserve the three scales of macrogeometry, dominant quotation and micrographics.
+    - Use one or two structurally articulate macroforms, not generic bands, corner-only accents or decorative frames.
+    - Keep three or four coherent micrographic clusters distributed and linked by fine partial axes or arcs.
+    - Relate at least one small group or long axis to an internal text interval or a macroform joint.
+    - Retain natural glyph proportions, word spacing, line breaks and readability; never force-fit letters.
+    - Orange is optional and remains a modest selective signal when used.
+    - Avoid fake data, pseudo-code, barcodes, safety marks, invented labels and extra text.
+    - Avoid decorative gears, hazard tape, distressed concrete, photography, realistic machinery, HUDs and light-up circuitry.
+    - Avoid arbitrary icon scatter, uniform grids, heavy texture, bevels, extrusion and shadows.
+    - Recompose shapes, text and technical details for the specific quote, palette and format.
   Reference Policy: >
-    Supplied images are experimental visual calibration. Transfer micrographic
-    vocabulary, hierarchy and spatial relationships, not their composition,
-    identities or wording. Permanent image dependencies are not established.
+    Supplied images provide visual calibration only. Transfer structural
+    relationships and hierarchy, not exact composition, imagery, identities
+    or wording. Permanent image dependencies are not established.
   Validation:
-    Tested: One phrase, grey-orange palette, distributed scaffold at two detail densities
-    Preferred Example: Essential micrographics with three small separated groups
-    Limits: Other phrases, palettes and composition families are not yet tested.
+    Tested: Three independent 4:5 ImageGen compositions with short, medium and long quotations; all preserve the quotation once and demonstrate the three graphic scales.
+    Preferred Example: A, the icy-blue angular geometry with a dark cropped counterform and distributed micrographics
+    Limits: >
+      Three visual generations only. B has overly generic diagonal fields;
+      C risks a decorative frame and weak internal micrographic linkage.
+      All quotations were visually legible at 320 x 400 px, but B had weaker
+      perceived contrast and C had tighter side margins. No font identity,
+      physical output, glyph measurements, contrast ratio or cross-format
+      reliability was certified.
 Composition Library: composizioni.yaml

@@ -1,12 +1,22 @@
 Design Style:
   Name: ASCII Editorial
-  Status: "Incluso nel catalogo V1 il 26 ottobre 2026"
+  Status: "Stile incluso nella selezione V1 dal 26 ottobre 2026; registro monospace storico ripristinato il 29 novembre 2026"
   Concept: >
     A recognizable figurative image is built from a coherent field of printable
     monospace characters. At reading distance the signs form a subject, light,
     shadow and depth; closer inspection reveals individual punctuation and
-    letterforms. A large, clean quotation shares the composition with that
-    figure while retaining its own clear reading register.
+    letterforms. A large, bold monospaced quotation shares the composition
+    with the computational figure while retaining its own clear reading
+    register. The contrast is primarily in size, weight and density, rather
+    than changing to an unrelated display font.
+  Reference Basis:
+    Notes: note-studio-2026-11-29.md
+    Transfer: >
+      Translate the fully character-built figure, tone through glyph
+      density, and the contrast of scale between the bold monospace quotation
+      and the tiny figurative glyphs. Choose new
+      subjects and spatial relationships for each quotation, without
+      reproducing reference imagery, identities, wording or page layouts.
   Canvas:
     Ratio: '4:5'
     Output: One flat finished editorial quote card
@@ -21,10 +31,10 @@ Design Style:
     Test Palette:
       Paper: '#F3EFE6'
       Quote: '#171816'
-      Glyphs: '#171816'
+      Glyphs: '#1749B8'
   Typography:
     Quotation:
-      Style: Bold monospaced typewriter or grotesk mono with natural, readable letterforms
+      Style: Bold monospaced typewriter or grotesk mono with natural, robust, readable letterforms
       Role: The complete quotation, dominant and immediately readable
     Image Characters:
       Style: Recognizable monospace printable glyphs with coherent local rows and spacing
@@ -34,15 +44,25 @@ Design Style:
       The quotation is substantially larger than the image characters. Keep
       individual image signs recognizable at native detail, rather than letting
       them dissolve into generic dots. Do not encode the quotation into the image.
+      Maintain the contrast between one coherent bold monospaced quotation
+      register and the much smaller monospaced figurative field.
+    Fit: >
+      Never squeeze, stretch, skew, deform, artificially condense or force
+      tracking or justification to fill a space. Resolve fit through natural
+      semantic line breaks, proportional changes of the whole type size,
+      sufficient optical margins, or a reduced or relocated figurative field.
+      Preserve natural word spacing, punctuation and open counters. For a long
+      quote preserve the natural fixed-width typographic rhythm, legible
+      weight and open counters.
     Attribution: >
       If supplied, preserve it exactly in a smaller and quieter register,
-      readable and aligned on a clear right edge. If absent, recover the space.
+      readable and right-aligned on a clear edge. If absent, recover the space.
   Layout:
     Invariants:
       - One recognizable subject or pictorial relationship made from characters
       - A coherent monospaced character logic and consistent scale, adaptable to the figure
       - Variation of glyph density or glyph weight to describe tone and form
-      - A dominant quotation with clear space immediately behind every letter
+      - A dominant bold monospaced quotation with clear space immediately behind every letter
       - A shared spatial relationship between the figurative field and the text
     Integration: >
       The character field can approach, frame, cross beside or open around
@@ -58,7 +78,7 @@ Design Style:
   Imagery:
     Subject: Selected from the quotation, context or explicit user preference
     Construction: >
-      Build the entire image from discrete printable characters. Dense @, #
+      Build the entire figurative image exclusively from discrete printable characters; no analog photograph, ink illustration, continuous-tone image or rendered solid figure underneath. Dense @, #
       and % signs may describe darker regions; commas, periods, colons and
       open cells describe lighter passages. Keep the glyph size nearly constant
       and vary occupancy and character weight instead of drawing smooth shading.
@@ -81,17 +101,32 @@ Design Style:
   Rules:
     - Make the figurative image from recognizable monospace characters.
     - Keep character scale and local row relationships coherent without imposing a rigid mathematical matrix.
-    - Use bold monospace for the quotation; avoid a high-contrast editorial serif.
+    - Use a bold monospaced typewriter or grotesk mono for the quotation, consistent with the historical reference.
+    - Preserve naturally designed glyph widths, counters, word spacing and semantic line breaks; never force-fit type.
+    - Maintain one main monospace family; do not substitute a pixel-built Bitmap Display or high-contrast editorial serif for the historical monospace register.
     - Keep the entire quotation prominent and clear of character collisions.
     - Distinguish image characters from invented subtitles, codes or factual data.
     - Vary subject and composition with the meaning of the phrase.
     - Do not substitute square pixels, checkerboards, halftone dots or geometric icons for characters.
     - Do not reproduce reference QR codes, logos, names, watermarks or compositions.
     - Do not claim an editable ASCII text file from a generated raster image.
+    - Do not assert a specific font identity or metrically exact character grid based only on a generated picture.
   Validation:
-    Tested: One phrase, a monochrome character-built tree and an opening within the figure
+    Tested: >
+      Historic monochrome character-built tree with bold monospace
+      (the restored typographic reference); three exploratory display-register
+      variations on one short quotation, including a more angular Tech Mono
+      experiment, and two further independent medium and long Serif Display
+      trials. The Serif Display tests are retained as historical experiments;
+      their typography is no longer the active direction. Text and natural
+      proportions were visually checked on the archived trials.
     Requirement: Inspect the native image to confirm that characters are individually recognizable.
-    Limit: Image generation may approximate glyphs and cell alignment; report observed limits explicitly.
+    Limit: >
+      The native images reveal discrete signs, but the local rows can turn
+      or densify with the subject's contours. Image generation may
+      approximate glyphs and cell alignment; do not certify exact font
+      identity, glyph metrics, or an editable ASCII matrix. Report observed
+      limits explicitly.
   Reference Policy: >
     Images were used as visual calibration for the current example. The profile
     is self-contained and does not require external reference files. Transfer
