@@ -1,0 +1,48 @@
+{
+  "version": "0.5.10",
+  "date": "2026-12-01",
+  "selection": {
+    "included": 111,
+    "candidates": 0,
+    "excluded": 28
+  },
+  "optical": {
+    "families": [
+      "hidden-typography"
+    ],
+    "preferred_geometry": "waves",
+    "alternate_geometries": [
+      "concentric-arcs",
+      "diagonal"
+    ],
+    "experimental_geometry": "radial",
+    "runtime_reference": true,
+    "prompt_only_forward_test": "passed"
+  },
+  "package": {
+    "tests_passed": 18,
+    "file_count": 276,
+    "sha256": "a7e7d05c4ec0f7912b83b63ed942bc0b18e345b9088623ba1a8ad7163315c065",
+    "changed_or_added_files": [
+      "SKILL.md",
+      "references/catalogo-v1.yaml",
+      "references/styles/optical-motion/composizioni.yaml",
+      "references/styles/optical-motion/profilo.yaml",
+      "references/styles/optical-motion/riferimento-hidden-typography.jpg"
+    ],
+    "previous_package_sha256_verified": true
+  },
+  "development_gallery": {
+    "styles": 139,
+    "previews": 335,
+    "categories": 11,
+    "validated": true
+  },
+  "v1_catalog": {
+    "styles": 111,
+    "categories": 11,
+    "build_validated": true,
+    "other_110_records_unchanged": true,
+    "browser_full_test": "not run"
+  }
+}

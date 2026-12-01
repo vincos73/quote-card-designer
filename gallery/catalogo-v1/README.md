@@ -51,3 +51,7 @@ La pubblicazione Sites versione 9 risulta riuscita al controllo del 29 novembre 
 La selezione invariata comprende 111 stili. Dynamic Gradient adotta la direzione DG7 di rifrazione ottica: il profilo e la scheda enfatizzano luce fotografica, velature, profondità e grana sottile. Il nuovo JPEG deriva dal PNG nativo petrolio/lime della prova DG7, scelto come anteprima principale; il precedente asset DG5 rimane conservato byte per byte nell’archivio della gallery. Tutti gli altri 110 asset e le relative schede sono invariati.
 
 Preparazione locale; nessuna nuova pubblicazione Sites.
+
+## Build locale 0.5.10
+
+L’anteprima di Optical mostra la prova Hidden Typography a onde in bianco e nero. Il manifesto collega il JPEG a 800 × 1000 px al PNG nativo. [Prove di Optical](../../references/styles/optical-motion/studi/2026-12-01-hidden-typography/prove.md)

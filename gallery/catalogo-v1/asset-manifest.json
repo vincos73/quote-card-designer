@@ -1,7 +1,7 @@
 {
   "catalog_version": "2026-12-01",
-  "v1_catalog_version": "0.5.9",
-  "generated_at_utc": "2026-12-01T17:07:07.999356+00:00",
+  "v1_catalog_version": "0.5.10",
+  "generated_at_utc": "2026-12-01T18:51:06.409965+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
   "release_candidate_count": 111,
   "release_candidate_ids": [
@@ -586,16 +586,17 @@
     },
     {
       "style_id": "optical-motion",
-      "source_gallery_asset": "assets/optical-motion-3.jpg",
-      "source_kind": "existing_gallery_preview",
-      "source_image": "references/styles/optical-motion/studio-op-art-20261029/prova-c3-intermedio.png",
-      "source_image_sha256": "f61565471e2a05d42f4308fc9304635d8af749b307c5edccae9c7487c67d9b9f",
-      "featured_example": 3,
+      "source_kind": "generated_native",
+      "source_image": "references/styles/optical-motion/studi/2026-12-01-hidden-typography/onde-bianco-nero.png",
+      "source_image_sha256": "6d40873dd219feb403208a0b9b2ec99e213458b4ddefde95684c1d7421668f3f",
+      "featured_example": 1,
       "asset_path": "assets/optical-motion.jpg",
-      "asset_sha256": "5f6ff5191766b3f9c6ebbdff829fe2b3431aa825881d7fe37b85a070ad7d61dc",
+      "asset_sha256": "6540b82806f0b52c1b0347f0bbd3a6f50d844d2d6ca4f6546215745467121b84",
       "asset_width": 800,
       "asset_height": 1000,
-      "asset_bytes": 266583
+      "asset_bytes": 374468,
+      "source_image_width": 1122,
+      "source_image_height": 1402
     },
     {
       "style_id": "digital-textile",

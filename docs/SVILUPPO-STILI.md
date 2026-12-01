@@ -152,3 +152,7 @@ Su richiesta dell'utente entrano in V1 tutti i quattro candidati: Modern Minimal
 ## Release 0.5.9 · 1 dicembre 2026
 
 Dynamic Gradient adotta la direzione DG7 approvata dall’utente: rifrazione di luce fuori fuoco, profondità fotografica, grana analogica sottile. Anteprima petrolio/lime; sei nuove prove e profilo DG5 storico conservati. La selezione resta di 111 stili su 139; gallery locale 335 anteprime. Pacchetto verificato, 14 test superati e confronto byte-per-byte con 0.5.8: solo tre file cambiati. [Note 0.5.9](../releases/0.5.9.md). Sites e installazioni restano passaggi separati.
+
+## Release 0.5.10 · 1 dicembre 2026
+
+Optical adotta Hidden Typography come unica famiglia. Onde, archi concentrici e diagonali variano la geometria dello stesso campo ottico. La prova radiale resta sperimentale. La selezione comprende 111 stili. [Note 0.5.10](../releases/0.5.10.md)

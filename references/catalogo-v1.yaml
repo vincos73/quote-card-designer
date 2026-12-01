@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.9
+catalog_version: 0.5.10
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -1021,8 +1021,7 @@ styles:
   - op art
   - movimento ottico
   - arte ottica
-  summary: 'La frase partecipa all’illusione: contorni generati dalle parole, aperture nelle onde o inversioni
-    figura-sfondo. Testo dominante e campo ottico progettati insieme.'
+  summary: 'La citazione emerge da bande ottiche continue grazie a leggere variazioni di densità e fase. Onde, archi concentrici e diagonali sono variazioni della stessa famiglia Hidden Typography.'
   tags:
   - ottico
   - curve

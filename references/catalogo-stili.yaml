@@ -153,7 +153,7 @@ release_selection:
   - editorial-matrix
   - ascii-metamorphosis
   - code-veil
-  catalog_version: 0.5.9
+  catalog_version: 0.5.10
 styles:
 - id: dada-black
   release_candidate: true
@@ -632,30 +632,22 @@ styles:
   - geometrico
   - movimento
   - editoriale
-  summary: 'La frase partecipa all’illusione: contorni generati dalle parole, aperture nelle onde o inversioni
-    figura-sfondo. Testo dominante e campo ottico progettati insieme.'
+  summary: 'La citazione emerge da bande ottiche continue grazie a leggere variazioni di densità e fase. Onde, archi concentrici e diagonali sono variazioni della stessa famiglia Hidden Typography.'
   profile: references/styles/optical-motion/profilo.yaml
   example_count: 3
-  notes: references/styles/optical-motion/note-riallineamento.md
-  featured_example: 3
-  notes_2: references/styles/optical-motion/note-riallineamento-2.md
+  featured_example: 1
   v1_shortlisted: false
-  gallery_snapshot: sites-v60
-  search_terms: 'Optical La frase partecipa all’illusione: contorni generati dalle parole, aperture nelle
-    onde o inversioni figura-sfondo. Testo dominante e campo ottico progettati insieme. Geometrie e pattern
-    Generativa ottico curve geometrico movimento editoriale optical motion optical op art movimento ottico
-    Percettivo Preciso Dinamico Geometrico Editoriale'
-  example: references/styles/optical-motion/gallery-v60/optical-motion-3.jpg
-  example_text: Ogni punto di vista apre una possibilità.
-  example_label: Apertura ondulata
-  example_2: references/styles/optical-motion/gallery-v60/optical-motion-4.jpg
-  example_2_text: Le idee migliori prendono strade inattese.
-  example_2_label: Fase e inversione · nuovo testo
-  example_3: references/styles/optical-motion/studio-op-art-20261029/prova-c3-intermedio.png
+  search_terms: 'Optical Hidden Typography tipografia nascosta bande ottiche onde archi concentrici diagonali'
+  example: references/styles/optical-motion/studi/2026-12-01-hidden-typography/onde-bianco-nero.png
+  example_text: UNA BUONA DOMANDA SPOSTA IL CONFINE
+  example_label: Hidden Typography · onde in bianco e nero
+  example_2: references/styles/optical-motion/studi/2026-12-01-hidden-typography/archi-concentrici.png
+  example_2_text: UNA BUONA DOMANDA SPOSTA IL CONFINE
+  example_2_label: Hidden Typography · archi concentrici
+  example_3: references/styles/optical-motion/studi/2026-12-01-hidden-typography/bande-diagonali.png
   example_3_text: UNA BUONA DOMANDA SPOSTA IL CONFINE
-  example_3_label: Parole nelle onde · versione approvata
-  example_prompt_3: references/styles/optical-motion/studio-op-art-20261029/prompt-c3-intermedio.md
-  notes_3: references/styles/optical-motion/studio-op-art-20261029/NOTE-C3.md
+  example_3_label: Hidden Typography · diagonali
+  notes: references/styles/optical-motion/studi/2026-12-01-hidden-typography/prove.md
 - id: orizzonte-modulare
   release_candidate: false
   family: geometrie-pattern

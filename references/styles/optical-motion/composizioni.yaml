@@ -1,53 +1,28 @@
 Composition Library:
   Style Name: Optical
   Selection:
-    Guidance: 'Scegliere il meccanismo che lascia leggere quella frase con più chiarezza. Le famiglie
-      sono alternative. Per testi più lunghi, applicare l''effetto all''ancoraggio espressivo e integrare
-      i raccordi nello stesso campo con più respiro.
-
-      '
+    Guidance: >
+      Applicare Hidden Typography. Scegliere la geometria in funzione della
+      frase, dello spazio disponibile e della rapidità di lettura.
   Families:
-  - id: typographic-contours
-    Name: Contorni generati dalle parole
-    Use When: Una frase breve o media presenta parole con una silhouette riconoscibile.
-    Structure: 'Le forme dei gruppi di parole originano contorni ripetuti che diventano bande e si trasformano
-      nei vuoti fra righe. Le parole rimangono una massa leggibile, il campo si dilata e si comprime attorno
-      a loro.
-
-      '
-    Text Adaptation: 'Disporre i gruppi di senso in poche righe e dare più spazio alle parole lunghe.
-      I contorni sono geometrie, non copie ripetute della frase.
-
-      '
-    Format Adaptation: 'Ricomporre le righe e i percorsi delle bande per il nuovo rapporto. Conservare
-      margini di lettura intorno ai glifi esterni.
-
-      '
-  - id: curved-corridor
-    Name: Corridoio nel campo
-    Use When: Il testo beneficia di un percorso fluido senza distorsioni marcate dei glifi.
-    Structure: 'Le onde aprono un intervallo che accoglie la frase, cambiando densità e direzione in relazione
-      alle parole. Il corridoio attraversa il campo, senza diventare una fascia rettangolare sovrapposta.
-
-      '
-    Text Adaptation: 'Usare uno o pochi percorsi leggibili; evitare svolte strette e parole ruotate fino
-      a richiedere di girare la card. La frase mantiene il suo ordine.
-
-      '
-    Format Adaptation: Adattare la curvatura e la larghezza del corridoio al formato.
-  - id: phase-and-counterform
-    Name: Fase e controforma
-    Use When: Una frase molto breve consente glifi grandi e un contrasto locale netto.
-    Structure: 'Un campo ripetuto cambia fase o si inverte nelle sagome di alcune parole. La continuità
-      delle bande crea il gioco percettivo, mentre le controforme e i bordi decisivi consentono di leggere
-      immediatamente.
-
-      '
-    Text Adaptation: 'Limitare l''inversione alle parole che reggono l''effetto; conservare una lettura
-      solida per i raccordi. Non occultare interi tratti distintivi.
-
-      '
-    Format Adaptation: 'Rifare passo e orientamento del campo in funzione della dimensione finale, senza
-      ridurre la frequenza a righe illeggibili nel feed.
-
-      '
+  - id: hidden-typography
+    Name: Hidden Typography
+    Use When: Per tutte le card Optical.
+    Structure: >
+      Usare un unico campo di bande sottili e continue, con un leggero
+      aumento di densità e un piccolo sfalsamento dentro le lettere.
+      Scegliere onde morbide come riferimento, archi concentrici per un
+      punto focale distinto o diagonali per una scansione più immediata.
+      Tenere il centro degli archi lontano dalle lettere più dense.
+      Le radiali sono sperimentali e vanno provate solo su richiesta.
+    Text Adaptation: >
+      Formare poche righe ampie per frasi brevi. Nelle frasi più lunghe
+      raggruppare il testo per senso e mantenere un passo delle bande
+      compatibile con i tratti più piccoli e con i segni diacritici.
+      Conservare spazi fra parole e controforme aperte. Se la frase si perde,
+      aumentare appena il contrasto di densità o scegliere una geometria
+      più regolare mantenendo il campo continuo.
+    Format Adaptation: >
+      Ricomporre il campo per il rapporto finale. Adattare passo, curvatura
+      e posizione del punto focale affinché ogni parola si formi dentro la
+      trama e rimanga interamente nel quadro.
