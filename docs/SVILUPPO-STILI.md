@@ -148,3 +148,7 @@ Approvati Neo Brutalism, Type & Line, Filament Collage e Art Journal: 107 stili 
 ## Selezione locale 0.5.8 · 29 novembre 2026
 
 Su richiesta dell'utente entrano in V1 tutti i quattro candidati: Modern Minimalism, Editorial Matrix, ASCII Metamorphosis e Code Veil. ASCII Editorial torna al monospace storico, mantenendo gli affinamenti nella costruzione esclusivamente a microglifi e il divieto di deformazione tipografica. Restano distinte la metamorfosi con Bitmap Display e la velatura fotografica di Code Veil. La libreria conta 139 stili: 111 inclusi, zero candidati e 28 esclusi. Il pacchetto 0.5.7 resta conservato come artefatto precedente. [Note 0.5.8](../releases/0.5.8.md).
+
+## Release 0.5.9 · 1 dicembre 2026
+
+Dynamic Gradient adotta la direzione DG7 approvata dall’utente: rifrazione di luce fuori fuoco, profondità fotografica, grana analogica sottile. Anteprima petrolio/lime; sei nuove prove e profilo DG5 storico conservati. La selezione resta di 111 stili su 139; gallery locale 335 anteprime. Pacchetto verificato, 14 test superati e confronto byte-per-byte con 0.5.8: solo tre file cambiati. [Note 0.5.9](../releases/0.5.9.md). Sites e installazioni restano passaggi separati.

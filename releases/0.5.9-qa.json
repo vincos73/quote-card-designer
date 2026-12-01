@@ -1,0 +1,53 @@
+{
+  "version": "0.5.9",
+  "date": "2026-12-01",
+  "selection": {
+    "included": 111,
+    "candidates": 0,
+    "excluded": 28,
+    "added_style_ids": [],
+    "removed_style_ids": []
+  },
+  "dynamic_gradient": {
+    "direction": "DG7 optical refraction",
+    "user_direction_approved": true,
+    "native_studies": 6,
+    "tested_palettes": 3,
+    "featured_example": 8,
+    "original_profile_preserved": true,
+    "independent_generation_other_quotes_and_formats": "not verified"
+  },
+  "package": {
+    "styles": 111,
+    "composition_libraries": 80,
+    "files": 275,
+    "archive_resources_verified": 50,
+    "package_tests_passed": 14,
+    "logo_overlay_tests": "not rerun; unchanged",
+    "sha256": "d107f2fa7452015f2d1cc920fe73548c31d6b7bd332cd74eed948bdcc0942682",
+    "previous_package_sha256_unchanged": true,
+    "changed_package_files": [
+      "SKILL.md",
+      "references/catalogo-v1.yaml",
+      "references/styles/dynamic-gradient/profilo.yaml"
+    ]
+  },
+  "development_gallery": {
+    "styles": 139,
+    "previews": 335,
+    "categories": 11,
+    "build_validated": true
+  },
+  "v1_catalog": {
+    "styles": 111,
+    "categories": 11,
+    "build_validated": true,
+    "asset_checksums_verified": true,
+    "other_110_records_unchanged": true,
+    "browser_full_test": "not run"
+  },
+  "publication_scope": {
+    "sites_updated": false,
+    "global_skill_install": "separate step"
+  }
+}

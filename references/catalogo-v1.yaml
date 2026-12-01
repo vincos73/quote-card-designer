@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.8
+catalog_version: 0.5.9
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -136,12 +136,14 @@ styles:
   - dynamic gradient
   - gradiente dinamico
   - gradienti cromatici
-  summary: Campi cromatici molto sfocati, contorni quasi dissolti e grana fine fitta, con tipografia grande
-    e nitida in contrasto con la morbidezza del fondo.
+  summary: Campi cromatici astratti di luce fuori fuoco e rifratta, con velature luminose, profondità
+    tonale, grana fotografica sottile e tipografia grande e nitida.
   tags:
   - gradiente
   - cromatico
   - diffuso
+  - rifrazione
+  - fotografico
   - astratto
   - editoriale
   profile: references/styles/dynamic-gradient/profilo.yaml

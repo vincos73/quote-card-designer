@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-I sorgenti locali del catalogo pubblico includono l'interfaccia Indice svizzero, i dati della skill 0.5.8 e le anteprime approvate. La build locale mostra 111 stili in 11 categorie; la pubblicazione Sites non è ancora aggiornata.
+I sorgenti locali del catalogo pubblico includono l'interfaccia Indice svizzero, i dati della skill 0.5.9 e le anteprime approvate. La build locale mostra 111 stili in 11 categorie; la pubblicazione Sites non è ancora aggiornata.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
@@ -45,3 +45,9 @@ La selezione locale sale da 107 a 111 stili: Modern Minimalism, Editorial Matrix
 Preparazione locale soltanto: i dati pubblicati su Sites restano alla versione 8 fino al completamento della procedura di pubblicazione autorizzata.
 
 La pubblicazione Sites versione 9 risulta riuscita al controllo del 29 novembre 2026; la selezione 0.5.8 non è stata ancora pubblicata.
+
+## Sorgenti locali 0.5.9 · 1 dicembre 2026
+
+La selezione invariata comprende 111 stili. Dynamic Gradient adotta la direzione DG7 di rifrazione ottica: il profilo e la scheda enfatizzano luce fotografica, velature, profondità e grana sottile. Il nuovo JPEG deriva dal PNG nativo petrolio/lime della prova DG7, scelto come anteprima principale; il precedente asset DG5 rimane conservato byte per byte nell’archivio della gallery. Tutti gli altri 110 asset e le relative schede sono invariati.
+
+Preparazione locale; nessuna nuova pubblicazione Sites.
