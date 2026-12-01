@@ -1,10 +1,13 @@
 Design Style:
   Name: Dynamic Gradient
-  Concept: Build a continuous atmospheric field from broad chromatic concentrations whose geometry is
-    submerged by strong optical defocus. Colour masses expand, dissolve and overlap with nearly lost boundaries.
-    Dense fine grain gives the field a dry tactile surface, while large crisp typography remains the first
-    thing read. Direction and tonal pressure shape the text area without requiring a recognisable orb,
-    ribbon or object.
+  Concept: 'Build a continuous atmospheric field that reads as an abstract photographic exposure of coloured
+    light refracted through layers of frosted optical elements and captured with strong lens defocus.
+    DG7 optical refraction is the default: broad, visibly dimensional luminous concentrations, unequal
+    organic optical falloff, locally luminous soft caustic boundaries, veiling and smooth highlight roll-off
+    lead into rich deep but open shadows. The field must feel like captured light, not a flat mesh gradient
+    or merely a recoloured airbrush. Fine subtle photographic film grain varies with exposure and is subordinate
+    to the light. Large, crisp editorial typography remains the first thing read. No recognisable subject
+    is needed.'
   Canvas:
     Ratio: '4:5'
     Output: Single flat full-bleed editorial quote card
@@ -14,25 +17,28 @@ Design Style:
       '
   Mood:
   - Chromatic and atmospheric
-  - Strong optical diffusion
-  - Tactile printed softness
+  - Strong photographic optical refraction
+  - Directional luminous light and layered tonal depth
   - Contemporary editorial clarity
   Color Palette:
     Fixed Colors: false
-    Strategy: 'Choose colour relationships for the current quotation and user preference. The reference
-      spans red with pink, lime with teal, pink and violet with yellow, and multicolour diffusion. None
-      of those hues is mandatory.
-
-      '
+    Strategy: Choose a controlled colour relationship from the quotation and user preference. DG7 has
+      been tested in coral/apricot–lavender/indigo, petrol/emerald–lime and burgundy/copper–amber palettes.
+      None of these hues, exposure levels or source directions is mandatory. Vary palette, light placement,
+      colour concentration, transitions and positive or negative text contrast together.
     Roles:
-      Field: A dominant continuous colour space that supports the principal bodies
-      Chromatic Body: One or a few oversized concentrations of colour with heavily diffused, nearly lost
-        edges. Geometry can guide their placement but should not read as a crisp disk, glossy sphere or
-        outlined ribbon.
-      Transition: Wide intermediate zones where colours mingle gradually. Variation comes from tonal pressure
-        and unequal mass sizes rather than narrow bright rims or arbitrary rainbow interpolation.
-      Depth: Submerged darker or lighter concentrations create atmospheric depth without legible three-dimensional
-        objects or studio lighting.
+      Field: A continuous abstract optical field supports the text and the main concentrations of light
+        and shadow.
+      Chromatic Body: One or a few oversized concentrations of refracted coloured light, with very broad,
+        nearly lost contours. Light may emanate from outside the crop; suggest optical depth without crisp
+        disks, glossy spheres, outlined ribbons or literal glass.
+      Transition: Wide organically irregular zones where layers of coloured light mingle and refract.
+        Vary brightness, hue and density as well as direction. Soft caustic boundaries and smooth photographic
+        highlight roll-off should read as local exposure, not narrow glowing rims, banding or rainbow
+        interpolation.
+      Depth: Deep, open shadows layered with translucent colour veils, reflected or refracted radiance
+        and uneven tonal pressure. Make the field dimensional, not just smooth; no visible objects or
+        identifiable light sources.
       Type: A consistent dark or light ink with strong local contrast over its full extent
     Selection: 'Use a controlled palette and purposeful transitions. Complementary, analogous or limited
       multicolour schemes can all work. Adjust the underlying field where needed to preserve text contrast.
@@ -68,50 +74,61 @@ Design Style:
     Structure:
     - A continuous full-bleed field of oversized, strongly defocused colour masses
     - A deliberate direction or unequal distribution of colour pressure
-    - Calmer tonal intervals support the full quotation while remaining part of the textured field
+    - Calmer intervals within the defocused light field support the full quotation, with natural density
+      rather than a separate contrast panel.
     - Large crisp text shares an edge, interval or directional tension with the blurred masses
     Variants:
-      Submerged Bloom: A large colour concentration expands beyond the crop and dissolves into its surroundings.
-        Its centre may be perceptible, but its contour is lost.
-      Atmospheric Sweep: A broad diffuse diagonal or bending concentration connects different regions.
-        Keep the sweep blurred enough to avoid a tubular or liquid-ribbon silhouette.
-      Veiled Field: Several unequal colour concentrations overlap like light seen through a heavily defocused
-        surface, with subtle changes in luminosity and no hard boundaries.
-    Selection: Choose a spatial relation for the current phrase and format. Vary mass direction, crop,
-      tonal pressure and the quote anchor. The field must remain strongly diffused and visibly grainy
-      in every default composition.
+      Refracted Sweep: A very broad asymmetric wash of refracted light crosses the field diagonally or
+        in a gentle bend, layering a subdued caustic boundary and reflected veil over deeper shadows.
+        Its direction is free; avoid a tubular or liquid-ribbon silhouette.
+      Veiled Field: Overlapping unequal colour concentrations suggest layers of frosted optical glass
+        or a very defocused fast lens. Soft caustic transitions, variable exposure and restrained local
+        bloom create optical depth, without any identifiable surface.
+      Submerged Bloom: A concentration of luminous coloured light emanates from beyond the crop and dissolves
+        into surrounding colour and shadow. Add a restrained secondary translucent veil or reflected glow,
+        keeping boundaries broad and nearly lost.
+    Selection: Choose the spatial relation for the current phrase and format. Place luminous concentrations,
+      refracted veils and deeper intervals differently in each composition. The visual signature is optical
+      depth, not a mandatory diagonal, dark central oval, specific palette, caustic shape or quote position.
+      Keep the whole text block legible without a separate contrast panel.
   Imagery:
-    Style: Abstract chromatic construction; photography is not needed
+    Style: 'Abstract photography-like chromatic light study: recreate the optical qualities of defocused,
+      refracted light, not representational photography. No recognisable subject is needed.'
     Subjects: 'Build geometry from the quotation''s rhythm, tension or metaphor. The source''s spheres,
       ribbon shapes and radial centres are examples, not a mandatory list of objects. Avoid unrelated
       symbolic illustrations.
 
       '
-    Coherence: Maintain a continuous chromatic atmosphere. Shape identity stays implied through unequal
-      concentrations and direction, without sharply bounded objects, glossy highlights or a photographed
-      surface.
+    Coherence: Maintain a continuous optical atmosphere with broad overlapping colour concentrations,
+      irregular soft luminous falloff and open tonal depth. Avoid identifiable glass, lenses, lamps, horizon,
+      outlined objects, regular bokeh dots, polished surfaces or CGI geometry.
   Graphic Elements:
     Repertoire:
     - Large blurred colour concentrations
     - Broad submerged sweeps
     - Overlapping veils of light and dark colour
-    Selection: Use a small number of related masses with no added diagram lines, grids or decorative symbols.
-      The interplay of defocus, grain and sharp type carries the style.
+    Selection: Use a small number of related optical masses with no added diagram lines, grids or decorative
+      symbols. Light, photographic defocus, tonal depth and sharp type carry the style.
   Effects:
-    Diffusion: Strong, broad optical defocus across the colour field. Edges should be nearly lost, with
-      transitions extending through substantial parts of the frame. Avoid narrow sharp rims, hard gradient
-      stops and clearly bounded luminous circles.
-    Surface: Dense, fine, visibly tactile printed grain or dry dither across the full colour field, including
-      lighter and darker zones. The colour varies at a broad scale while the surface grain remains fine
-      and legible. Keep the texture integrated and uneven enough to feel material, without coarse speckle,
-      grunge stains, scratches or a rigid tiled fabric grid.
-    Scale Separation: Diffuse the broad colour masses while preserving the crisp microtexture; do not
-      blur the grain along with the field. Keep the quotation sharp and clean above that textured atmosphere.
-    Light: Subtle local luminosity and submerged dark masses; a matte atmospheric finish without glossy
-      plastic, chrome or polished three-dimensional forms.
-    Depth: Optical depth through blurred chromatic overlap and tonal pressure.
-    Restraint: Keep letters crisp; keep grain fine rather than dirty; maintain local contrast through
-      the full quotation.
+    Diffusion: Strong broad optical defocus and visible but very soft asymmetric refraction. Local caustic
+      boundaries and luminous veils should be apparent through large transition zones without becoming
+      defined bands. Avoid hard gradient stops, sharp rims, uniform airbrushing, obvious mesh interpolation,
+      banding and bounded bokeh circles.
+    Surface: Fine subtle analog film-scan grain integrated into exposure, with visibility varying naturally
+      with tone. Keep it subordinate to the smooth luminous gradients; never simulate uniform paper tooth,
+      printed dither, canvas texture, coarse gritty noise, stains or scratches.
+    Scale Separation: Diffuse broad colour masses while keeping the subtle optical microtexture and typography
+      distinct. Keep lettering sharp and clean above the atmospheric field.
+    Light: Photographic highlight roll-off and restrained local bloom or halation where actual-looking
+      refracted light concentrates. A luminous wash, layered chromatic veils, subtle reflected radiance
+      and rich open shadows provide directional optical depth. Do not use global haze, flare streaks,
+      neon outlines, glossy plastic, chrome or polished 3D forms.
+    Depth: Make depth perceptible through broad refracted chromatic light, layered translucent colour,
+      organic unequal falloff and variable local exposure. DG7 should look more dimensional than a merely
+      softened gradient, but without legible objects or rendered 3D geometry.
+    Restraint: Keep every letter crisp and high-contrast. Keep caustics very soft and wide, halation local
+      and grain subtle. Preserve the broad continuous abstract field; do not make refraction an icon,
+      a sharp effect or a decorative pattern.
   Rules:
   - Preserve the supplied quotation exactly and display it once unless explicitly requested otherwise.
   - Let strongly blurred colour masses and tonal pressure shape the layout.
@@ -126,10 +143,16 @@ Design Style:
   - Do not reproduce the screenshot title badge, four-panel grid or interface controls.
   - Do not reduce the style to an arbitrary gradient behind a centred slogan.
   - Do not create a poster photographed on a wall, desktop or other mockup.
-  - Make strong defocus and dense fine grain visible characteristics of the default field, not optional
-    finishing effects.
-  - Keep broad chromatic softness, fine surface grain and sharp lettering on distinct visual scales.
-  - Keep palettes variable; the new blue-green and orange-lavender references do not impose fixed colours.
+  - Make strong photographic optical defocus and depth of light visible characteristics of the field;
+    avoid uniform dry printed grain.
+  - Keep broad luminous chromatic softness, subtle photographic microtexture and sharp lettering on distinct
+    visual scales.
+  - Do not replace the abstract chromatic field with scenery, recognizable objects, literal photographed
+    glass, defined bokeh circles or obvious lens-flare artifacts.
+  - Use DG7 optical refraction as the default. Make layered luminosity, local exposure and smooth deep
+    tonal separation perceptible; merely smoothing or recolouring a flat gradient is insufficient.
+  - Do not copy the palettes, precise light positions, shapes or text layout of the study examples. Adapt
+    them to the quotation and format.
   User Overrides:
     Format: Recompose the principal colour bodies and text relationship for the requested ratio.
     Palette: 'Replace hues and transition colours together. Preserve field, body, depth and text roles
@@ -142,32 +165,33 @@ Design Style:
       '
     Geometry: Interpret requested forms through strong optical diffusion; their contours remain submerged
       unless the user explicitly requests a sharper treatment.
-    Texture: The default is visibly fine-grained. Honour an explicit request for a cleaner or stronger-grained
-      surface while preserving colour diffusion and text readability.
+    Texture: Use subtle photographic grain by default. Honour a request for cleaner or more grainy treatment
+      while keeping smooth optical gradations and text readable.
   Production:
-    Preferred Mode: hybrid
-    Reason: The strongly blurred grainy colour field and crisp typography are separable. Once the visual
-      composition is established, retaining a clean background asset allows real-font control of line
-      breaks, size, weight and alignment without regenerating the gradient.
+    Preferred Mode: generative
+    Reason: Generate the complete card in ImageGen, so light distribution, type placement and local contrast
+      are composed together.
     Workflow:
-    - Use a complete generated composition as the visual reference, as in the accepted DG5 card, unless
-      the user explicitly requests a different production sequence.
-    - For an approved base, obtain a clean background with ImageGen editing and preserve it alongside
-      the original complete card. A generative reconstruction may alter grain or local colour.
-    - Compose the exact quote and any supplied attribution or signature as independent real-font text.
-      Keep the text prominent, natural glyph proportions, optical word spacing and strong local contrast.
-    - For requested typographic revisions reuse that same clean asset, adjusting text and layout deliberately.
-      Return to ImageGen when the visual field or art direction itself must change.
-    Required Resources: An available supported image editor, a real font file with licence and provenance,
-      and a text-composition tool verified in the current environment.
-    Validation Status: DG5 complete ImageGen card approved by the user. Two local hybrid typography trials
-      made with the existing renderer and Archivo on one reconstructed clean background. Visual comparison
-      pending; portable installation, general speed and aesthetic superiority not established.
-    Evaluation: Adopt further rendering-engine work only after comparing text fidelity, visual integration,
-      total production time and correction effort on representative quotations.
+    - Generate the complete composition with the exact supplied quotation and any verified attribution.
+    - Preserve natural spacing and glyph proportions; align attribution to the right if supplied.
+    - When editing an existing card to compare gradient quality, preserve wording, position, palette and
+      margins; change the optical field only.
+    - Inspect spelling, punctuation, local contrast and optical transitions; use ImageGen for corrections
+      as needed.
+    Validation Status: DG7 optical refraction selected by the user as the new Dynamic Gradient direction
+      on 1 December 2026. Six full-card ImageGen edits compare DG6 and DG7 across three palettes and distinct
+      light directions. The three DG7 samples show more optical depth and layered light, especially petrol/lime.
+      All studies use the same quotation and layout; independent generation from the profile and generalisation
+      across other quotations and formats have not yet been verified.
+    Evaluation: Check photographic optical character, smooth tonal depth, subtle grain, text fidelity
+      (including punctuation), and local contrast. Evaluate independent generation on new quotations,
+      palettes, layouts and formats when further validation is needed.
   Reference Basis:
-    Material: Earlier gradient references plus two new user-supplied grainy, strongly defocused colour
-      fields.
-    Transfer: 'Infer the strong separation of scales: broad blurred colour masses underneath a fine, visibly
-      tactile surface grain, with sharp light typography. Keep palette, mass direction and layout variable.
-      Do not reproduce logos, labels, words or the exact spatial arrangement of the references.'
+    Material: Six native ImageGen studies from 1 December 2026, following the previously approved DG5
+      example. DG7 selected as the style direction; the three DG7 samples are coral/apricot–indigo, petrol/lime
+      and burgundy/amber. DG6 and older printed-grain studies remain historical archive material.
+    Transfer: 'Use the DG7 signature: broad refraction of coloured light, soft caustic transitions, layered
+      chromatic veils, organic falloff and deep but open shadows, paired with crisp prominent typography.
+      The study colours, exact composition and quote are not mandatory. No specific image file is required
+      as a runtime input.'
+  Development Status: DG7 optical refraction — user-approved development revision, 1 December 2026.
