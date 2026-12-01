@@ -1,7 +1,7 @@
 {
-  "catalog_version": "2026-11-29",
-  "v1_catalog_version": "0.5.8",
-  "generated_at_utc": "2026-11-29T17:46:26.053217+00:00",
+  "catalog_version": "2026-12-01",
+  "v1_catalog_version": "0.5.9",
+  "generated_at_utc": "2026-12-01T17:07:07.999356+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
   "release_candidate_count": 111,
   "release_candidate_ids": [
@@ -167,12 +167,19 @@
     },
     {
       "style_id": "dynamic-gradient",
-      "source_gallery_asset": "assets/dynamic-gradient-4.jpg",
+      "source_native_png": "references/styles/dynamic-gradient/prova-dg7-petrolio.png",
+      "source_native_sha256": "f0970574560fbe68a7da4ce2161dbbdc6071797dd8f4cc2e31a5aef71ee7c5da",
+      "source_native_width": 1122,
+      "source_native_height": 1402,
+      "source_generation": "ImageGen integrato, studio Dynamic Gradient DG7 petrolio/lime, 1 dicembre 2026, editing dell’intera card",
       "asset_path": "assets/dynamic-gradient.jpg",
-      "asset_sha256": "7e03be15535c75008e4a9a1eec7879c0acb48b1b1edbd73205a3ef0cdd2774b1",
+      "asset_sha256": "22d39f4e8b89d57d54dd47c627f54f34b419209c10550c9d6a604f34f563fe0a",
       "asset_width": 800,
       "asset_height": 1000,
-      "asset_bytes": 238392
+      "asset_bytes": 142188,
+      "export": "JPEG, sips qualità 88, lato lungo 1000 px",
+      "previous_asset_archive": "references/styles/dynamic-gradient/gallery-v60/dynamic-gradient-4.jpg",
+      "previous_asset_sha256": "7e03be15535c75008e4a9a1eec7879c0acb48b1b1edbd73205a3ef0cdd2774b1"
     },
     {
       "style_id": "vintage-scientific-illustration",
@@ -1380,20 +1387,15 @@
     }
   ],
   "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4",
-  "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte.",
+  "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte. Dynamic Gradient usa ora il nuovo asset nativo DG7, registrato per singola voce.",
   "local_release_update": {
-    "version": "0.5.8",
-    "base_version": "0.5.7",
-    "base_commit": "97d36d6f5239d8309a23663bc6f1d2629efad6fa",
+    "version": "0.5.9",
+    "base_version": "0.5.8",
+    "base_commit": "5aad3bdd8b9c130a5513856c9061d39360fcdbff",
     "release_commit": null,
-    "new_style_ids": [
-      "grottesco-editoriale-doppia-lettura",
-      "editorial-matrix",
-      "ascii-metamorphosis",
-      "code-veil"
-    ],
-    "restored_style_ids": [
-      "ascii-editorial"
+    "new_style_ids": [],
+    "updated_style_ids": [
+      "dynamic-gradient"
     ],
     "published": false
   }

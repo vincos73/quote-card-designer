@@ -1,5 +1,5 @@
 {
-  "version": "0.5.8",
+  "version": "0.5.9",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -164,10 +164,10 @@
         "gradiente dinamico",
         "gradienti cromatici"
       ],
-      "summary": "Campi cromatici molto sfocati, contorni quasi dissolti e grana fine fitta, con tipografia grande e nitida in contrasto con la morbidezza del fondo.",
+      "summary": "Campi cromatici astratti di luce fuori fuoco e rifratta, con velature luminose, profondità tonale, grana fotografica sottile e tipografia grande e nitida.",
       "family": "luce-materiali",
       "familyName": "Luce e materiali",
-      "exampleLabel": "4 · DG5 · sfocatura e grana approvata",
+      "exampleLabel": "8 · DG7 · petrolio e lime (direzione approvata)",
       "availability": "included",
       "asset": "assets/dynamic-gradient.jpg",
       "width": 800,

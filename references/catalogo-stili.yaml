@@ -153,7 +153,7 @@ release_selection:
   - editorial-matrix
   - ascii-metamorphosis
   - code-veil
-  catalog_version: 0.5.8
+  catalog_version: 0.5.9
 styles:
 - id: dada-black
   release_candidate: true
@@ -1017,19 +1017,21 @@ styles:
   example_2_label: Corrente di glifi
 - id: dynamic-gradient
   release_candidate: true
-  production_mode: hybrid
+  production_mode: generative
   family: luce-materiali
   name: Dynamic Gradient
   aliases:
   - dynamic gradient
   - gradiente dinamico
   - gradienti cromatici
-  summary: Campi cromatici molto sfocati, contorni quasi dissolti e grana fine fitta, con tipografia grande
-    e nitida in contrasto con la morbidezza del fondo.
+  summary: Campi cromatici astratti di luce fuori fuoco e rifratta, con velature luminose, profondità
+    tonale, grana fotografica sottile e tipografia grande e nitida.
   tags:
   - gradiente
   - cromatico
   - diffuso
+  - rifrazione
+  - fotografico
   - astratto
   - editoriale
   profile: references/styles/dynamic-gradient/profilo.yaml
@@ -1037,8 +1039,8 @@ styles:
   example_prompt: references/styles/dynamic-gradient/prompt-esempio.md
   notes_2: references/styles/dynamic-gradient/note-2.md
   example_prompt_2: references/styles/dynamic-gradient/prompt-esempio-2.md
-  example_count: 4
-  featured_example: 4
+  example_count: 10
+  featured_example: 8
   notes_3: references/styles/dynamic-gradient/note-3.md
   example_prompt_3: references/styles/dynamic-gradient/prompt-esempio-3.md
   example_3_method: targeted_typography_edit
@@ -1046,10 +1048,10 @@ styles:
   example_prompt_4: references/styles/dynamic-gradient/prompt-esempio-4.md
   v1_shortlisted: false
   gallery_snapshot: sites-v60
-  search_terms: Dynamic Gradient Campi cromatici molto sfocati, contorni quasi dissolti e grana fine fitta,
-    con tipografia grande e nitida in contrasto con la morbidezza del fondo. Luce e materiali Ibrida gradiente
-    cromatico diffuso astratto editoriale dynamic gradient gradiente dinamico gradienti cromatici Chromatic
-    and atmospheric Strong optical diffusion Tactile printed softness Contemporary editorial clarity
+  search_terms: Dynamic Gradient DG7 Campi cromatici astratti di luce fuori fuoco e rifratta, velature
+    luminose, profondità tonale e grana fotografica sottile. Luce e materiali Generativa gradiente cromatico
+    diffuso rifrazione fotografico astratto editoriale gradiente dinamico Chromatic and atmospheric
+    Photographic optical refraction Luminous light Layered tonal depth Contemporary editorial clarity
   example: references/styles/dynamic-gradient/gallery-v60/dynamic-gradient.jpg
   example_text: «Una buona domanda sposta il confine.»
   example_label: La domanda
@@ -1062,6 +1064,36 @@ styles:
   example_4: references/styles/dynamic-gradient/gallery-v60/dynamic-gradient-4.jpg
   example_4_text: Ogni scelta dà forma al futuro.
   example_4_label: DG5 · sfocatura e grana approvata
+  example_5: references/styles/dynamic-gradient/prova-6-fotografica.png
+  example_5_text: Ogni scelta dà forma al futuro.
+  example_5_label: DG6 · diffusione fotografica (studio precedente)
+  notes_5: references/styles/dynamic-gradient/note-5.md
+  example_prompt_5: references/styles/dynamic-gradient/prompt-esempio-5.md
+  example_6: references/styles/dynamic-gradient/prova-7-rifrazione.png
+  example_6_text: Ogni scelta dà forma al futuro.
+  example_6_label: DG7 · rifrazione ottica (direzione approvata)
+  notes_6: references/styles/dynamic-gradient/note-6.md
+  example_prompt_6: references/styles/dynamic-gradient/prompt-esempio-6.md
+  example_7: references/styles/dynamic-gradient/prova-dg6-petrolio.png
+  example_7_text: Ogni scelta dà forma al futuro.
+  example_7_label: DG6 · petrolio e lime (studio precedente)
+  notes_7: references/styles/dynamic-gradient/note-7.md
+  example_prompt_7: references/styles/dynamic-gradient/prompt-esempio-7.md
+  example_8: references/styles/dynamic-gradient/prova-dg7-petrolio.png
+  example_8_text: Ogni scelta dà forma al futuro.
+  example_8_label: DG7 · petrolio e lime (direzione approvata)
+  notes_8: references/styles/dynamic-gradient/note-8.md
+  example_prompt_8: references/styles/dynamic-gradient/prompt-esempio-8.md
+  example_9: references/styles/dynamic-gradient/prova-dg6-ambra.png
+  example_9_text: Ogni scelta dà forma al futuro.
+  example_9_label: DG6 · borgogna e ambra (studio precedente)
+  notes_9: references/styles/dynamic-gradient/note-9.md
+  example_prompt_9: references/styles/dynamic-gradient/prompt-esempio-9.md
+  example_10: references/styles/dynamic-gradient/prova-dg7-ambra.png
+  example_10_text: Ogni scelta dà forma al futuro.
+  example_10_label: DG7 · borgogna e ambra (direzione approvata)
+  notes_10: references/styles/dynamic-gradient/note-10.md
+  example_prompt_10: references/styles/dynamic-gradient/prompt-esempio-10.md
 - id: editorial-interlock
   release_candidate: true
   production_mode: hybrid
