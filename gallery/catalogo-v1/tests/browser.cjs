@@ -35,6 +35,7 @@ test('confronto delle proposte e ricerca per tecnica', async t => {
   await page.getByRole('button', {name: 'Copia nome Cyanotype'}).click();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'Cyanotype');
   await page.getByRole('link', {name: 'Tutti gli stili'}).click();
+  await cards.nth(3).waitFor({state: 'attached'});
   const total = await cards.count();
   assert.ok(total > 3);
   const search = page.getByRole('searchbox');

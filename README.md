@@ -42,7 +42,7 @@ Per chiedere una revisione, indica la card da modificare e il dettaglio su cui i
 - **Dynamic Gradient, v0.5.9.** Lo sfondo riprende la luce rifratta fuori fuoco, con velature di colore, profondità fotografica e grana sottile. [Note su Dynamic Gradient](releases/0.5.9.md)
 - **Otto stili in più rispetto alla v0.5.6.** La selezione comprende ora anche Neo Brutalism, Type & Line, Filament Collage, Art Journal, Modern Minimalism, Editorial Matrix, ASCII Metamorphosis e Code Veil. [Indice dei 111 stili](https://github.com/vincos73/quote-card-designer/blob/v0.5.10/references/catalogo-v1.yaml)
 
-Al 2 dicembre 2026 il catalogo online mostra le anteprime della 0.5.8. Le immagini in alto includono gli aggiornamenti di Optical e Dynamic Gradient.
+Dal 3 dicembre 2026 il catalogo pubblico mostra i 111 stili della **0.5.10**, comprese le anteprime aggiornate di Optical e Dynamic Gradient. I due test Playwright sono passati sulla build locale e sul sito pubblico. [Ricevuta Sites](gallery/catalogo-v1/pubblicazione-v11.json) · [Rapporto QA](releases/0.5.10-qa.json)
 
 ## Sorgenti e sviluppo
 

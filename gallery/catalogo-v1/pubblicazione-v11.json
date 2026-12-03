@@ -1,0 +1,33 @@
+{
+  "project_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2",
+  "version_number": 11,
+  "version_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2~appgver_965ace0b701c819183a721593a38d994",
+  "commit_sha": "206ec75766a84976c680337144aaa5033826e792",
+  "deployment_id": "appgdep_6b111ca86a548191ab48f72c8b73ac63",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-catalogo-v1.vincos.chatgpt.site",
+  "published_at": "2026-12-03T07:39:32.845713+00:00",
+  "access_mode": "public",
+  "access_policy_revision": 2,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.10",
+  "styles": 111,
+  "categories": 11,
+  "archive_sha256": "sha256:4d07b6380cad4c60b78b7ffd276ef67dce13da37bf8b4a61660a96b18d1a4bf0",
+  "archive_file_count": 123,
+  "local_archive_sha256": "sha256:3c4edb441d27337a01ab10fbfdf7950e608310afb49593f57b719cd5261afb3e",
+  "github_source": {
+    "repository": "vincos73/quote-card-designer",
+    "branch": "main",
+    "commit_sha": "0df09391686ec04a2d997f47b41d1e8fd5a7b94c",
+    "directory": "gallery/catalogo-v1"
+  },
+  "previous_publication": {
+    "version_number": 10,
+    "version_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2~appgver_4bb755495b948191995e7249fa3083ca",
+    "commit_sha": "05ba3aebd5e44672c71cad1af20b86c5d36f77ff",
+    "deployment_id": "appgdep_6b0c6ca170f8819195b1be4d2c714240",
+    "skill_version": "0.5.8"
+  },
+  "qa_report": "../../releases/0.5.10-qa.json"
+}

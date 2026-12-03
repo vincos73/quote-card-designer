@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-I sorgenti locali del catalogo pubblico includono l'interfaccia Indice svizzero, i dati della skill 0.5.9 e le anteprime approvate. La build locale mostra 111 stili in 11 categorie; la pubblicazione Sites non è ancora aggiornata.
+Il catalogo pubblico usa l’interfaccia Indice svizzero e mostra **111 stili in 11 categorie** della skill **0.5.10**, pubblicati il 3 dicembre 2026 con Sites versione 11. [Catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) · [Ricevuta Sites](pubblicazione-v11.json)
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
@@ -52,6 +52,10 @@ La selezione invariata comprende 111 stili. Dynamic Gradient adotta la direzione
 
 Preparazione locale; nessuna nuova pubblicazione Sites.
 
-## Build locale 0.5.10
+## Pubblicazione 0.5.10 · 3 dicembre 2026
 
 L’anteprima di Optical mostra la prova Hidden Typography a onde in bianco e nero. Il manifesto collega il JPEG a 800 × 1000 px al PNG nativo. [Prove di Optical](../../references/styles/optical-motion/studi/2026-12-01-hidden-typography/prove.md)
+
+La versione Sites 11 sostituisce la versione 10, che mostrava i dati della 0.5.8. Il dominio, il layout, il logo, il font Archivo e la politica di accesso pubblico alla revisione 2 restano invariati. Sono conservati anche i cinque URL delle anteprime già raggiungibili che non figurano nell’indice V1.
+
+Entrambi i test sono passati sulla build locale prima della pubblicazione. Sul sito pubblico, `release-0.5.10.cjs` ha verificato i 111 stili, le 11 categorie e i checksum delle 111 anteprime. La prima esecuzione e il primo tentativo successivo di `browser.cjs` si sono fermati al conteggio delle schede subito dopo il clic su «Tutti gli stili». Il test ora attende che il catalogo completo inizi a mostrare le schede. Dopo la correzione, entrambi i test sono passati di nuovo in locale e sul dominio pubblico. [Rapporto QA](../../releases/0.5.10-qa.json)
