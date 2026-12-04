@@ -1,0 +1,10 @@
+Redraw the entire attached Italian poster, preserving the same design and changing the pixel size according to the specification below. Create ONE complete full-bleed portrait 4:5 artwork. Use the attachment as a strict spatial blueprint, including the orientation, yellow margins, ear silhouette, central dark canal, staircase path, locations of the six red walkers, text positions and size. Rebuild the shapes on the requested pixel lattice. The attached image's pixel size is NOT the target. Keep the same limited flat palette: lemon yellow background, cobalt and ultramarine ear, pale periwinkle highlights, midnight blue shadows, vermilion walkers, ivory type. Preserve the same visual idea and camera position. No other objects or design changes.
+
+Exactly this visible Italian text, once, on the same three stair risers, in this line order:
+Il silenzio
+ha un
+ritmo.
+
+The first word is capital I followed by lowercase l. Preserve lowercase, the spaces between words, open letter counters and the final period. Make the first I distinct from l. Keep the three lines easy to read at phone size. No quotation marks, byline, labels, numbers, grid lines, frame or extra text. Do not print the resolution. Use clean flat square color cells, crisp nearest-neighbor enlargement, no gradients, no grain, no bevels, no smooth antialiased outlines. Every diagonal is made of visible staircase steps.
+
+FINE PIXEL ART. Redraw on a 160 by 200 logical pixel canvas, enlarged. The full sheet has 160 square cells across, each about 7 by 7 actual pixels in a 1120-wide print. Both art and lettering use this fine unit. Preserve precise small steps, detailed walkers, fine controlled two-tone checkerboard shadows and delicate stair treads. Letter contours have numerous tiny steps, matching the fine pixel scale of the scene.

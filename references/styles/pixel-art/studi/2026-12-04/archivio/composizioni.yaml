@@ -1,0 +1,42 @@
+Composition Library:
+  Style Name: Surreal Pixel Art
+  Selection:
+    Basis: Parti dal significato, poi verifica lo spazio disponibile per la frase.
+    Choice: >-
+      Scegli una relazione dominante. Se la frase suggerisce tempo o trasformazione,
+      prova una metamorfosi. Per un cambio di prospettiva considera un salto di scala.
+      Quando il significato dipende da un paradosso, valuta uno spazio impossibile.
+      Sono possibilità aperte. Conserva le richieste esplicite dell'utente.
+    Density: >-
+      Con poco testo l'azione può attraversare i vuoti fra le righe.
+      Con molto testo preferisci una superficie continua e un solo punto di sorpresa.
+  Families:
+  - id: metamorfosi
+    Name: Metamorfosi
+    Use When: Un oggetto assume la sostanza o il comportamento di un altro.
+    Structure: >-
+      Mostra in un'unica sagoma lo stato familiare, la giuntura impossibile e
+      l'esito della trasformazione. La giuntura stabilisce un margine del testo.
+    Text Adaptation: Le parole occupano una faccia stabile. Lascia che il mutamento inizi al suo bordo.
+    Format Adaptation: Orienta la trasformazione lungo l'asse più ampio.
+    Variation Axes: [Materia, Direzione, Punto di passaggio]
+  - id: salto-di-scala
+    Name: Salto di scala
+    Use When: Un dettaglio può contenere un intero ambiente o diventare abitabile.
+    Structure: >-
+      Una forma dominante riconoscibile contiene una seconda scena incompatibile
+      con le sue proporzioni. Un gesto o una piccola figura chiarisce la scala.
+    Text Adaptation: Usa una faccia ampia del contenitore oppure una superficie interna per la frase.
+    Format Adaptation: Conserva l'indizio di scala e amplia il campo scritto sul lato utile.
+    Variation Axes: [Contenitore, Rapporto di scala, Gesto]
+  - id: spazio-impossibile
+    Name: Spazio impossibile
+    Use When: Un percorso, un riflesso o una relazione spaziale può contraddire le attese.
+    Structure: >-
+      Un'unica inversione di prospettiva, gravità o continuità lega due piani.
+      La si deve poter seguire con lo sguardo. Mantieni semplice il resto.
+    Text Adaptation: >-
+      Disponi la frase su piani frontali in ordine naturale. Riunisci il testo
+      su un solo piano se i cambi di direzione rendono incerta la lettura.
+    Format Adaptation: Ridisegna il raccordo tra i piani per il nuovo rapporto.
+    Variation Axes: [Orientamento, Punto di inversione, Ritmo]

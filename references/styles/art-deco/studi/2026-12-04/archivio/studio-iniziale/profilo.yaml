@@ -1,0 +1,83 @@
+Design Style:
+  Name: Art Deco
+  Status: Proposta locale del 4 dicembre 2026 per il manifesto illustrato.
+  Concept: >-
+    Disegna un manifesto in cui la frase prende il posto del titolo. Scegli
+    dal suo significato una forma riconoscibile e portala alla scala di
+    un'architettura. Il profilo di quella forma detta il disegno dei bordi,
+    il ritmo delle lettere e il modo in cui la luce attraversa la scena.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto frontale a piena pagina, ricomposto per il formato richiesto.
+  Mood: [Solenne, Ritmico, Urbano, Scenografico]
+  Color Palette:
+    Fixed Colors: false
+    Starting Directions:
+      Due inchiostri:
+        Fondo: '#060D1D'
+        Disegno e lettere: '#EAC978'
+      Smalti e ottone:
+        Ombra: '#081813'
+        Piani intermedi: '#0E5049'
+        Contorni illuminati: '#C59954'
+        Lettere: '#FFE8B0'
+        Accento facoltativo: '#924829'
+    Adaptation: >-
+      Puoi invertire chiaro e scuro o cambiare tutti i colori. Mantieni un
+      contrasto deciso tra parole e fondo e riflessi subordinati al titolo.
+  Typography:
+    Quote: >-
+      Disegna un alfabeto geometrico slanciato. Scegli un dettaglio riconoscibile,
+      come una traversa alta o un breve filetto parallelo, e riprendilo nelle
+      lettere compatibili. Per le minuscole usa occhielli ampi, ascendenti nette
+      e punti visibili. Distingui I, l e i. Rispetta la cassa della frase.
+    Hierarchy: >-
+      Costruisci righe per gruppi di senso. Per dare enfasi puoi ingrandire
+      un gruppo intero. Mantieni proporzioni, spazi fra parole e distanza ottica
+      naturale tra lettere. Adatta i gradoni alle larghezze diverse delle righe.
+    Attribution: >-
+      Solo se fornita o verificata, più piccola e leggera, leggibile, allineata
+      a destra sul margine del campo scritto. Se manca, riassorbi lo spazio.
+  Layout:
+    Connection: >-
+      Fai compiere a una linea almeno due funzioni visibili. Il bordo può
+      diventare la faccia illuminata di un oggetto, un raggio può piegarsi
+      nel gradone che contiene la frase. Riprendi lo stesso intervallo o
+      lo stesso angolo nelle lettere, nell'immagine e nel margine.
+    Contrast: >-
+      Alterna una grande massa piena, un gruppo di filetti distanziati e
+      un campo tranquillo per la lettura. Mantieni netta la sagoma anche
+      in miniatura. Lascia aria attorno ad accenti, punti e discendenti.
+  Imagery:
+    Selection: >-
+      Individua ciò che nella frase sale, si ferma, si ripete o si apre.
+      Cerca un soggetto che lo renda visibile. Può essere un oggetto d'uso,
+      una figura, una specie vegetale, un animale in movimento o un edificio.
+      Rispetta il soggetto richiesto e inventa un taglio adatto alle parole.
+    Ornament: >-
+      Scegli un motivo guida. Gradoni, ventagli, losanghe, palmette, archi
+      concentrici e intarsi sono possibilità. Fanne derivare gli altri segni
+      per ripetizione, riflessione, rotazione o cambio di scala.
+  Effects:
+    Flat: Simula due inchiostri con riserve di fondo, campiture nette e lieve grana di stampa.
+    Illustrated: >-
+      Per gli oggetti illustrati suggerisci legno, vetro, lacca o metallo
+      con poche facce colorate e riflessi sottili e direzionali. Mantieni
+      le lettere uniformemente leggibili, anche se attraversate da un riflesso.
+  Rules:
+    - Riproduci la frase esatta una volta, con accenti e punteggiatura originali.
+    - Includi la firma personale solo su richiesta, distinta dall'attribuzione e allineata a destra.
+    - Ometti ogni scritta estranea, inclusi marchi, titoli aggiunti e iscrizioni sugli oggetti.
+    - Disegna un soggetto originale. Evita la cornice generica con un piccolo fregio intercambiabile.
+    - Rispetta le preferenze esplicite su formato, soggetto, colori, composizione e tipografia.
+  Production:
+    Preferred Mode: imagegen
+    Direction: >-
+      Genera con ImageGen l'intera composizione, lettering compreso. Descrivi
+      una sola struttura, il soggetto, il raccordo delle linee, la materia,
+      la palette e il testo esatto. Il profilo si può usare da solo.
+    Review: >-
+      Confronta il testo con l'originale. A circa 320 px di larghezza verifica
+      la leggibilità di ogni riga e dell'eventuale nome. Segui il passaggio
+      fra illustrazione e bordo. Se si perde, semplifica i filetti secondari.
+Composition Library: composizioni.yaml

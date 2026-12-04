@@ -153,7 +153,7 @@ release_selection:
   - editorial-matrix
   - ascii-metamorphosis
   - code-veil
-  catalog_version: 0.5.10
+  catalog_version: 0.5.11
 styles:
 - id: dada-black
   release_candidate: true
@@ -4585,27 +4585,37 @@ styles:
   aliases:
   - déco
   - art déco
-  summary: Geometrie ornamentali, ventagli, gradoni e linee streamline dialogano con lettering geometrico
-    e composizioni eleganti.
+  - manifesto art déco
+  summary: Un cartiglio a gradoni accoglie la frase in lettere geometriche color champagne. Gli oggetti
+    in primo piano ne raccontano il significato.
   tags:
   - ventagli
   - gradoni
-  - geometria ornamentale
-  - streamline
+  - lettering geometrico
+  - natura morta
+  - manifesto illustrato
+  - anni trenta
+  - oro
   profile: references/styles/art-deco/profilo.yaml
   v1_shortlisted: false
-  gallery_snapshot: sites-v60
-  search_terms: Art Deco Geometrie ornamentali, ventagli, gradoni e linee streamline dialogano con lettering
-    geometrico e composizioni eleganti. Illustrazione e decorazione art déco deco déco ventaglio streamline
-    geometria ornamentale Eleganza costruita e fiduciosa Ritmo, misura e modernità Preziosità controllata
-    oppure dinamismo sobrio, secondo il contenuto
-  example: references/styles/art-deco/gallery-v60/art-deco.jpg
-  example_text: LA BELLEZZA NASCE DALL’EQUILIBRIO TRA SLANCIO E MISURA.
-  example_label: Ventaglio assiale · verde e oro
-  example_2: references/styles/art-deco/gallery-v60/art-deco-2.jpg
-  example_2_text: IL FUTURO PRENDE FORMA QUANDO LE IDEE TROVANO UNA DIREZIONE.
-  example_2_label: Slancio architettonico · blu e ruggine
-  example_count: 2
+  search_terms: Art Deco déco art déco manifesto art déco Un cartiglio a gradoni accoglie la frase in
+    lettere geometriche color champagne. Gli oggetti in primo piano ne raccontano il significato. ventagli
+    gradoni lettering geometrico natura morta manifesto illustrato anni trenta oro
+  notes: references/styles/art-deco/PROVENIENZA.md
+  example: references/styles/art-deco/studi/2026-12-04/equilibrio.png
+  example_text: Quando torniamo in un luogo che conosciamo bene, è spesso un piccolo dettaglio a dirci
+    quanto siamo cambiati.
+  example_label: Chiave e portici · testo lungo
+  example_prompt: references/styles/art-deco/studi/2026-12-04/equilibrio.txt
+  example_2: references/styles/art-deco/studi/2026-12-04/salotto.png
+  example_2_text: Il silenzio ha un ritmo.
+  example_2_label: Grammofono e metronomo · cartiglio centrale
+  example_prompt_2: references/styles/art-deco/studi/2026-12-04/salotto.txt
+  example_3: references/styles/art-deco/studi/2026-12-04/clessidra.png
+  example_3_text: Anche la pazienza è una scelta.
+  example_3_label: Clessidra e lettera · testo breve
+  example_prompt_3: references/styles/art-deco/studi/2026-12-04/clessidra.txt
+  example_count: 3
   featured_example: 1
 - id: art-nouveau
   release_candidate: true
@@ -4616,25 +4626,39 @@ styles:
   - liberty
   - stile liberty
   - stile floreale
-  summary: Linee sinuose, natura stilizzata e lettering organico integrano la frase con figure originali
-    e campi ornamentali fluidi.
+  - belle époque
+  - belle epoque
+  summary: Una figura laterale interpreta la frase con un gesto. Il medaglione botanico, il paesaggio
+    e le lettere sinuose si intrecciano in un manifesto della Belle Époque.
   tags:
-  - linee sinuose
+  - liberty
+  - linea sinuosa
   - botanica
-  - ornamento floreale
+  - manifesto illustrato
+  - figura allegorica
+  - medaglione
+  - litografia
   profile: references/styles/art-nouveau/profilo.yaml
   v1_shortlisted: false
-  gallery_snapshot: sites-v60
-  search_terms: Art Nouveau Linee sinuose, natura stilizzata e lettering organico integrano la frase con
-    figure originali e campi ornamentali fluidi. Illustrazione e decorazione nouveau liberty linea sinuosa
-    botanico manifesto illustrato Organico Elegante Fluido Poetico Grafico Vitale
-  example: references/styles/art-nouveau/gallery-v60/art-nouveau.jpg
-  example_text: Ogni idea cerca la sua forma.
-  example_label: Botanica e lettering · senza figura
-  example_2: references/styles/art-nouveau/gallery-v60/art-nouveau-2.jpg
-  example_2_text: Il futuro cresce nei gesti di oggi.
-  example_2_label: Figura e pannello · cura del germoglio
-  example_count: 2
+  search_terms: Art Nouveau liberty stile liberty stile floreale belle époque belle epoque Una figura
+    laterale interpreta la frase con un gesto. Il medaglione botanico, il paesaggio e le lettere sinuose
+    si intrecciano in un manifesto della Belle Époque. liberty linea sinuosa botanica manifesto illustrato
+    figura allegorica medaglione litografia
+  notes: references/styles/art-nouveau/PROVENIENZA.md
+  example: references/styles/art-nouveau/studi/2026-12-04/pendolo.png
+  example_text: Il silenzio ha un ritmo.
+  example_label: Figura e pendolo · medaglione botanico
+  example_prompt: references/styles/art-nouveau/studi/2026-12-04/pendolo.txt
+  example_2: references/styles/art-nouveau/studi/2026-12-04/bocciolo.png
+  example_2_text: Anche la pazienza è una scelta.
+  example_2_label: Bocciolo · attesa
+  example_prompt_2: references/styles/art-nouveau/studi/2026-12-04/bocciolo.txt
+  example_3: references/styles/art-nouveau/studi/2026-12-04/ritorno.png
+  example_3_text: Quando torniamo in un luogo che conosciamo bene, è spesso un piccolo dettaglio a dirci
+    quanto siamo cambiati.
+  example_3_label: Ritorno a casa · testo lungo
+  example_prompt_3: references/styles/art-nouveau/studi/2026-12-04/ritorno.txt
+  example_count: 3
   featured_example: 1
 - id: pixel-art
   release_candidate: true
@@ -4644,27 +4668,39 @@ styles:
   aliases:
   - grafica a pixel
   - grafica a 8 bit
-  summary: Lettering bitmap, sprite e scene a pixel costruiscono la frase, fra percorsi a piattaforme,
-    oggetti originali e palette limitate.
+  - pixel art surreale
+  - surreal pixel art
+  summary: Una trasformazione impossibile crea lo spazio per le parole. Il disegno usa pixel medio-grandi
+    e il lettering bitmap può adottare una griglia più fine per le frasi lunghe.
   tags:
   - pixel
-  - sprite
-  - arcade
   - bitmap
+  - surrealismo
+  - metamorfosi
+  - cambi di scala
+  - 8 bit
   - 16 bit
   profile: references/styles/pixel-art/profilo.yaml
   v1_shortlisted: false
-  gallery_snapshot: sites-v60
-  search_terms: Pixel Art Lettering bitmap, sprite e scene a pixel costruiscono la frase, fra percorsi
-    a piattaforme, oggetti originali e palette limitate. Interfacce e cultura digitale pixel art bitmap
-    sprite arcade 8 bit 16 bit Giocoso Nitido Inventivo Narrativo Energico
-  example: references/styles/pixel-art/gallery-v60/pixel-art.png
-  example_text: Ogni salto comincia da un passo.
-  example_label: Piattaforme · dal passo al salto
-  example_2: references/styles/pixel-art/gallery-v60/pixel-art-2.png
-  example_2_text: Le idee accendono città nuove.
-  example_2_label: Manifesto urbano · città e germoglio
-  example_count: 2
+  search_terms: Pixel Art grafica a pixel grafica a 8 bit pixel art surreale surreal pixel art Una trasformazione
+    impossibile crea lo spazio per le parole. Il disegno usa pixel medio-grandi e il lettering bitmap
+    può adottare una griglia più fine per le frasi lunghe. pixel bitmap surrealismo metamorfosi cambi
+    di scala 8 bit 16 bit
+  notes: references/styles/pixel-art/PROVENIENZA.md
+  example: references/styles/pixel-art/studi/2026-12-04/strada.png
+  example_text: A volte basta rallentare per accorgersi di ciò che, passando ogni giorno nello stesso
+    posto, avevamo smesso di vedere.
+  example_label: Strada · uno sguardo sotto l’asfalto
+  example_prompt: references/styles/pixel-art/studi/2026-12-04/strada.txt
+  example_2: references/styles/pixel-art/studi/2026-12-04/clessidra.png
+  example_2_text: Il silenzio ha un ritmo.
+  example_2_label: Clessidra · i tasti misurano le pause
+  example_prompt_2: references/styles/pixel-art/studi/2026-12-04/clessidra.txt
+  example_3: references/styles/pixel-art/studi/2026-12-04/orecchio.png
+  example_3_text: Il silenzio ha un ritmo.
+  example_3_label: Orecchio · scale e gradini
+  example_prompt_3: references/styles/pixel-art/studi/2026-12-04/orecchio.txt
+  example_count: 3
   featured_example: 1
 - id: cartographic-editorial
   release_candidate: true

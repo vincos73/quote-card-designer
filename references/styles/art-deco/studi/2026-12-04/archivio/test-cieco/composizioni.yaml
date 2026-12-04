@@ -1,0 +1,45 @@
+Composition Library:
+  Style Name: Art Deco
+  Selection:
+    Default: cartiglio-e-natura-morta
+    Basis: >-
+      Parti dal cartiglio centrale con natura morta. Adatta la scena al senso
+      delle parole e la superficie scura al testo effettivo. Passa alla testata
+      con emblema solo se viene richiesta quella composizione o una variante.
+  Families:
+  - id: cartiglio-e-natura-morta
+    Name: Cartiglio centrale e natura morta
+    Use When: Composizione predefinita. Scegli gli oggetti in base alla frase.
+    Structure: >-
+      Disegna intorno alle righe un cartiglio a gradoni, coronato da un arco
+      o da un ventaglio. Ai lati arretra quinte più scure. Alla base disponi
+      una natura morta con un oggetto dominante e pochi richiami pertinenti.
+      Sovrapponi i volumi al bordo inferiore e riprendi nei riflessi gli angoli
+      del cartiglio. Riserva alle parole il maggiore contrasto continuo.
+    Text Adaptation: >-
+      Con poche parole porta le lettere a scala architettonica. Per più righe
+      allarga il cartiglio, riduci le quinte e abbassa il piano degli oggetti.
+      Tieni l'eventuale nome nel campo di lettura, a destra e sopra la scena.
+    Format Adaptation: >-
+      In verticale sovrapponi coronamento, parole e primo piano. In quadrato
+      comprimi il coronamento. In orizzontale fai risalire la natura morta
+      lungo un fianco, mantenendo leggibile la base del cartiglio.
+    Variation Axes: [Relazione fra oggetti, Materiali, Profilo del cartiglio, Profondità]
+  - id: emblema-monumentale
+    Name: Testata ed emblema monumentale
+    Use When: Solo su richiesta. Un soggetto racconta la frase attraverso la propria silhouette.
+    Structure: >-
+      Riserva la testata alla citazione. Sotto, ingrandisci il soggetto fino
+      a farlo incontrare con entrambi i lati della cornice. Alterna facce
+      illuminate e fondo scoperto. Un arco, un disco o una sequenza di piani
+      ne amplifica il profilo. I filetti laterali cambiano direzione nei punti
+      di incontro e risalgono a delimitare le parole. Privilegia due inchiostri.
+    Text Adaptation: >-
+      Per una frase breve avvicina la massima altezza della sagoma all'ultima
+      riga. Con più testo approfondisci la testata e mostra un dettaglio
+      monumentale del soggetto. Preserva la parte che permette di riconoscerlo.
+    Format Adaptation: >-
+      In verticale accentua la salita. In quadrato allarga la base. In orizzontale
+      estendi la testata o spostala sull'asse del fianco più libero, raccordando
+      il suo margine al profilo dell'emblema.
+    Variation Axes: [Sagoma, Punto di vista, Apertura dei raggi, Pieni e riserve]

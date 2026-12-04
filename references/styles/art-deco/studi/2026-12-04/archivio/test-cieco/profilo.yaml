@@ -1,0 +1,100 @@
+Design Style:
+  Name: Art Deco
+  Status: Studio locale del 4 dicembre 2026. Direzione scelta per il manifesto illustrato.
+  Concept: >-
+    Metti la frase al centro di un boccascena a gradoni. Il lettering luminoso
+    emerge da un campo scuro. Alla base, una natura morta racconta un secondo
+    aspetto delle parole. Riprendi la forma dell'oggetto principale nelle quinte
+    laterali e nel disegno della cornice.
+  Default Composition: >-
+    Usa cartiglio-e-natura-morta anche quando cambiano soggetto, formato o
+    lunghezza. Riserva emblema-monumentale a una richiesta esplicita di variante.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto frontale a piena pagina, ricomposto per il formato richiesto.
+  Mood: [Solenne, Ritmico, Urbano, Scenografico]
+  Color Palette:
+    Fixed Colors: false
+    Starting Directions:
+      Smalti e ottone:
+        Ombra: '#081813'
+        Piani intermedi: '#0E5049'
+        Contorni illuminati: '#C59954'
+        Lettere: '#FFE8B0'
+        Accento facoltativo: '#924829'
+      Due inchiostri per la variante con emblema:
+        Fondo: '#060D1D'
+        Disegno e lettere: '#EAC978'
+    Adaptation: >-
+      Puoi invertire chiaro e scuro o cambiare tutti i colori. Mantieni un
+      contrasto deciso tra parole e fondo e riflessi subordinati al titolo.
+  Typography:
+    Quote: >-
+      Per il cartiglio usa grandi lettere oro champagne su nero profondo,
+      con occhielli circolari, aste scolpite da un filetto chiaro interno
+      e leggere facce color ottone. Dai alla I maiuscola due brevi traverse,
+      alla l minuscola un piede curvo e alla i un punto ben staccato.
+      Disegna un alfabeto geometrico slanciato. Scegli un dettaglio riconoscibile,
+      come una traversa alta o un breve filetto parallelo, e riprendilo nelle
+      lettere compatibili. Per le minuscole usa occhielli ampi, ascendenti nette
+      e punti visibili. Distingui I, l e i. Rispetta la cassa della frase.
+    Hierarchy: >-
+      Costruisci righe per gruppi di senso. Per dare enfasi puoi ingrandire
+      un gruppo intero. Mantieni proporzioni, spazi fra parole e distanza ottica
+      naturale tra lettere. Adatta i gradoni alle larghezze diverse delle righe.
+    Attribution: >-
+      Solo se fornita o verificata, più piccola e leggera, leggibile, allineata
+      a destra sul margine del campo scritto. Se manca, riassorbi lo spazio.
+  Layout:
+    Default: >-
+      Costruisci un grande campo centrale scuro su più gradoni concentrici.
+      Coronalo con un arco a raggi o una palmetta. Fai arretrare due scorci
+      laterali tra i pilastri. Riserva la zona inferiore a un gruppo di oggetti
+      visti da vicino, su un piano che raccoglie pochi riflessi. La cornice può
+      essere simmetrica anche quando il primo piano si sviluppa in diagonale.
+    Connection: >-
+      Fai compiere a una linea almeno due funzioni visibili. Il bordo può
+      diventare la faccia illuminata di un oggetto, un raggio può piegarsi
+      nel gradone che contiene la frase. Riprendi lo stesso intervallo o
+      lo stesso angolo nelle lettere, nell'immagine e nel margine.
+    Contrast: >-
+      Alterna una grande massa piena, un gruppo di filetti distanziati e
+      un campo tranquillo per la lettura. Mantieni netta la sagoma anche
+      in miniatura. Lascia aria attorno ad accenti, punti e discendenti.
+  Imagery:
+    Selection: >-
+      Cerca una traccia concreta della situazione evocata. Decidi quale dettaglio
+      ne suggerisce la causa o la conseguenza. Per una frase sull'esplorazione,
+      una carta ripiegata può dare forma ai gradoni. Per una sulla crescita,
+      le nervature di una foglia possono aprirsi nel coronamento. Cambia oggetti,
+      materiali, ambientazione e motivo a ogni nuova interpretazione. Se è
+      richiesto un soggetto vivente, portalo in primo piano, fra pochi elementi
+      del suo ambiente, mantenendo il cartiglio sopra la scena.
+    Ornament: >-
+      Scegli un motivo guida. Gradoni, ventagli, losanghe, palmette, archi
+      concentrici e intarsi sono possibilità. Fanne derivare gli altri segni
+      per ripetizione, riflessione, rotazione o cambio di scala.
+  Effects:
+    Flat: Per la variante con emblema simula due inchiostri con riserve di fondo, campiture nette e lieve grana di stampa.
+    Illustrated: >-
+      Per gli oggetti illustrati suggerisci legno, vetro, lacca o metallo
+      con poche facce colorate e riflessi sottili e direzionali. Mantieni
+      le lettere uniformemente leggibili, anche se attraversate da un riflesso.
+  Rules:
+    - Riproduci la frase esatta una volta, con accenti e punteggiatura originali.
+    - Includi la firma personale solo su richiesta, distinta dall'attribuzione e allineata a destra.
+    - Ometti ogni scritta estranea, inclusi marchi, titoli aggiunti e iscrizioni sugli oggetti.
+    - Disegna un soggetto originale. Evita la cornice generica con un piccolo fregio intercambiabile.
+    - Rispetta le preferenze esplicite su formato, soggetto, colori, composizione e tipografia.
+  Production:
+    Preferred Mode: imagegen
+    Direction: >-
+      Genera con ImageGen l'intera composizione, lettering compreso. Descrivi
+      una sola struttura, il soggetto, il raccordo delle linee, la materia,
+      la palette e il testo esatto. Genera dalle istruzioni testuali. Allega
+      immagini di riferimento solo su richiesta.
+    Review: >-
+      Confronta il testo con l'originale. A circa 320 px di larghezza verifica
+      la leggibilità di ogni riga e dell'eventuale nome. Segui il passaggio
+      fra illustrazione e bordo. Se si perde, semplifica i filetti secondari.
+Composition Library: composizioni.yaml

@@ -1,0 +1,80 @@
+{
+  "version": "0.5.11",
+  "date": "2026-12-04",
+  "selection": {
+    "included": 111,
+    "candidates": 0,
+    "excluded": 28
+  },
+  "package": {
+    "tests_passed": 18,
+    "file_count": 279,
+    "sha256": "61e115a910c83047ed4de065c1db6dd58f5d0d2b2ef46e4c3f463194087fff69",
+    "changed_or_added_files": [
+      "SKILL.md",
+      "references/catalogo-v1.yaml",
+      "references/styles/art-deco/composizioni.yaml",
+      "references/styles/art-deco/profilo.yaml",
+      "references/styles/art-nouveau/composizioni.yaml",
+      "references/styles/art-nouveau/profilo.yaml",
+      "references/styles/pixel-art/composizioni.yaml",
+      "references/styles/pixel-art/profilo.yaml"
+    ],
+    "previous_package_sha256_verified": true
+  },
+  "development_gallery": {
+    "styles": 139,
+    "previews": 338,
+    "categories": 11,
+    "validated": true,
+    "sites": {
+      "version": 73,
+      "access": "custom",
+      "styles": 139,
+      "previews": 332,
+      "unchanged_style_cards": 136,
+      "updated_images_decoded_before_deploy": 9,
+      "deployment_confirmed_by_sites": true,
+      "differences_from_full_build": [
+        "optical-motion",
+        "dynamic-gradient"
+      ]
+    }
+  },
+  "v1_catalog": {
+    "styles": 111,
+    "categories": 11,
+    "build_validated": true,
+    "other_108_records_unchanged": true,
+    "browser_tests_local": [
+      "browser.cjs",
+      "release-0.5.11.cjs"
+    ],
+    "preview_hashes_checked": 111,
+    "sites_version": 12,
+    "access": "public",
+    "browser_tests_live": [
+      "browser.cjs",
+      "release-0.5.11.cjs"
+    ],
+    "live_preview_hashes_checked": 111,
+    "propagation": "La prima verifica ha letto la 0.5.10. Dopo la propagazione la verifica completa è passata sullo stesso dominio."
+  },
+  "profiles": {
+    "pixel-art": {
+      "featured_example": "references/styles/pixel-art/studi/2026-12-04/strada.png",
+      "examples": 3,
+      "automatic_reference_images": false
+    },
+    "art-deco": {
+      "featured_example": "references/styles/art-deco/studi/2026-12-04/equilibrio.png",
+      "examples": 3,
+      "automatic_reference_images": false
+    },
+    "art-nouveau": {
+      "featured_example": "references/styles/art-nouveau/studi/2026-12-04/pendolo.png",
+      "examples": 3,
+      "automatic_reference_images": false
+    }
+  }
+}

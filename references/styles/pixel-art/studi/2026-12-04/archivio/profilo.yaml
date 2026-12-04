@@ -1,0 +1,120 @@
+Design Style:
+  Name: Surreal Pixel Art
+  Status: Studio locale del 4 dicembre 2026. Variante surreale in valutazione.
+  Concept: >-
+    Trasforma il senso della frase in un avvenimento fisicamente impossibile
+    ma comprensibile al primo sguardo. Un oggetto, un corpo o un luogo cambia
+    scala, materia o funzione. La trasformazione crea lo spazio delle parole.
+    Pochi grandi blocchi quadrati rendono riconoscibile il disegno anche in miniatura.
+  Reference Basis:
+    Material: >-
+      Sviluppo del profilo Pixel Art 0.5.10. Lo studio dell'orecchio a quattro
+      scale suggerisce gradini medi sui dettagli necessari e grandi sulle sagome.
+      Usa queste osservazioni per scegliere la scala. Genera da testo, senza
+      allegare automaticamente immagini dello studio.
+    Variation: >-
+      Cambia il meccanismo visivo quando la frase cambia. Orecchio, scale,
+      figure in cammino e combinazione blu-giallo appartengono a una singola prova.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto piatto a piena pagina, ricomposto per il formato richiesto.
+  Mood: [Surreale, Grafico, Inatteso, Essenziale, Nitido]
+  Color Palette:
+    Fixed Colors: false
+    Roles: >-
+      Scegli pochi colori in base alla frase. Usa un colore per la silhouette,
+      uno per il campo, un accento per il punto impossibile. Aggiungi un tono
+      di ombra e un colore per il testo quando servono. Mantieni contrasto locale.
+    Starting Directions:
+      Warm: ['#29153F', '#F15A39', '#FFCA45', '#FFF4D4']
+      Cool: ['#092F39', '#00A495', '#A6EBBE', '#FA7153', '#FFF2DC']
+    Adaptation: Varia tinta, luminosità e distribuzione dei ruoli. Rispetta la palette richiesta.
+  Typography:
+    Primary: >-
+      Disegna caratteri bitmap con aste robuste, spazi interni aperti e curve
+      a gradini. Mantieni la cassa fornita, le proporzioni naturali e uno spazio
+      riconoscibile tra le parole. Distingui I, l, i e i segni di punteggiatura.
+      Evita la giustificazione forzata e le spaziature artificiali.
+    Hierarchy: >-
+      Cerca prima gli a capo per gruppi di senso. Disegna una superficie della
+      scena abbastanza ampia da contenerli. La frase segue un percorso di lettura
+      unico. Mantieni frontali le superfici scritte anche dove il disegno si piega.
+    Scale Selection:
+      Short: >-
+        Per poche parole usa la stessa scala visiva di testo e disegno, finché
+        le lettere restano distinte. Sfrutta le superfici ampie per lettere grandi
+        a pochi gradini. Scegli una griglia più fine per i soli glifi se necessario.
+      Long: >-
+        Se le righe si affollano, prima allarga il campo di testo e riduci i
+        dettagli. Conserva i grandi gradini del disegno. Costruisci le lettere
+        con quadrati di lato circa metà di quelli dell'immagine, su assi comuni.
+        Mantieni una dimensione di lettura comoda. La griglia più fine consente
+        di disegnare accenti e controforme senza rimpicciolire tutta la scena.
+      Decision: >-
+        Conta lo spazio richiesto dalle parole più larghe, dalle minuscole,
+        dagli accenti e dall'eventuale attribuzione. La lunghezza orienta la
+        scelta, senza una soglia fissa di parole. Per testi molto densi passa
+        a una superficie unica con un solo evento visivo al margine.
+    Attribution: >-
+      Solo se fornita o verificata. Più piccola, leggibile e allineata a destra
+      su un margine chiaro. Se manca, usa lo spazio per la composizione.
+  Layout:
+    Shared Structure: >-
+      Prima di generare identifica il verbo, il contrasto o l'immagine mentale
+      più feconda della frase. Formula in una riga cosa accade di impossibile
+      e su quale superficie troveranno posto le parole. Scegli una famiglia
+      compositiva. Conserva una sola trasformazione dominante.
+    Pixel Grammar: >-
+      Descrivi nel prompt la dimensione apparente dei quadrati e come cambia
+      la silhouette. Per una scena che richiede articolazioni, punta a circa
+      80 colonne ideali su tutta la larghezza. Per una sagoma semplice scendi
+      verso 40. A 320 px di larghezza corrispondono a gradini di circa 4–8 px.
+      Riduci i dettagli minuti e costruisci le diagonali con lunghe sequenze
+      di blocchi visibili. Mantieni i bordi netti e i campi di colore continui.
+      Specifica separatamente la scala delle lettere quando serve.
+    Reading: >-
+      La sagoma deve restare riconoscibile e l'impossibilità deve sopravvivere
+      alla semplificazione. Quando una scala diventa una fascia indistinta,
+      usa gradini medi per quel passaggio o semplifica la forma. Tieni figure,
+      punte e giunture lontane da glifi e spazi fra parole.
+  Imagery:
+    Selection: >-
+      Preferisci un soggetto familiare che si comporta in modo inatteso.
+      Conserva almeno un indizio ordinario che faccia capire la trasformazione.
+      Un piccolo personaggio è utile solo se rende percepibili azione o scala.
+      Evita scene di gioco generiche, interfacce, punteggi, icone decorative
+      e repertori ricorrenti estranei alla frase.
+  Effects:
+    Base: Campiture piatte, spigoli a scala, aspetto di pixel ingranditi senza sfocatura.
+    Optional: >-
+      Usa una trama a scacchiera solo dove distingue due piani. Limita ombre
+      e luci a pochi toni discreti. Evita grana fine, bagliori e sfumature continue.
+  Content Contract:
+    quote: Frase esatta una sola volta, con maiuscole, accenti e punteggiatura originali.
+    author: Attribuzione solo quando prevista, subordinata e allineata a destra.
+    signature: Firma personale soltanto se richiesta, distinta dall'autore e allineata a destra.
+    other_text: Nessuna etichetta, titolo, virgoletta esterna o scritta aggiuntiva non richiesta.
+  Rules:
+  - La trasformazione deve suggerire il significato della frase anche a immagine piccola.
+  - Disegno e lettering condividono la geometria bitmap anche quando il testo usa moduli più fini.
+  - Se la frase sembra una didascalia staccata, ricava il campo di lettura dalla scena.
+  - Varia soggetto, costruzione e palette nelle nuove interpretazioni.
+  Production:
+    Preferred Mode: imagegen
+    Rationale: >-
+      Genera l'intera card, incluse tutte le parole, con ImageGen integrato.
+      Descrivi la trasformazione, la superficie di lettura, le due scale quando
+      necessarie e il testo esatto. Le griglie sono obiettivi visivi. Non
+      promettere una matrice esatta, una palette indicizzata o un rapporto
+      numerico verificato tra i moduli senza una misura effettiva.
+    Review: >-
+      Controlla la frase sull'originale e osserva la card a circa 320 px.
+      Verifica che si distinguano il soggetto, il passaggio impossibile, le
+      parole e l'eventuale nome. Segnala gli scarti nelle prove comparative
+      e conserva sempre il primo risultato.
+  User Overrides:
+    Format: Ricomponi sagoma e testo senza deformare le lettere.
+    Palette: Conserva colori e ruoli richiesti.
+    Subject: Usa il soggetto scelto e ricava dal suo comportamento il rapporto con la frase.
+    Typography: Rispetta la preferenza esplicita e conserva leggibilità e spaziatura naturale.
+Composition Library: composizioni.yaml

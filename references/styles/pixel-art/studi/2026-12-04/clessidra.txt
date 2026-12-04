@@ -1,0 +1,11 @@
+Create one finished, flat, full-bleed vertical 4:5 Italian quote poster in bold surreal macro pixel art. One impossible event: in a colossal hourglass the sand is a piano keyboard. Individual ivory and black piano keys fall through the narrow waist ONE BY ONE with conspicuous silent gaps. At the bottom they have landed side by side, assembling a short unmistakable piano keyboard with the familiar groups of two and three raised dark keys. In the upper bulb a second short keyboard is coming apart, a few keys slipping from its edge toward the waist. Keep this metamorphosis instantly obvious. No musical notes, no clocks, no people, no scenery.
+
+One imposing hourglass nearly fills a flat vivid tangerine ground. Strong symmetric stepped silhouette, broad horizontal top and bottom bars, deep aubergine glass interiors, tiny sharply placed gold and pale lavender highlights. Wide shoulders and low, wide bulbs leave front-facing dark surfaces inside the glass for lettering. In the top bulb put the enormous ivory words on two lines, above the disintegrating keyboard:
+Il
+silenzio
+In the bottom bulb put the remaining words, above the assembled keyboard:
+ha un
+ritmo.
+These four lines, read from the top down, must give the one exact inscription “Il silenzio ha un ritmo.” Print no quotation marks. Make the first capital I distinct from lowercase l. Preserve the lowercase letters, spaces and final period. Keep the words front-facing and visually dominant with clear space between text and falling keys. No attribution, labels, signature, extra text, frame or mockup.
+
+Envision the whole sheet built on only about 48 square cells across by 60 tall, enlarged with hard nearest-neighbor edges. Each block is visibly large even on a phone. Use a chunky bespoke bitmap alphabet with generous counters, naturally spaced words and a clear dot. Very few colors. Wide stepped diagonals made from chunky square clusters, simple graphic shapes, flat fills, no smooth curves, anti-aliasing, tiny textures, gradients, photorealism or 3D gloss. Render the entire composition including all words in the image.

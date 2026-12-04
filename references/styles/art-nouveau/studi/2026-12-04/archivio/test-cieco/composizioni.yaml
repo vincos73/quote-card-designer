@@ -1,0 +1,62 @@
+Composition Library:
+  Style Name: Art Nouveau
+  Selection:
+    Default: figura-e-medaglione
+    Basis: >-
+      Parti dalla figura laterale con medaglione e cartiglio. Adatta la figura
+      o sostituiscila con un soggetto pertinente conservando il movimento delle
+      linee. Usa la veduta con testata o il gesto oltre il tondo solo su richiesta
+      della composizione o di una variante.
+  Families:
+  - id: figura-e-medaglione
+    Name: Figura laterale, medaglione e cartiglio
+    Use When: Composizione predefinita. Scegli il gesto in base alla frase.
+    Structure: >-
+      Colloca il soggetto su un fianco, davanti a un medaglione lavorato
+      a piccoli motivi. Apri sull'altro lato una finestra più chiara verso
+      una scena lontana. Il bordo della finestra scende e forma il cartiglio
+      della frase. Un drappeggio, un ramo o il profilo della figura accompagna
+      la curva fino alle lettere. Tieni il viso e le mani ben distinti dai fregi.
+    Text Adaptation: >-
+      Per una frase breve concentra il titolo in basso accanto alla figura.
+      Se il testo cresce, alza la soglia della finestra, allarga il cartiglio
+      e ritaglia il soggetto a mezzo busto. Riserva un margine destro al nome.
+    Format Adaptation: >-
+      In verticale prolunga la figura lungo il cartiglio. Nei formati più larghi
+      affianca i due campi e usa il medaglione come cerniera visiva.
+    Variation Axes: [Lato della figura, Direzione dello sguardo, Gesto, Disegno del medaglione]
+  - id: veduta-e-testata-botanica
+    Name: Veduta con testata botanica
+    Use When: Solo su richiesta. Un luogo, un viaggio o il trascorrere del tempo danno corpo alla frase.
+    Structure: >-
+      Fai risalire due tralci dal primo piano ai lati della veduta. In alto
+      intrecciali intorno a un campo di colore sagomato che contiene la frase.
+      Lascia in mezzo un'apertura ampia sul paesaggio. Una strada, un riflesso
+      o una successione di piani guida l'occhio dalla scena vicina all'orizzonte.
+    Text Adaptation: >-
+      Per poche parole disegna una testata larga con una sola inflessione.
+      Per più righe abbassa l'orizzonte, sposta i fiori verso i bordi e lascia
+      scendere la testata nel cielo. Mantieni la frase in un solo campo.
+    Format Adaptation: >-
+      In verticale sviluppa i tralci e la profondità della veduta. In quadrato
+      apri gli angoli. In orizzontale allarga il panorama e raccogli la testata
+      verso il lato con più cielo libero.
+    Variation Axes: [Stagione, Specie botanica, Punto di vista, Percorso nella veduta]
+  - id: gesto-oltre-il-tondo
+    Name: Gesto oltre il tondo
+    Use When: Solo su richiesta. La frase suggerisce slancio, ritmo, sorpresa o una pausa nel movimento.
+    Structure: >-
+      Racchiudi la scena in un grande tondo. Fai uscire dal suo profilo
+      un gesto leggibile, come un'ala, un braccio o un tratto di stoffa.
+      Accentua la diagonale con una massa di colore vivo. Lascia che la sua
+      curva di ritorno conduca alla frase, disegnata in grande nella parte
+      bassa. Mantieni visibile il tratto in cui il soggetto supera il bordo.
+    Text Adaptation: >-
+      Per poche parole ingrandisci il gruppo più espressivo. Per una frase
+      lunga apri una base larga e continua, sposta in alto il punto di uscita
+      e riduci i riccioli delle lettere. Conserva l'ordine naturale di lettura.
+    Format Adaptation: >-
+      In verticale fai scendere la diagonale verso la base. In quadrato
+      decentra il tondo. In orizzontale prolunga il gesto di lato verso
+      il titolo, mantenendo le parole ancorate al margine inferiore.
+    Variation Axes: [Direzione, Istante del gesto, Punto di uscita, Contrasto cromatico]

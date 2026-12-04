@@ -1,0 +1,16 @@
+Create one finished full-bleed portrait 4:5 Italian quote poster in surreal macro pixel art. An ordinary city street peels up like the corner of a carpet, revealing an enormous awake human eye set into the earth beneath it. A single tiny coral-clad pedestrian has stopped and lifts the asphalt edge to look underneath. The huge eye looks back up at the tiny walker. One instantly comprehensible impossible gesture. No extra symbols.
+
+Design the page almost straight overhead. A very broad deep petrol street runs vertically from the top, with narrow hints of blocky mint pavement and tiny roof edges on the outer sides. This expanse of street provides one calm frontal surface for the inscription, occupying the upper three fifths. No panel around the text. Near the bottom the street bends up along a strong diagonal, showing the bright coral underside of the rolled asphalt. The small walker stands at the raised edge, far below the last line of text. Beneath this fold a single enormous almond-shaped ivory eye with a turquoise iris and midnight pupil fills the exposed lower part of the page. Preserve the familiar silhouette of an eye and the unmistakable thickness and curling edge of the lifted street. A few short dashed painted lane markings at the curl and at the very top can signal asphalt, well away from the letters. Very limited palette of dark petrol, mint, turquoise, ivory and hot coral.
+
+On the flat dark upper street render the following exact Italian text once, in a generous, bold, warm ivory bitmap type, left aligned with a naturally ragged right edge. Fit these lines comfortably across the street, without perspective distortion. The line breaks are for layout:
+A volte basta
+rallentare per
+accorgersi di ciò che,
+passando ogni giorno
+nello stesso posto,
+avevamo smesso
+di vedere.
+
+Preserve all 19 words, the grave accent on ò, both commas, the initial capital A, lowercase elsewhere, and the final period. No quotation marks, signs, street names, author, logos, decorative writing or other text. Keep the letters very readable at phone scale with open counters, crisp punctuation, clear natural word spacing and quiet margins.
+
+Use two nested bitmap scales. The entire illustration is chunky, built on about 64 big square cells across the whole poster. Strong stair steps visible on the fold, eye and silhouette. Use just enough blocks to tell the story. Give ONLY the lettering roughly twice the linear resolution, with each text pixel about half the side of an illustration block. Maintain strong, substantial letter size. All edges are sharply stepped as when enlarging a tiny bitmap with nearest-neighbor sampling. No smooth outlines, glossy shading, soft transitions, noise, intricate scenery, gradients or mockup. Render the complete card including text.

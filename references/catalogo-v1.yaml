@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.10
+catalog_version: 0.5.11
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -1682,13 +1682,17 @@ styles:
   aliases:
   - déco
   - art déco
-  summary: Geometrie ornamentali, ventagli, gradoni e linee streamline dialogano con lettering geometrico
-    e composizioni eleganti.
+  - manifesto art déco
+  summary: Un cartiglio a gradoni accoglie la frase in lettere geometriche color champagne. Gli oggetti
+    in primo piano ne raccontano il significato.
   tags:
   - ventagli
   - gradoni
-  - geometria ornamentale
-  - streamline
+  - lettering geometrico
+  - natura morta
+  - manifesto illustrato
+  - anni trenta
+  - oro
   profile: references/styles/art-deco/profilo.yaml
 - id: art-nouveau
   family: illustrazione-decorazione
@@ -1697,12 +1701,18 @@ styles:
   - liberty
   - stile liberty
   - stile floreale
-  summary: Linee sinuose, natura stilizzata e lettering organico integrano la frase con figure originali
-    e campi ornamentali fluidi.
+  - belle époque
+  - belle epoque
+  summary: Una figura laterale interpreta la frase con un gesto. Il medaglione botanico, il paesaggio
+    e le lettere sinuose si intrecciano in un manifesto della Belle Époque.
   tags:
-  - linee sinuose
+  - liberty
+  - linea sinuosa
   - botanica
-  - ornamento floreale
+  - manifesto illustrato
+  - figura allegorica
+  - medaglione
+  - litografia
   profile: references/styles/art-nouveau/profilo.yaml
 - id: pixel-art
   family: cultura-digitale
@@ -1710,13 +1720,17 @@ styles:
   aliases:
   - grafica a pixel
   - grafica a 8 bit
-  summary: Lettering bitmap, sprite e scene a pixel costruiscono la frase, fra percorsi a piattaforme,
-    oggetti originali e palette limitate.
+  - pixel art surreale
+  - surreal pixel art
+  summary: Una trasformazione impossibile crea lo spazio per le parole. Il disegno usa pixel medio-grandi
+    e il lettering bitmap può adottare una griglia più fine per le frasi lunghe.
   tags:
   - pixel
-  - sprite
-  - arcade
   - bitmap
+  - surrealismo
+  - metamorfosi
+  - cambi di scala
+  - 8 bit
   - 16 bit
   profile: references/styles/pixel-art/profilo.yaml
 - id: cartographic-editorial

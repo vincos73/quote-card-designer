@@ -1,5 +1,5 @@
 {
-  "version": "0.5.10",
+  "version": "0.5.11",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -1742,45 +1742,87 @@
     },
     {
       "id": "art-deco",
-      "exampleLabel": "1 · Ventaglio assiale · verde e oro",
+      "exampleLabel": "1 · Chiave e portici · testo lungo",
       "availability": "included",
       "asset": "assets/art-deco.jpg",
       "width": 800,
       "height": 1000,
       "index": 92,
       "name": "Art Deco",
-      "aliases": [],
-      "summary": "Geometrie ornamentali, ventagli, gradoni e linee streamline dialogano con lettering geometrico e composizioni eleganti.",
+      "aliases": [
+        "déco",
+        "art déco",
+        "manifesto art déco"
+      ],
+      "summary": "Un cartiglio a gradoni accoglie la frase in lettere geometriche color champagne. Gli oggetti in primo piano ne raccontano il significato.",
       "family": "illustrazione-decorazione",
-      "familyName": "Illustrazione e decorazione"
+      "familyName": "Illustrazione e decorazione",
+      "tags": [
+        "ventagli",
+        "gradoni",
+        "lettering geometrico",
+        "natura morta",
+        "manifesto illustrato",
+        "anni trenta",
+        "oro"
+      ]
     },
     {
       "id": "art-nouveau",
-      "exampleLabel": "1 · Botanica e lettering · senza figura",
+      "exampleLabel": "1 · Figura e pendolo · medaglione botanico",
       "availability": "included",
       "asset": "assets/art-nouveau.jpg",
       "width": 800,
       "height": 1000,
       "index": 93,
       "name": "Art Nouveau",
-      "aliases": [],
-      "summary": "Linee sinuose, natura stilizzata e lettering organico integrano la frase con figure originali e campi ornamentali fluidi.",
+      "aliases": [
+        "liberty",
+        "stile liberty",
+        "stile floreale",
+        "belle époque",
+        "belle epoque"
+      ],
+      "summary": "Una figura laterale interpreta la frase con un gesto. Il medaglione botanico, il paesaggio e le lettere sinuose si intrecciano in un manifesto della Belle Époque.",
       "family": "illustrazione-decorazione",
-      "familyName": "Illustrazione e decorazione"
+      "familyName": "Illustrazione e decorazione",
+      "tags": [
+        "liberty",
+        "linea sinuosa",
+        "botanica",
+        "manifesto illustrato",
+        "figura allegorica",
+        "medaglione",
+        "litografia"
+      ]
     },
     {
       "id": "pixel-art",
-      "exampleLabel": "1 · Piattaforme · dal passo al salto",
+      "exampleLabel": "1 · Strada · uno sguardo sotto l’asfalto",
       "availability": "included",
       "asset": "assets/pixel-art.jpg",
       "width": 800,
       "height": 1000,
       "index": 94,
       "name": "Pixel Art",
-      "aliases": [],
-      "summary": "Lettering bitmap, sprite e scene a pixel costruiscono la frase, fra percorsi a piattaforme, oggetti originali e palette limitate.",
+      "aliases": [
+        "grafica a pixel",
+        "grafica a 8 bit",
+        "pixel art surreale",
+        "surreal pixel art"
+      ],
+      "summary": "Una trasformazione impossibile crea lo spazio per le parole. Il disegno usa pixel medio-grandi e il lettering bitmap può adottare una griglia più fine per le frasi lunghe.",
       "family": "cultura-digitale",
-      "familyName": "Interfacce e cultura digitale"
+      "familyName": "Interfacce e cultura digitale",
+      "tags": [
+        "pixel",
+        "bitmap",
+        "surrealismo",
+        "metamorfosi",
+        "cambi di scala",
+        "8 bit",
+        "16 bit"
+      ]
     },
     {
       "id": "cartographic-editorial",

@@ -1,0 +1,27 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 73,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_557e4ee446f48191931eb0fb7f97c3be",
+  "commit_sha": "9cf849de6e6794fbc29ab2bdf0c24b3d3dcd00ca",
+  "deployment_id": "appgdep_6b12e839148c8191995001afe25e0108",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-04T16:20:25.624234+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.11",
+  "styles": 139,
+  "previews": 332,
+  "categories": 11,
+  "archive_sha256": "sha256:1a3b95c14ac5920fea15f6a8c58261cb86437f84c4785c7a48ffaafd2954fb27",
+  "archive_file_count": 621,
+  "previous_version": 72,
+  "updated_styles": [
+    "pixel-art",
+    "art-deco",
+    "art-nouveau"
+  ],
+  "local_archive_sha256": "sha256:97fc1583cd6dae7b23912a18391cb5ae3046578960bf4c451a6cdd43d3dface3",
+  "qa_report": "../releases/0.5.11-qa.json"
+}

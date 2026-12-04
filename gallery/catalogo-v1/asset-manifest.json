@@ -1,7 +1,7 @@
 {
-  "catalog_version": "2026-12-01",
-  "v1_catalog_version": "0.5.10",
-  "generated_at_utc": "2026-12-01T18:51:06.409965+00:00",
+  "catalog_version": "2026-12-04",
+  "v1_catalog_version": "0.5.11",
+  "generated_at_utc": "2026-12-04T16:13:10.469705+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
   "release_candidate_count": 111,
   "release_candidate_ids": [
@@ -1120,42 +1120,45 @@
     },
     {
       "style_id": "art-deco",
-      "source_gallery_asset": "assets/art-deco.jpg",
-      "source_kind": "existing_gallery_preview",
-      "source_image": "references/styles/art-deco/gallery-v60/art-deco.jpg",
-      "source_image_sha256": "8e69ad2259eb32b95cd4411af47c525526fb802f2987a896034faa11db1912fb",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/art-deco/studi/2026-12-04/equilibrio.png",
+      "source_image_sha256": "8384d5f61e12f096468c7b3ba95c9bac6047fe75fe81022bec209075fcf8886d",
       "featured_example": 1,
       "asset_path": "assets/art-deco.jpg",
-      "asset_sha256": "c10693c642948e59c8c689aaf7d224696c84610c80e292a56b167d9dbb1717c1",
+      "asset_sha256": "212a85198dd619b3181d8e2bf8ffb2b02dd30b7f280a3f1a185f4ec81bdb40db",
       "asset_width": 800,
       "asset_height": 1000,
-      "asset_bytes": 136177
+      "asset_bytes": 359892,
+      "source_image_width": 1122,
+      "source_image_height": 1402
     },
     {
       "style_id": "art-nouveau",
-      "source_gallery_asset": "assets/art-nouveau.jpg",
-      "source_kind": "existing_gallery_preview",
-      "source_image": "references/styles/art-nouveau/gallery-v60/art-nouveau.jpg",
-      "source_image_sha256": "28b4a176a07f1d87228a2eed7902f0c1f24cb15850ce1a3f6c6ed2b3db7cb239",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/art-nouveau/studi/2026-12-04/pendolo.png",
+      "source_image_sha256": "07145ac0bed2a8b2920651ab1f854b33a2235f68ca081e5f7395189a2ee91efb",
       "featured_example": 1,
       "asset_path": "assets/art-nouveau.jpg",
-      "asset_sha256": "447e53086652369b6b08c4412e0921e7ef0abfac878337a1884ef21ec15354e4",
+      "asset_sha256": "9b4f546b1a476c36655ff9c480626ecc4c5ea88729882b8f83850e14bceb4235",
       "asset_width": 800,
       "asset_height": 1000,
-      "asset_bytes": 149468
+      "asset_bytes": 540646,
+      "source_image_width": 1122,
+      "source_image_height": 1402
     },
     {
       "style_id": "pixel-art",
-      "source_gallery_asset": "assets/pixel-art.jpg",
-      "source_kind": "existing_gallery_preview",
-      "source_image": "references/styles/pixel-art/gallery-v60/pixel-art.png",
-      "source_image_sha256": "652697cd82b22d24dc5909c6eeecaea6325c84720e96d91c995c7a39540fdbc8",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/pixel-art/studi/2026-12-04/strada.png",
+      "source_image_sha256": "c86475dc7cf8d52c7663f34960b3253c033e40c1a40c42a0d03b52169cc35572",
       "featured_example": 1,
       "asset_path": "assets/pixel-art.jpg",
-      "asset_sha256": "bfe1d2ee664b1a1b3d57591fb3965d32739df2bcceb20699d8fae2e3721129d4",
+      "asset_sha256": "23773a4f8f032aeffa59f973e191201d2d1de8874d90a499b00262c0fbd50641",
       "asset_width": 800,
       "asset_height": 1000,
-      "asset_bytes": 105985
+      "asset_bytes": 229129,
+      "source_image_width": 1122,
+      "source_image_height": 1402
     },
     {
       "style_id": "cartographic-editorial",
@@ -1388,16 +1391,16 @@
     }
   ],
   "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4",
-  "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte. Dynamic Gradient usa ora il nuovo asset nativo DG7, registrato per singola voce.",
+  "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte. Dynamic Gradient usa ora il nuovo asset nativo DG7, registrato per singola voce. Per le revisioni successive si veda la provenienza della singola immagine.",
   "local_release_update": {
-    "version": "0.5.9",
-    "base_version": "0.5.8",
-    "base_commit": "5aad3bdd8b9c130a5513856c9061d39360fcdbff",
-    "release_commit": null,
+    "version": "0.5.11",
+    "base_version": "0.5.10",
+    "base_commit": "42ef6a4fb1fd1cbd435c0b8f3992cdaa4a8b9f4d",
     "new_style_ids": [],
     "updated_style_ids": [
-      "dynamic-gradient"
-    ],
-    "published": false
+      "art-deco",
+      "art-nouveau",
+      "pixel-art"
+    ]
   }
 }

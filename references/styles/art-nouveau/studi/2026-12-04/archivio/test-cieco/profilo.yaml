@@ -1,0 +1,107 @@
+Design Style:
+  Name: Art Nouveau
+  Status: Studio locale del 4 dicembre 2026. Direzione scelta per il manifesto della Belle Époque.
+  Concept: >-
+    Affida il senso della frase a un gesto o a una relazione visibile.
+    Disponi una figura di lato, un medaglione botanico dietro di lei e una
+    veduta sul lato opposto. Una curva passa dalla figura al cartiglio chiaro
+    sotto la veduta e ritorna nei terminali delle lettere scure.
+  Default Composition: >-
+    Usa figura-e-medaglione anche quando cambiano soggetto, formato o lunghezza.
+    Riserva veduta-e-testata-botanica e gesto-oltre-il-tondo a una richiesta
+    esplicita di variante.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto illustrato frontale a piena pagina, ricomposto per il formato richiesto.
+  Mood: [Narrativo, Fluido, Sensibile, Teatrale]
+  Color Palette:
+    Fixed Colors: false
+    Starting Colors:
+      Carta lasciata a vista: '#F4E6C6'
+      Contorni e ombre: '#28221F'
+      Cartiglio celadon: '#D9D9B8'
+      Lettere melanzana: '#502137'
+      Foglie salvia: '#8D9F7B'
+      Lontananza blu pervinca: '#7B86A8'
+      Luce ocra chiara: '#F1C584'
+      Piccoli accenti corallo: '#D7745D'
+    Adaptation: >-
+      Parti dal contrasto tra il primo piano caldo e la lontananza fresca.
+      Se cambi tinte mantieni le lettere ben distinte dal cartiglio e il
+      gesto leggibile sulla veduta. Per la variante teatrale puoi aumentare
+      la saturazione del soggetto e della parola dominante.
+  Typography:
+    Quote: >-
+      Nel cartiglio fai della frase una grande massa d'inchiostro scuro.
+      Scegli pochi terminali da prolungare nei vuoti tra le righe.
+      Disegna lettere da manifesto, con fusti morbidi, terminali svasati,
+      occhielli aperti e un ritmo lievemente irregolare. Riprendi una curva
+      della scena in un'iniziale o nella coda di una lettera. Conserva
+      maiuscole e minuscole del testo. Usa i profili a doppio inchiostro
+      soltanto a un corpo che lasci distinguere i tratti.
+    Hierarchy: >-
+      Lascia che le righe abbiano lunghezze diverse. Segui i gruppi di senso,
+      conservando proporzioni, spaziatura ottica naturale e spazi fra parole
+      chiari. Sagoma il cartiglio intorno alle righe. Proteggi accenti,
+      discendenti e punteggiatura dal contatto con foglie, capelli e fregi.
+    Attribution: >-
+      Solo se fornita o verificata, leggibile, più piccola e leggera,
+      allineata a destra sotto la frase. Se manca, ricomponi il cartiglio.
+  Layout:
+    Default: >-
+      Lascia che il soggetto attraversi in altezza un lato della pagina.
+      Dietro il suo profilo disegna un disco di foglie o semi ripetuti.
+      Sul lato opposto apri in alto una veduta e in basso un cartiglio ampio.
+      Collega le due zone con la curva del gesto e chiudi il perimetro con
+      un intreccio leggero. Puoi invertire i lati secondo lo sguardo e le parole.
+    Connection: >-
+      Disegna una curva lunga e riconoscibile, per esempio uno stelo che
+      diventa bordo, un lembo di veste che chiude il medaglione o una scia
+      che accompagna il titolo. Alterna tratti tesi e riccioli brevi.
+      Lascia ampio e quieto il campo delle parole.
+    Depth: >-
+      Distingui il primo piano con contorni marcati e sovrapposizioni.
+      Per aprire una veduta, alleggerisci progressivamente segno e colore.
+      Raccogli il dettaglio minuto in zone precise, per esempio gli angoli
+      o un'aureola, così che la scena resti leggibile da lontano.
+  Imagery:
+    Selection: >-
+      Scegli il luogo, il soggetto e l'azione dal significato delle parole
+      e dalle indicazioni ricevute. Se usi piante, disegna una specie
+      riconoscibile e varia boccioli, fiori, foglie e orientamento lungo
+      il ramo. Se usi una figura, inventa postura, volto e abito adatti
+      alla scena. Anche un animale o un oggetto possono guidare il movimento.
+    Adaptation: >-
+      Varia il gesto e il paesaggio insieme alla frase. Per l'attesa, un profilo
+      può affacciarsi verso una strada vuota. Per un'idea che germoglia, un
+      ramo in boccio può prendere il posto della figura e incurvarsi sopra
+      un campo arato. Se il soggetto è inanimato, usa il suo profilo come asse
+      laterale e ricava dal materiale o dal contesto il motivo del medaglione.
+    Ornament: >-
+      Specchia l'ossatura di un bordo quando serve equilibrio. Varia i
+      dettagli ai due lati. Usa tralci, intrecci e rosette nei punti in cui
+      raccordano due superfici o accompagnano una svolta dello sguardo.
+  Effects:
+    Print: >-
+      Usa campiture di inchiostro opaco su carta chiara, contorni disegnati
+      con variazioni di spessore, tratteggio locale e leggere irregolarità
+      nelle grandi superfici. Conserva nitido il bordo delle lettere.
+    Exclusions: Evita pieghe, strappi, macchie di invecchiamento e fotografie di manifesti appesi.
+  Rules:
+    - Riproduci la frase esatta una sola volta, con accenti e punteggiatura originali.
+    - Includi la firma personale solo su richiesta, distinta dall'attribuzione e allineata a destra.
+    - Ometti date, prezzi, marchi, crediti tipografici e altre scritte estranee alla richiesta.
+    - Costruisci una scena originale e usa solo gli ornamenti che servono alla composizione.
+    - Rispetta le preferenze esplicite su formato, soggetto, colori, composizione e tipografia.
+  Production:
+    Preferred Mode: imagegen
+    Direction: >-
+      Genera con ImageGen l'intera composizione, lettering compreso. Descrivi
+      la scena, il percorso della curva, il campo delle parole, la palette
+      e il testo esatto. Genera dalle istruzioni testuali. Allega immagini di
+      riferimento solo su richiesta.
+    Review: >-
+      Confronta la frase con l'originale. Controlla l'anatomia e le sovrapposizioni.
+      A circa 320 px di larghezza verifica la lettura delle parole e dell'eventuale
+      nome, il gesto o la profondità della veduta e il raccordo con il titolo.
+Composition Library: composizioni.yaml

@@ -1,4 +1,14 @@
-# Gallery di sviluppo · stato del 29 ottobre 2026
+# Gallery di sviluppo
+
+## Pixel Art, Art Déco e Art Nouveau · 4 dicembre 2026
+
+La skill 0.5.11 e il catalogo pubblico Sites 12 mantengono 111 stili. Surreal Pixel Art diventa il profilo di Pixel Art. Art Déco adotta la terza versione per i testi lunghi. Art Nouveau riprende la prova D. Per ogni stile, `PROVENIENZA.md` rimanda agli esempi, ai prompt e ai materiali precedenti in `studi/2026-12-04/`.
+
+La libreria di sviluppo Sites 73 mantiene l’accesso riservato. Le tre schede aggiornate mostrano tre esempi ciascuna. Le altre 136 schede restano quelle della versione 72. La libreria online contiene così 332 anteprime per 139 stili. La build completa dai sorgenti contiene 338 anteprime per gli stessi 139 stili. Le differenze preesistenti riguardano Optical e Dynamic Gradient, che ha sei immagini in più nella build completa.
+
+Per riprodurre la versione online, partire dalla versione 72 e sostituire solo i tre articoli HTML, le nove immagini e il conteggio. Conservare gli studi e i confronti già presenti sul sito. Per aggiornare una skill installata su un altro computer usare lo ZIP della release.
+
+[Note e archivio](../releases/0.5.11.md) · [Catalogo](../gallery/catalogo-v1/pubblicazione-v12.json) · [Libreria](../gallery/pubblicazione-v73.json) · [Verifiche](../releases/0.5.11-qa.json)
 
 ## Gallery versione 61 · candidature e nomi · 29 ottobre 2026
 

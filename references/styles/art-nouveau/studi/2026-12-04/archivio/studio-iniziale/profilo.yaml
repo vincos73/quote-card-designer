@@ -1,0 +1,86 @@
+Design Style:
+  Name: Art Nouveau
+  Status: Proposta locale del 4 dicembre 2026 per il manifesto della Belle Époque.
+  Concept: >-
+    Immagina la frase come il titolo di un'affiche illustrata. Metti in scena
+    un luogo, un'attesa o un gesto che le dia senso. Segui una curva che nasce
+    nell'immagine, cambia spessore e disegna il contorno delle parole. Conserva
+    la vitalità del segno a mano e il colore delle stampe litografiche.
+  Canvas:
+    Ratio: '4:5'
+    Output: Manifesto illustrato frontale a piena pagina, ricomposto per il formato richiesto.
+  Mood: [Narrativo, Fluido, Sensibile, Teatrale]
+  Color Palette:
+    Fixed Colors: false
+    Starting Colors:
+      Carta lasciata a vista: '#F4E6C6'
+      Contorni e ombre: '#28221F'
+      Vegetazione o cartiglio: '#8D9F7B'
+      Lontananza: '#8BABB4'
+      Luce: '#E6B04C'
+      Accento di scena: '#9E283B'
+    Adaptation: >-
+      Scegli un sottoinsieme o sostituisci le tinte mantenendo i ruoli.
+      Per una veduta schiarisci i piani lontani. Per una figura raccolta
+      avvicina le tinte e conserva un accento. Per un gesto teatrale accosta
+      una grande massa satura al nero dell'inchiostro e al chiaro della carta.
+  Typography:
+    Quote: >-
+      Disegna lettere da manifesto, con fusti morbidi, terminali svasati,
+      occhielli aperti e un ritmo lievemente irregolare. Riprendi una curva
+      della scena in un'iniziale o nella coda di una lettera. Conserva
+      maiuscole e minuscole del testo. Usa i profili a doppio inchiostro
+      soltanto a un corpo che lasci distinguere i tratti.
+    Hierarchy: >-
+      Lascia che le righe abbiano lunghezze diverse. Segui i gruppi di senso,
+      conservando proporzioni, spaziatura ottica naturale e spazi fra parole
+      chiari. Sagoma il cartiglio intorno alle righe. Proteggi accenti,
+      discendenti e punteggiatura dal contatto con foglie, capelli e fregi.
+    Attribution: >-
+      Solo se fornita o verificata, leggibile, più piccola e leggera,
+      allineata a destra sotto la frase. Se manca, ricomponi il cartiglio.
+  Layout:
+    Connection: >-
+      Disegna una curva lunga e riconoscibile, per esempio uno stelo che
+      diventa bordo, un lembo di veste che chiude il medaglione o una scia
+      che accompagna il titolo. Alterna tratti tesi e riccioli brevi.
+      Lascia ampio e quieto il campo delle parole.
+    Depth: >-
+      Distingui il primo piano con contorni marcati e sovrapposizioni.
+      Per aprire una veduta, alleggerisci progressivamente segno e colore.
+      Raccogli il dettaglio minuto in zone precise, per esempio gli angoli
+      o un'aureola, così che la scena resti leggibile da lontano.
+  Imagery:
+    Selection: >-
+      Scegli il luogo, il soggetto e l'azione dal significato delle parole
+      e dalle indicazioni ricevute. Se usi piante, disegna una specie
+      riconoscibile e varia boccioli, fiori, foglie e orientamento lungo
+      il ramo. Se usi una figura, inventa postura, volto e abito adatti
+      alla scena. Anche un animale o un oggetto possono guidare il movimento.
+    Ornament: >-
+      Specchia l'ossatura di un bordo quando serve equilibrio. Varia i
+      dettagli ai due lati. Usa tralci, intrecci e rosette nei punti in cui
+      raccordano due superfici o accompagnano una svolta dello sguardo.
+  Effects:
+    Print: >-
+      Usa campiture di inchiostro opaco su carta chiara, contorni disegnati
+      con variazioni di spessore, tratteggio locale e leggere irregolarità
+      nelle grandi superfici. Conserva nitido il bordo delle lettere.
+    Exclusions: Evita pieghe, strappi, macchie di invecchiamento e fotografie di manifesti appesi.
+  Rules:
+    - Riproduci la frase esatta una sola volta, con accenti e punteggiatura originali.
+    - Includi la firma personale solo su richiesta, distinta dall'attribuzione e allineata a destra.
+    - Ometti date, prezzi, marchi, crediti tipografici e altre scritte estranee alla richiesta.
+    - Costruisci una scena originale e usa solo gli ornamenti che servono alla composizione.
+    - Rispetta le preferenze esplicite su formato, soggetto, colori, composizione e tipografia.
+  Production:
+    Preferred Mode: imagegen
+    Direction: >-
+      Genera con ImageGen l'intera composizione, lettering compreso. Descrivi
+      la scena, il percorso della curva, il campo delle parole, la palette
+      e il testo esatto. Il profilo si può usare da solo.
+    Review: >-
+      Confronta la frase con l'originale. Controlla l'anatomia e le sovrapposizioni.
+      A circa 320 px di larghezza verifica la lettura delle parole e dell'eventuale
+      nome, il gesto o la profondità della veduta e il raccordo con il titolo.
+Composition Library: composizioni.yaml

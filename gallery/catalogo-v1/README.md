@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-Il catalogo pubblico usa l’interfaccia Indice svizzero e mostra **111 stili in 11 categorie** della skill **0.5.10**, pubblicati il 3 dicembre 2026 con Sites versione 11. [Catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) · [Ricevuta Sites](pubblicazione-v11.json)
+Il [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) mostra **111 stili in 11 categorie** della skill **0.5.11**. La [versione 12 di Sites](pubblicazione-v12.json), pubblicata il 4 dicembre 2026, mantiene l’accesso pubblico e l’interfaccia Indice svizzero.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
@@ -59,3 +59,7 @@ L’anteprima di Optical mostra la prova Hidden Typography a onde in bianco e ne
 La versione Sites 11 sostituisce la versione 10, che mostrava i dati della 0.5.8. Il dominio, il layout, il logo, il font Archivo e la politica di accesso pubblico alla revisione 2 restano invariati. Sono conservati anche i cinque URL delle anteprime già raggiungibili che non figurano nell’indice V1.
 
 Entrambi i test sono passati sulla build locale prima della pubblicazione. Sul sito pubblico, `release-0.5.10.cjs` ha verificato i 111 stili, le 11 categorie e i checksum delle 111 anteprime. La prima esecuzione e il primo tentativo successivo di `browser.cjs` si sono fermati al conteggio delle schede subito dopo il clic su «Tutti gli stili». Il test ora attende che il catalogo completo inizi a mostrare le schede. Dopo la correzione, entrambi i test sono passati di nuovo in locale e sul dominio pubblico. [Rapporto QA](../../releases/0.5.10-qa.json)
+
+## Pubblicazione 0.5.11 · 4 dicembre 2026
+
+[Confronto diretto fra Pixel Art, Art Déco e Art Nouveau](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=pixel-art,art-deco,art-nouveau). Le tre schede hanno nuove descrizioni e anteprime. Gli identificativi rimangono stabili. I test `browser.cjs` e `release-0.5.11.cjs` sono passati in locale e sul sito, compreso il confronto dei 111 JPEG con il manifesto. [Verifiche](../../releases/0.5.11-qa.json)
