@@ -1,5 +1,5 @@
 {
-  "version": "0.5.12",
+  "version": "0.5.13",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -2094,6 +2094,30 @@
       "asset": "assets/code-veil.jpg",
       "width": 800,
       "height": 1000
+    },
+    {
+      "id": "spec-sheet",
+      "index": 110,
+      "name": "Spec Sheet",
+      "aliases": [
+        "scheda tecnica editoriale",
+        "tavola di dettaglio"
+      ],
+      "summary": "Una frase e un soggetto osservato a due scale su una griglia asimmetrica. L'ingrandimento isola una svolta, un intreccio o uno scarto fra moduli.",
+      "family": "disegno-tecnico",
+      "familyName": "Disegno tecnico e wireframe",
+      "exampleLabel": "3 · Trama · i fili dello strappo",
+      "availability": "included",
+      "asset": "assets/spec-sheet.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "griglia editoriale",
+        "diagramma",
+        "dettaglio ingrandito",
+        "micrografica",
+        "tipografia"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **109 stili in 11 categorie** della skill **0.5.12**. L’interfaccia è Indice svizzero.
+I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **110 stili in 11 categorie** della skill **0.5.13**. L’interfaccia è Indice svizzero.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
@@ -71,3 +71,9 @@ Entrambi i test sono passati sulla build locale prima della pubblicazione. Sul s
 Sport, Food e Civic restano nella libreria di sviluppo. Le tre anteprime pubbliche precedenti sono in [archivio](archivio/0.5.11/). Se la directory di destinazione contiene ancora copie identiche di queste anteprime, la build le elimina dall’output. Il test [release-0.5.12.cjs](tests/release-0.5.12.cjs) controlla la selezione, le ricerche Blueprint, il filtro per categoria e gli hash dei 109 JPEG.
 
 Sites ha pubblicato la versione 13 con lo stesso accesso pubblico. I test sul dominio hanno verificato la ricerca, i filtri e tutte le 109 immagini. [Ricevuta](pubblicazione-v13.json) · [Verifiche](../../releases/0.5.12-qa.json)
+
+## Spec Sheet · 0.5.13 · 5 dicembre 2026
+
+[Spec Sheet, Blueprint e Digital Blueprint a confronto](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=spec-sheet,blueprint,digital-blueprint). La nuova anteprima di Spec Sheet deriva dal PNG ImageGen di Trama, il terzo esempio della libreria. Il manifesto registra la provenienza e gli hash del PNG e del JPEG. Le 109 anteprime precedenti sono invariate.
+
+La [versione 14 di Sites](pubblicazione-v14.json) mantiene l’accesso pubblico. Il test [release-0.5.13.cjs](tests/release-0.5.13.cjs) controlla selezione, ricerca per nome e alias, anteprime e impronte delle 110 immagini. [Verifiche](../../releases/0.5.13-qa.json)

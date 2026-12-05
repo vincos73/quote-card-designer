@@ -1,5 +1,13 @@
 # Gallery di sviluppo
 
+## Spec Sheet · 5 dicembre 2026
+
+La skill 0.5.13 e il catalogo pubblico Sites 14 offrono **110 stili in 11 categorie**. Spec Sheet entra con il profilo e le tre composizioni già presenti nella libreria. Trama resta l’anteprima principale. Surreal Editorial e Screened Forms restano in sviluppo.
+
+La libreria riservata Sites 75 mantiene **140 stili e 336 immagini**. Il filtro della release seleziona 110 stili e gli altri 30 restano in sviluppo. La build completa genera 342 anteprime. Per riprodurre la versione online, conserva le varianti di Optical e Dynamic Gradient e gli studi già presenti sul sito. Gli accessi di entrambi i siti sono invariati.
+
+Per aggiornare un altro computer, usa lo ZIP della release. [Note della release](../releases/0.5.13.md) · [Catalogo](../gallery/catalogo-v1/pubblicazione-v14.json) · [Libreria](../gallery/pubblicazione-v75.json) · [Verifiche](../releases/0.5.13-qa.json)
+
 ## Blueprint e Digital Blueprint · 5 dicembre 2026
 
 La skill 0.5.12 e il catalogo pubblico Sites 13 offrono **109 stili in 11 categorie**. Blueprint indica la cianografia su carta. Digital Blueprint usa la tavola CAD con testo monospaziato bianco. Sport, Food e Civic restano nella libreria di sviluppo e sono esclusi dalla release.

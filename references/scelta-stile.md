@@ -41,6 +41,10 @@ precedenza a quella voce rispetto a una semplice corrispondenza nei tag.
 Per «Blueprint» usa la cianografia su carta, con inchiostro avorio e
 correzioni a matita rossa. Per «Digital Blueprint» o «Blueprint digitale»
 usa la tavola CAD con citazione bianca monospaziata e disegno separato.
+Per «Spec Sheet» o «tavola di dettaglio» scegli la tavola editoriale
+su fondo chiaro che affianca alla vista d’insieme un particolare ingrandito.
+Per esempio, nel disegno di uno strappo si distinguono i lembi di stoffa
+e nel dettaglio si vedono i fili che ancora li tengono insieme.
 
 Prima di raccomandare o selezionare uno stile, leggi l'intero profilo indicato
 dal suo campo `profile`. Fallo per ogni proposta, comprese le alternative;

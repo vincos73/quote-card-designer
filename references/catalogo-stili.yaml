@@ -151,7 +151,8 @@ release_selection:
   - editorial-matrix
   - ascii-metamorphosis
   - code-veil
-  catalog_version: 0.5.12
+  - spec-sheet
+  catalog_version: 0.5.13
 styles:
 - id: dada-black
   release_candidate: true
@@ -5177,7 +5178,7 @@ styles:
 - id: spec-sheet
   name: Spec Sheet
   family: disegno-tecnico
-  release_candidate: false
+  release_candidate: true
   v1_shortlisted: false
   production_mode: generative
   aliases: [scheda tecnica editoriale, tavola di dettaglio]

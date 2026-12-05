@@ -2,7 +2,7 @@
 name: quote-card-designer
 description: "Crea o modifica quote card artistiche da frasi, testi o articoli, preservando la citazione. Aiuta a esplorare e scegliere gli stili disponibili."
 metadata:
-  version: "0.5.12"
+  version: "0.5.13"
 ---
 
 # Quote Card Designer
@@ -78,7 +78,7 @@ conversazione continua.
 - Per un testo lungo fornito, applica lo stesso processo editoriale e proponi
   un passaggio letterale prima di creare, salvo delega esplicita.
 - Risolvi nomi e alias nel [catalogo V1 incluso](references/catalogo-v1.yaml),
-  che fa fede per i 109 stili disponibili. Leggi il profilo YAML completo di
+  che fa fede per i 110 stili disponibili. Leggi il profilo YAML completo di
   ciascuno stile proposto e usa quello scelto per la generazione. Conserva le
   personalizzazioni esplicite. Se lo stile richiesto non è disponibile,
   spiega il limite e presenta le tre proposte dal catalogo attivo.

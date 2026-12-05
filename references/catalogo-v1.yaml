@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.12
+catalog_version: 0.5.13
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -2002,3 +2002,18 @@ styles:
   - editoriale
   - fotografia digitale
   profile: references/styles/code-veil/profilo.yaml
+- id: spec-sheet
+  family: disegno-tecnico
+  name: Spec Sheet
+  aliases:
+  - scheda tecnica editoriale
+  - tavola di dettaglio
+  summary: Una frase e un soggetto osservato a due scale su una griglia asimmetrica. L'ingrandimento isola
+    una svolta, un intreccio o uno scarto fra moduli.
+  tags:
+  - griglia editoriale
+  - diagramma
+  - dettaglio ingrandito
+  - micrografica
+  - tipografia
+  profile: references/styles/spec-sheet/profilo.yaml

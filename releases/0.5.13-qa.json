@@ -1,0 +1,95 @@
+{
+  "version": "0.5.13",
+  "date": "2026-12-05",
+  "selection": {
+    "included": 110,
+    "candidates": 0,
+    "excluded": 30,
+    "categories": 11,
+    "added": [
+      "spec-sheet"
+    ],
+    "updated": [],
+    "development_only_since_this_release": []
+  },
+  "package": {
+    "tests_passed": 21,
+    "file_count": 277,
+    "composition_libraries": 79,
+    "sha256": "de6151ab3c91132ef07dc96c8d89b222a935063b404b30f4c8c349e22e192e48",
+    "rebuilt_from_git_index": true,
+    "extracted_trees_identical": true,
+    "previous_package_sha256_verified": true,
+    "local_install_matches_extracted_zip": true,
+    "previous_install_backed_up": true
+  },
+  "development_gallery": {
+    "styles": 140,
+    "previews": 342,
+    "validated": true,
+    "sites": {
+      "version": 75,
+      "access": "custom",
+      "access_policy_revision": 1,
+      "styles": 140,
+      "previews": 336,
+      "preserved_online_variants": [
+        "optical-motion",
+        "dynamic-gradient"
+      ],
+      "local_browser_widths": [
+        1440,
+        390
+      ],
+      "release_filters_checked": [
+        110,
+        30,
+        140
+      ],
+      "deployment_confirmed_by_sites": true,
+      "receipt": "../gallery/pubblicazione-v75.json",
+      "unchanged_style_cards": 139
+    }
+  },
+  "v1_catalog": {
+    "styles": 110,
+    "categories": 11,
+    "unchanged_previews": 109,
+    "build_validated": true,
+    "browser_tests_local": [
+      "browser.cjs",
+      "release-0.5.13.cjs"
+    ],
+    "browser_tests_live": [
+      "browser.cjs",
+      "release-0.5.13.cjs"
+    ],
+    "live_preview_hashes_checked": 110,
+    "sites_version": 14,
+    "access": "public",
+    "access_policy_revision": 2,
+    "receipt": "../gallery/catalogo-v1/pubblicazione-v14.json"
+  },
+  "blind_tests": {
+    "evaluators": 1,
+    "criterion": "publication",
+    "spec_sheet": {
+      "profile": 2,
+      "literal": 0,
+      "ties": 0,
+      "first_output_per_method": true,
+      "reference_images": false,
+      "scope": "Two different quotes. The literal prompts yielded square cards and the profile yielded portrait cards, so the format could reveal the method."
+    },
+    "surreal_editorial": {
+      "profile": 1,
+      "literal": 1,
+      "ties": 0
+    },
+    "screened_forms": {
+      "profile": 1,
+      "literal": 1,
+      "ties": 0
+    }
+  }
+}

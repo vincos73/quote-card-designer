@@ -1,9 +1,9 @@
 {
   "catalog_version": "2026-12-05",
-  "v1_catalog_version": "0.5.12",
-  "generated_at_utc": "2026-12-05T12:21:58.620068+00:00",
+  "v1_catalog_version": "0.5.13",
+  "generated_at_utc": "2026-12-05T18:18:40.868493+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
-  "release_candidate_count": 109,
+  "release_candidate_count": 110,
   "release_candidate_ids": [
     "neon-collage",
     "blueprint",
@@ -113,7 +113,8 @@
     "grottesco-editoriale-doppia-lettura",
     "editorial-matrix",
     "ascii-metamorphosis",
-    "code-veil"
+    "code-veil",
+    "spec-sheet"
   ],
   "experimental_count": 0,
   "experimental_ids": [],
@@ -1366,24 +1367,33 @@
       "asset_height": 1000,
       "asset_bytes": 212190,
       "export": "JPEG, sips qualità 88, lato lungo 1000 px"
+    },
+    {
+      "style_id": "spec-sheet",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/spec-sheet/prova-trama.png",
+      "source_image_sha256": "49029d3db27ca35d16f35122b0f471f8a93ddafc6e51185b616580f17b13c6cc",
+      "featured_example": 3,
+      "asset_path": "assets/spec-sheet.jpg",
+      "asset_sha256": "24f2cac39fb0de39850d18f1cc0fb6f209b1cdb608cdba81938e31f4cd525396",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 323961,
+      "source_image_width": 1122,
+      "source_image_height": 1402,
+      "export": "JPEG, sips qualità 90, lato lungo 1000 px"
     }
   ],
   "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4",
   "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte. Dynamic Gradient usa ora il nuovo asset nativo DG7, registrato per singola voce. Per le revisioni successive si veda la provenienza della singola immagine.",
   "local_release_update": {
-    "version": "0.5.12",
-    "base_version": "0.5.11",
-    "base_commit": "5bdeffbcf3ccb0ce45ce2113029f35d02c409ae8",
+    "version": "0.5.13",
+    "base_version": "0.5.12",
+    "base_commit": "8d24b23a4556fa94db77df4a9867c536a8ddf495",
     "new_style_ids": [
-      "blueprint"
+      "spec-sheet"
     ],
-    "updated_style_ids": [
-      "digital-blueprint"
-    ],
-    "removed_style_ids": [
-      "motion-proof",
-      "impronta-di-gusto",
-      "carta-comune"
-    ]
+    "updated_style_ids": [],
+    "removed_style_ids": []
   }
 }

@@ -47,6 +47,19 @@ class PackagedSkillTests(unittest.TestCase):
         directories = {p.name for p in (self.extracted / 'references/styles').iterdir() if p.is_dir()}
         self.assertEqual(directories, {Path(profile).parts[2] for profile in expected})
 
+    def test_spec_sheet_aliases_load_the_three_development_compositions(self):
+        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
+        styles = {s['id']: s for s in catalog['styles']}
+        entry = styles['spec-sheet']
+        self.assertEqual(entry['family'], 'disegno-tecnico')
+        self.assertTrue({'scheda tecnica editoriale', 'tavola di dettaglio'} <= set(entry['aliases']))
+        profile, _ = load_style_document(self.extracted / entry['profile'])
+        self.assertEqual(profile['Design Style']['Name'], 'Spec Sheet')
+        families = profile['Composition Library']['Families']
+        self.assertEqual({f['id'] for f in families}, {
+            'tavola-in-due-registri', 'fascia-di-rilievo', 'sequenza-e-variazione',
+        })
+
     def test_blueprint_names_resolve_to_distinct_profiles(self):
         catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
         names = {}
