@@ -36,6 +36,12 @@ esplicitamente la libreria estesa. Non proporre uno stile non distribuito come
 se fosse incluso. Nome, alias, famiglia e tag aiutano a trovare i profili;
 non costituiscono una classifica di idoneità.
 
+Quando la richiesta coincide con un nome o un alias del catalogo, dai
+precedenza a quella voce rispetto a una semplice corrispondenza nei tag.
+Per «Blueprint» usa la cianografia su carta, con inchiostro avorio e
+correzioni a matita rossa. Per «Digital Blueprint» o «Blueprint digitale»
+usa la tavola CAD con citazione bianca monospaziata e disegno separato.
+
 Prima di raccomandare o selezionare uno stile, leggi l'intero profilo indicato
 dal suo campo `profile`. Fallo per ogni proposta, comprese le alternative;
 riusa una lettura già disponibile se il file non è cambiato. Non occorre aprire

@@ -1,0 +1,46 @@
+crea una quote card del testo "La fiducia è un ponte che si costruisce da entrambe le rive." in stile digital blueprint
+  Concept: >
+    Una cianografia d’officina su carta, riprodotta di fronte e a tutta pagina.
+    Il disegno tecnico interpreta la citazione. Le parole occupano una parte
+    del progetto, come una superficie stampata, una sezione o il cartiglio.
+  Canvas:
+    Ratio: "4:5"
+    Output: Una sola immagine completa con ImageGen. Nessun allegato.
+  Impronta visiva:
+    Carta: >
+      Il foglio intero è un positivo cianografico storico. Il fondo blu ha luminosità
+      MEDIA, chiaramente blu anche in miniatura. Mantieni il blu uniforme da bordo a
+      bordo, compresi gli spazi vuoti. Evita il fondo notte quasi nero, il verde
+      petrolio scurissimo, la vignettatura e le ombre. Il colore principale riempie
+      almeno i due terzi del foglio. Usa la tinta della variante anche dietro il testo.
+    Stampa: >
+      Simula il contatto su carta fibrosa. Fitta marezzatura minuta di pigmento,
+      esposizione leggermente disomogenea, piccoli pori chiari dispersi, sottili
+      abrasioni sulle linee. Il pieno delle lettere mostra puntini blu e leggere
+      irregolarità nei bordi, ben visibili da vicino. Salvaguarda accenti e punteggiatura.
+      Niente ombre, bagliori, texture a macchie grandi, timbri o bruciature.
+    Disegno: >
+      Sottile filetto rettangolare stampato a circa il 3% dai bordi, con incroci
+      di registro sporgenti ai quattro angoli. Disegno esteso all’intero foglio.
+      Differenzia i bordi del pezzo, i tratteggi paralleli delle sezioni, gli assi
+      tratto-punto e i sottilissimi prolungamenti delle proiezioni. Inserisci
+      archi di compasso e linee di quota con frecce aperte senza cifre, ancorati
+      alla geometria. Lascia tracce di costruzione anche nelle zone libere.
+      Usa uno o due interventi a matita rosso carminio smorzato
+      (#A93641), come un cerchio di revisione o un tracciato, legati al disegno.
+  Layout:
+    Inventa il soggetto a partire dalla frase. Scegli una sola composizione e mantieni il suo colore.
+    I valori cromatici guidano il disegno e restano invisibili.
+    G: >
+      Fondo blu da cianografia #0F4875, RGB 15 72 117. Tratto avorio caldo #EDDEBE.
+      Un oggetto disegnato in elevazione occupa gran parte del foglio. La parola
+      principale riempie fisicamente una parte funzionale del suo profilo.
+      Lettere grandi, piene, condensate, sagomate sul contorno e consumate dalla
+      stampa. Il resto della frase è scritto a penna tecnica inclinata, a tratto
+      medio e regolare, su basi sottili. Disegna un dettaglio in sezione, indicato
+      da una linea di richiamo e cerchiato a mano in rosso.
+  Testo:
+    - Mantieni una sola copia della citazione, con maiuscole, accenti e punteggiatura identici.
+    - Preserva intervalli naturali fra parole, anche nelle sagome. Mantieni la lettura a 320 pixel.
+    - Nessuna sigla, etichetta, numero o parola aggiuntiva. Nessuna firma inventata.
+    - Se è fornita un’attribuzione, disponila separatamente sul margine destro.

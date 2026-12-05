@@ -1,0 +1,57 @@
+crea una quote card del testo "Un ponte comincia molto prima della prima pietra, quando qualcuno si ferma a guardare l’altra riva." in stile digital blueprint
+
+Design Style:
+  Name: Digital Blueprint
+  Concept: >-
+    Tavola CAD contemporanea. La citazione bianca si legge in alto come un testo
+    composto al terminale. Sotto, una sezione tecnica mostra come funziona
+    qualcosa che la frase suggerisce. Un solo fenomeno emerge in ciano.
+  Canvas:
+    Ratio: '4:5'
+    Output: Genera con ImageGen una sola card completa, frontale, a tutta pagina.
+  Color Palette:
+    Field: >-
+      Cobalto luminoso e uniforme #074DB8 su tutta la superficie. Reticolo
+      continuo di quadrati piccoli e regolari, blu appena più chiaro del fondo,
+      visibile anche dietro la frase. Piccole croci di registro, angoli aperti
+      e brevi tacche bianche ai margini. Tratto netto e digitale, senza carta,
+      usura, ombre, sfumature, bagliori o pannelli di interfaccia.
+    Ink: >-
+      Bianco puro per tutta la citazione e le linee tecniche. Limita il ciano
+      brillante #00E9FF a un percorso, una forza, una variazione o un punto
+      attivo nel disegno. Mantieni ampie zone di blu libero.
+  Typography:
+    Primary: >-
+      Monospaziato tecnico contemporaneo simile a Share Tech Mono Regular.
+      Passo costante, occhielli stretti e squadrati con raccordi morbidi,
+      piede distinto su i e l minuscole, aste regolari abbastanza sottili
+      da lasciare aria fra le lettere. Mantieni spazi naturali tra le parole.
+    Setting: >-
+      Tutta la frase ha lo stesso corpo e peso. Allinea le righe a sinistra
+      con margine destro libero, su basi dritte e orizzontali. Dividi per senso.
+      Mantieni le lettere verticali e le proporzioni normali. Il testo occupa
+      uno spazio autonomo. Evita testo sagomato, curvo, inclinato, inserito
+      negli oggetti o attraversato dal disegno. Nessun cursore o enfasi colorata.
+    Copy: >-
+      Scrivi la frase esattamente una volta. Conserva maiuscole, minuscole,
+      accenti, apostrofi e punteggiatura. Le virgolette che delimitano il testo
+      nella richiesta sono separatori e vanno escluse dalla card. Non aggiungere
+      virgolette decorative. Conserva quelle che fanno parte della frase. Se fornita, componi l’attribuzione separatamente sotto
+      la frase, più piccola e allineata a destra.
+  Layout: >-
+    In verticale inizia a circa l’8% dall’alto e da sinistra. Porta la riga più
+    lunga vicino all’84% della larghezza. Per una frase media riserva circa il
+    40% superiore al testo. Lascia una fascia blu libera prima del disegno, che
+    occupa quasi tutta la larghezza in basso. Per una frase breve usa una o due
+    righe grandi e amplia la figura. Per una frase lunga aggiungi righe e riduci
+    gradualmente la figura prima di ridurre il corpo. In orizzontale puoi
+    affiancare testo a sinistra e disegno a destra. Verifica la lettura a 320 px.
+  Drawing: >-
+    Scegli il soggetto dalla frase. Cerca un meccanismo o un fenomeno che ne
+    mostri il significato. Rappresentalo di fronte o di lato, in proiezione
+    ortogonale. Mostra l’interno in sezione quando aiuta la comprensione.
+    Usa contorni bianchi netti, spessori differenziati, tratteggi paralleli
+    fini sulle superfici tagliate, assi tratteggiati, archi e linee di quota
+    con frecce sottili ancorate alla geometria. Il percorso ciano rende visibile
+    il rapporto fra le parti. Mantieni il disegno leggibile anche in piccolo.
+    Ometti cifre di misura, didascalie, sigle, firme inventate e loghi.

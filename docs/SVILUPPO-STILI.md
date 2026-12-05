@@ -1,5 +1,15 @@
 # Libreria condivisa fra portatile e iMac
 
+## Blueprint e Digital Blueprint · 5 dicembre 2026
+
+La skill 0.5.12 e il catalogo pubblico Sites 13 offrono **109 stili in 11 categorie**. Blueprint indica la cianografia su carta. Digital Blueprint usa la tavola CAD con testo monospaziato bianco. Sport, Food e Civic restano nella libreria di sviluppo e sono esclusi dalla release.
+
+La libreria riservata Sites 74 mostra **140 stili e 336 immagini**. Il filtro della release ne seleziona 109, gli altri 31 restano in sviluppo. Gli accessi di entrambi i siti sono invariati. Le 135 schede estranee alla modifica e gli studi già online sono stati conservati.
+
+La build completa genera 342 anteprime. Per riprodurre la versione online, mantieni le schede e le immagini di Optical e Dynamic Gradient della versione 73, inclusa la selezione più breve degli esempi di Dynamic Gradient. Su un altro computer, sostituisci la precedente installazione con la cartella estratta dallo ZIP della release per rimuovere anche i tre profili ritirati.
+
+[Note della release](../releases/0.5.12.md) · [Catalogo](../gallery/catalogo-v1/pubblicazione-v13.json) · [Libreria](../gallery/pubblicazione-v74.json) · [Verifiche](../releases/0.5.12-qa.json)
+
 ## Pixel Art, Art Déco e Art Nouveau · 4 dicembre 2026
 
 La skill 0.5.11 e il catalogo pubblico Sites 12 mantengono 111 stili. Surreal Pixel Art diventa il profilo di Pixel Art. Art Déco adotta la terza versione per i testi lunghi. Art Nouveau riprende la prova D. Per ogni stile, `PROVENIENZA.md` rimanda agli esempi, ai prompt e ai materiali precedenti in `studi/2026-12-04/`.

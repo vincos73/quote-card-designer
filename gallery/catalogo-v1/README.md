@@ -1,10 +1,10 @@
 # Catalogo visivo V1
 
-Il [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) mostra **111 stili in 11 categorie** della skill **0.5.11**. La [versione 12 di Sites](pubblicazione-v12.json), pubblicata il 4 dicembre 2026, mantiene l’accesso pubblico e l’interfaccia Indice svizzero.
+I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **109 stili in 11 categorie** della skill **0.5.12**. L’interfaccia è Indice svizzero.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
-La selezione coincide con `references/catalogo-v1.yaml`. Le 50 schede precedenti e le loro anteprime sono conservate; per i 53 stili aggiunti viene usato l'esempio principale indicato da `featured_example` nel catalogo di sviluppo. Il manifesto registra immagini e provenienza senza presentare le anteprime recuperate dalla gallery come originali nativi. Logo, font Archivo, licenza e interazioni riprendono la versione Sites 5 già pubblicata e sono inclusi nei sorgenti riproducibili.
+La selezione coincide con `references/catalogo-v1.yaml`. Il manifesto registra immagini e provenienza, comprese le anteprime recuperate dalla gallery. Logo, font Archivo, licenza e interazioni riprendono la versione Sites 5 e sono inclusi nei sorgenti riproducibili.
 
 Il progetto Sites mantiene il proprio checkout e il proprio `.openai/hosting.json`. La pubblicazione richiede di allineare le modifiche nel checkout Sites, conservare il manifest e l'accesso pubblico esistente, quindi usare il flusso Sites. Non sostituire il catalogo pubblico con la gallery di sviluppo.
 
@@ -63,3 +63,11 @@ Entrambi i test sono passati sulla build locale prima della pubblicazione. Sul s
 ## Pubblicazione 0.5.11 · 4 dicembre 2026
 
 [Confronto diretto fra Pixel Art, Art Déco e Art Nouveau](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=pixel-art,art-deco,art-nouveau). Le tre schede hanno nuove descrizioni e anteprime. Gli identificativi rimangono stabili. I test `browser.cjs` e `release-0.5.11.cjs` sono passati in locale e sul sito, compreso il confronto dei 111 JPEG con il manifesto. [Verifiche](../../releases/0.5.11-qa.json)
+
+## Pubblicazione 0.5.12 · 5 dicembre 2026
+
+[Confronta Blueprint, Digital Blueprint e Cyanotype](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=blueprint,digital-blueprint,cyanotype). Blueprint entra con la cianografia del battente. Digital Blueprint adotta la tavola ottica con testo monospaziato. Le due anteprime derivano dai PNG ImageGen indicati nel manifesto. Le altre 107 mantengono gli stessi file della [versione precedente](pubblicazione-v12.json).
+
+Sport, Food e Civic restano nella libreria di sviluppo. Le tre anteprime pubbliche precedenti sono in [archivio](archivio/0.5.11/). Se la directory di destinazione contiene ancora copie identiche di queste anteprime, la build le elimina dall’output. Il test [release-0.5.12.cjs](tests/release-0.5.12.cjs) controlla la selezione, le ricerche Blueprint, il filtro per categoria e gli hash dei 109 JPEG.
+
+Sites ha pubblicato la versione 13 con lo stesso accesso pubblico. I test sul dominio hanno verificato la ricerca, i filtri e tutte le 109 immagini. [Ricevuta](pubblicazione-v13.json) · [Verifiche](../../releases/0.5.12-qa.json)

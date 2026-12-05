@@ -40,9 +40,10 @@ families:
 release_selection:
   status: selected
   selected_by: user
-  date: '2026-11-29'
+  date: '2026-12-05'
   styles:
   - neon-collage
+  - blueprint
   - digital-blueprint
   - playground-graffiti
   - mixed-media-editorial
@@ -102,9 +103,6 @@ release_selection:
   - decollage
   - typewritten-marginalia
   - neon-sign
-  - motion-proof
-  - impronta-di-gusto
-  - carta-comune
   - pollock
   - mosaic
   - stained-glass
@@ -153,7 +151,7 @@ release_selection:
   - editorial-matrix
   - ascii-metamorphosis
   - code-veil
-  catalog_version: 0.5.11
+  catalog_version: 0.5.12
 styles:
 - id: dada-black
   release_candidate: true
@@ -289,38 +287,86 @@ styles:
   example_2_label: Le idee
   example_count: 2
   featured_example: 1
+- id: blueprint
+  release_candidate: true
+  production_mode: generative
+  family: disegno-tecnico
+  name: Blueprint
+  aliases:
+  - cianografia
+  - blueprint storico
+  - cianografia d’officina
+  - tavola tecnica d’archivio
+  summary: Una cianografia su carta blu con tratti avorio e correzioni a matita rossa.
+    La frase entra nel cartiglio, nel profilo di un pezzo o nei piani di una sezione.
+  tags:
+  - cianografia
+  - disegno tecnico
+  - stampa
+  - carta blu
+  - cartiglio
+  - officina
+  - sezione
+  - matita rossa
+  profile: references/styles/blueprint/profilo.yaml
+  v1_shortlisted: false
+  search_terms: Blueprint storico cianografia d'officina tavola tecnica d'archivio disegno tecnico
+    stampa a contatto carta blu di Prussia tratti avorio cartiglio sezione proiezioni ortogonali
+    prospetto quote matita rossa ingegneria architettura meccanica
+  notes: references/styles/blueprint/PROVENIENZA.md
+  example: references/styles/blueprint/studi/2026-12-05/battente.png
+  example_text: Ci sono persone di cui dimentichiamo il volto, ma riconosceremmo ancora il modo
+    di bussare alla porta dopo vent’anni.
+  example_label: Battente · due viste e cartiglio
+  example_prompt: references/styles/blueprint/studi/2026-12-05/battente.txt
+  example_2: references/styles/blueprint/studi/2026-12-05/ponte.png
+  example_2_text: La fiducia è un ponte che si costruisce da entrambe le rive.
+  example_2_label: Ponte · parola nel prospetto
+  example_prompt_2: references/styles/blueprint/studi/2026-12-05/ponte.txt
+  example_3: references/styles/blueprint/studi/2026-12-05/officina.png
+  example_3_text: Si comincia per gioco, si continua per ostinazione e un giorno si scopre di avere un mestiere.
+  example_3_label: Officina · frase su più livelli
+  example_prompt_3: references/styles/blueprint/studi/2026-12-05/officina.txt
+  example_count: 3
+  featured_example: 1
 - id: digital-blueprint
   release_candidate: true
-  production_mode: typeset
+  production_mode: generative
   family: disegno-tecnico
   name: Digital Blueprint
   aliases:
-  - blueprint
   - digital blueprint
   - blueprint digitale
   - disegno tecnico
-  summary: 'Disegno tecnico con font monospace digitale, griglia discreta e wireframe a linee sottili:
-    struttura e citazione composte insieme.'
+  summary: La citazione in caratteri tecnici monospaziati bianchi occupa la parte alta della griglia
+    blu cobalto. Sotto, una sezione tecnica usa il ciano per mostrare un movimento o una relazione.
   tags:
   - blueprint
-  - tecnico
-  - wireframe
-  - architettura
-  - modulare
+  - disegno tecnico
+  - sezione
+  - CAD
+  - monospaziato
+  - cobalto
+  - ciano
   profile: references/styles/digital-blueprint/profilo.yaml
   v1_shortlisted: false
-  gallery_snapshot: sites-v60
-  search_terms: 'Digital Blueprint Disegno tecnico con font monospace digitale, griglia discreta e wireframe
-    a linee sottili: struttura e citazione composte insieme. Disegno tecnico e wireframe Impaginazione
-    blueprint tecnico wireframe architettura modulare blueprint digital blueprint blueprint digitale disegno
-    tecnico Technical Structured Intelligent Strategic Professional Analytical Futuristic Precise'
-  example: references/styles/digital-blueprint/gallery-v60/digital-blueprint.jpg
-  example_text: «Una buona domanda sposta il confine.»
-  example_label: La domanda
-  example_2: references/styles/digital-blueprint/gallery-v60/digital-blueprint-2.jpg
-  example_2_text: «Le idee crescono quando cambiano prospettiva.»
-  example_2_label: Le idee
-  example_count: 2
+  gallery_snapshot: studio-locale-2026-12-05
+  search_terms: Digital Blueprint blueprint digitale disegno tecnico CAD sezione ortogonale
+    diagramma griglia cobalto ciano carattere monospaziato Share Tech Mono ottica ingegneria
+  notes: references/styles/digital-blueprint/PROVENIENZA.md
+  example: references/styles/digital-blueprint/studi/2026-12-05/a-ottica.png
+  example_text: La curiosità cambia il nostro modo di vedere il mondo.
+  example_label: Ottica di precisione · tavola di riferimento
+  example_prompt: references/styles/digital-blueprint/studi/2026-12-05/a-ottica.txt
+  example_2: references/styles/digital-blueprint/studi/2026-12-05/breve.png
+  example_2_text: Il tempo lascia tracce.
+  example_2_label: Il tempo · testo breve
+  example_prompt_2: references/styles/digital-blueprint/studi/2026-12-05/breve.txt
+  example_3: references/styles/digital-blueprint/studi/2026-12-05/lunga.png
+  example_3_text: Un ponte comincia molto prima della prima pietra, quando qualcuno si ferma a guardare l’altra riva.
+  example_3_label: Il ponte · testo lungo
+  example_prompt_3: references/styles/digital-blueprint/studi/2026-12-05/lunga.txt
+  example_count: 3
   featured_example: 1
 - id: playground-graffiti
   pilot_selected: true
@@ -3380,7 +3426,7 @@ styles:
   - fotografia
   - stampa
   - scie
-  release_candidate: true
+  release_candidate: false
   v1_shortlisted: false
   production_mode: generative
   profile: references/styles/motion-proof/profilo.yaml
@@ -3418,7 +3464,7 @@ styles:
   - stampa
   - lettering
   - ingredienti
-  release_candidate: true
+  release_candidate: false
   v1_shortlisted: false
   production_mode: generative
   profile: references/styles/impronta-di-gusto/profilo.yaml
@@ -3460,7 +3506,7 @@ styles:
   - incisione
   - tipografia
   - segni
-  release_candidate: true
+  release_candidate: false
   v1_shortlisted: false
   production_mode: generative
   profile: references/styles/carta-comune/profilo.yaml

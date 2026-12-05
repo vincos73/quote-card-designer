@@ -1,12 +1,12 @@
 # Quote Card Designer
 
-Una skill per trasformare una frase, un passaggio di un testo o una citazione da un articolo in una **quote card pronta da condividere**. I 111 stili della versione 0.5.11 cambiano il modo in cui testo e immagine convivono, dalle lettere che affiorano in una trama ottica ai collage costruiti con ritagli fotografici.
+Una skill per trasformare una frase, un passaggio di un testo o una citazione da un articolo in una **quote card pronta da condividere**. I 109 stili della versione 0.5.12 cambiano il modo in cui testo e immagine convivono, dalle lettere che affiorano in una trama ottica ai collage costruiti con ritagli fotografici.
 
-**[Scarica la skill v0.5.11](https://github.com/vincos73/quote-card-designer/releases/download/v0.5.11/quote-card-designer-0.5.11.zip)** · [Sfoglia il catalogo visivo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) · [Note della release](https://github.com/vincos73/quote-card-designer/releases/tag/v0.5.11)
+**[Scarica la skill v0.5.12](https://github.com/vincos73/quote-card-designer/releases/download/v0.5.12/quote-card-designer-0.5.12.zip)** · [Sfoglia il catalogo visivo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) · [Note della release](https://github.com/vincos73/quote-card-designer/releases/tag/v0.5.12)
 
-| Pixel Art | Art Déco | Art Nouveau |
-| :---: | :---: | :---: |
-| <img src="gallery/catalogo-v1/assets/pixel-art.jpg" width="224" alt="Una strada si solleva e rivela un occhio"> | <img src="gallery/catalogo-v1/assets/art-deco.jpg" width="224" alt="Una chiave e una fotografia sotto un cartiglio a gradoni"> | <img src="gallery/catalogo-v1/assets/art-nouveau.jpg" width="224" alt="Una figura osserva un pendolo tra iris e papaveri"> |
+| Blueprint | Digital Blueprint |
+| :---: | :---: |
+| <img src="gallery/catalogo-v1/assets/blueprint.jpg" width="280" alt="Tavola d’officina su carta blu con il disegno di un battente e la frase nel cartiglio"> | <img src="gallery/catalogo-v1/assets/digital-blueprint.jpg" width="280" alt="Tavola CAD con testo monospaziato bianco e raggi ciano che attraversano una lente"> |
 
 ## Installa la skill
 
@@ -22,7 +22,7 @@ Per generare nuove card e modificare immagini con la skill serve **ImageGen** in
 Usa $quote-card-designer. Crea una card Optical a onde, in bianco e nero, con la frase «Una buona domanda sposta il confine».
 ```
 
-[Checksum SHA-256 dello ZIP](https://github.com/vincos73/quote-card-designer/releases/download/v0.5.11/quote-card-designer-0.5.11.zip.sha256)
+[Checksum SHA-256 dello ZIP](https://github.com/vincos73/quote-card-designer/releases/download/v0.5.12/quote-card-designer-0.5.12.zip.sha256)
 
 ### ChatGPT Work
 
@@ -38,17 +38,17 @@ Per chiedere una revisione, indica la card da modificare e il dettaglio su cui i
 
 ## Novità della skill
 
+- **[Blueprint e Digital Blueprint nella 0.5.12](releases/0.5.12.md)**. Chiedi Blueprint per una cianografia d’officina su carta, oppure Digital Blueprint per una tavola CAD con testo monospaziato bianco. Sport, Food e Civic restano nella libreria di sviluppo. [Confronta i due stili con Cyanotype](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=blueprint,digital-blueprint,cyanotype)
 - **[Tre stili rinnovati nella 0.5.11](releases/0.5.11.md)**. Pixel Art diventa surreale, Art Déco adatta le lettere alla lunghezza della frase e Art Nouveau si ispira ai manifesti illustrati della Belle Époque. [Confronta le tre card](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=pixel-art,art-deco,art-nouveau)
 - **Optical, v0.5.10.** Con Hidden Typography, le lettere prendono forma dove le bande diventano più dense e si spostano leggermente. Le onde in bianco e nero sono il riferimento incluso nello ZIP. Puoi chiedere archi concentrici, diagonali o una variante in avorio. [Prove visive di Optical](references/styles/optical-motion/studi/2026-12-01-hidden-typography/prove.md)
 - **Dynamic Gradient, v0.5.9.** Lo sfondo riprende la luce rifratta fuori fuoco, con velature di colore, profondità fotografica e grana sottile. [Note su Dynamic Gradient](releases/0.5.9.md)
-- **Otto stili in più rispetto alla v0.5.6.** La selezione comprende ora anche Neo Brutalism, Type & Line, Filament Collage, Art Journal, Modern Minimalism, Editorial Matrix, ASCII Metamorphosis e Code Veil. [Indice dei 111 stili](https://github.com/vincos73/quote-card-designer/blob/v0.5.11/references/catalogo-v1.yaml)
 
-[Pubblicazione del catalogo](gallery/catalogo-v1/pubblicazione-v12.json) · [Verifiche della versione 0.5.11](releases/0.5.11-qa.json)
+[Indice dei 109 stili](https://github.com/vincos73/quote-card-designer/blob/v0.5.12/references/catalogo-v1.yaml) · [Pubblicazione del catalogo](gallery/catalogo-v1/pubblicazione-v13.json) · [Verifiche della versione 0.5.12](releases/0.5.12-qa.json)
 
 ## Sorgenti e sviluppo
 
 - [Istruzioni della skill](SKILL.md) · [Libreria di sviluppo](references/catalogo-stili.yaml) · [Flusso di lavoro fra computer](docs/SVILUPPO-STILI.md)
 - [Sorgenti del catalogo visivo](gallery/catalogo-v1/README.md) · [Stato della gallery di sviluppo](gallery/GALLERY-STATUS.md) · [Studio su Editorial Interlock](docs/confronto-editorial-interlock/README.md)
-- [Manifesto del pacchetto v0.5.11](releases/0.5.11-manifest.json) · [Controlli qualità della release](releases/0.5.11-qa.json)
+- [Manifesto del pacchetto v0.5.12](releases/0.5.12-manifest.json) · [Controlli qualità della release](releases/0.5.12-qa.json)
 
 Per rigenerare la gallery, installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` ed esegui `python3 gallery/build.py`. Per assemblare lo ZIP della skill, esegui `python3 gallery/package_skill.py`.

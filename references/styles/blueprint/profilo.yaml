@@ -1,0 +1,72 @@
+Design Style:
+  Name: Blueprint
+  Concept: >-
+    Trasforma il senso della frase in un disegno d’officina. Riproduci una
+    cianografia storica vista di fronte. Il foglio stampato occupa tutta
+    l’immagine. La citazione prende posto nel cartiglio, in un pezzo
+    disegnato oppure nei piani di una sezione.
+  Canvas:
+    Ratio: '4:5'
+    Adaptation: >-
+      Ricomponi la tavola per il formato richiesto. In orizzontale puoi
+      affiancare le viste o spostare il cartiglio in basso a destra.
+  Mood: [Tecnico, Artigianale, Storico]
+  Color Palette:
+    Carta del cartiglio: '#124A6A'
+    Carta del prospetto: '#0F4875'
+    Carta della sezione: '#07446A'
+    Inchiostro: '#EDDEBE'
+    Matita: '#A93641'
+    Application: >-
+      Usa un solo blu per foglio, quello della composizione scelta. Riporta
+      nel prompt il valore esadecimale del fondo e quello del tratto indicati
+      nella composizione. Specifica che i codici servono solo a guidare il colore.
+      Il blu di media luminosità deve restare riconoscibile anche in miniatura.
+      Mantienilo su almeno due terzi del foglio, fino ai bordi e dietro al testo.
+      Evita il blu notte, i bordi anneriti e le sfumature luminose.
+  Elements:
+    Paper: >-
+      Riproduci la trama di una stampa a contatto su carta fibrosa. Distribuisci
+      una grana fine e irregolare, variazioni lievi di esposizione e piccoli
+      pori chiari. Nei pieni avorio lascia puntini blu e leggere abrasioni.
+      Conserva nitidi gli accenti e la punteggiatura. Evita strappi, macchie
+      grandi, bruciature, timbri e ombre proiettate.
+    Drawing: >-
+      Traccia un filetto rettangolare a circa il 3% dai bordi, con croci di
+      registro che sporgono agli angoli. Usa contorni netti, sezioni a tratteggio
+      parallelo, assi a tratto e punto, archi di compasso e proiezioni sottili.
+      Ancora le frecce aperte delle linee di quota a parti precise. Ometti le
+      cifre. Fai proseguire alcune linee di costruzione negli spazi liberi.
+    Revision: >-
+      Aggiungi uno o due segni sottili a matita carminio smorzato (#A93641).
+      Cerchia a mano un incastro, collega un particolare alla sua vista
+      ingrandita o segui il percorso fra due livelli. Lascia libere le parole.
+  Typography:
+    Quote: >-
+      Alterna, secondo la composizione, la scrittura tecnica inclinata a destra
+      con punta tonda e le lettere piene condensate. Rispetta maiuscole e
+      minuscole dell’originale in entrambe. Adatta gli spessori del pezzo o
+      le dimensioni del cartiglio alla frase. Conserva intervalli naturali
+      fra le parole, anche lungo una curva.
+    Attribution: >-
+      Se fornita, disponi l’attribuzione separata, più piccola e allineata
+      a destra sul margine della tavola o del cartiglio.
+  Rules:
+    - Scrivi la citazione una sola volta, con tutti gli accenti e i segni di punteggiatura originali.
+    - Ometti legende, sigle, titoli, firme inventate, numeri di tavola e ogni altro testo aggiunto.
+    - Scegli il soggetto in base alla frase. Puoi rappresentare un gesto attraverso il pezzo che lo rende possibile.
+    - Rispetta le richieste esplicite di formato, colore, soggetto e composizione.
+  Production:
+    Preferred Mode: imagegen
+    Direction: >-
+      Genera la tavola intera con ImageGen, scritte comprese. Descrivi solo
+      la composizione scelta e il soggetto pertinente. Includi nel prompt
+      il colore, la resa della carta e dei tratti, la correzione a matita e
+      il testo esatto. Usa immagini di riferimento solo su richiesta.
+    Review: >-
+      Confronta il testo con la richiesta, comprese le minuscole. A 320 pixel
+      di larghezza verifica l’ordine di lettura, gli spazi fra parole e
+      l’eventuale attribuzione. Se le righe risultano minute, allarga la zona
+      di lettura e semplifica i dettagli del pezzo. A piena risoluzione controlla
+      la grana, la coerenza delle viste e il punto indicato dalla matita.
+Composition Library: composizioni.yaml

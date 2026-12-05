@@ -1,0 +1,51 @@
+Design Style:
+  Name: Digital Blueprint
+  Status: Studio del 5 dicembre 2026. Tre alternative da valutare.
+  Concept: >-
+    Una tavola CAD contemporanea. Un blocco di testo monospaziato si legge a
+    colpo d’occhio. Un disegno tecnico separato racconta una relazione contenuta
+    nella frase. I due elementi condividono margini, colore e allineamenti.
+  Canvas:
+    Ratio: '4:5'
+    Output: Genera con ImageGen la card completa, vista di fronte, a tutta pagina.
+  Typography:
+    Primary: >-
+      Carattere tecnico monospaziato nello spirito di Share Tech Mono, peso
+      regolare o medio. Forme squadrate, cifre e lettere a passo fisso, aste
+      nitide, i e l distinguibili. Conserva spazi naturali tra le parole.
+      Usa il nome del font come riferimento visivo per ImageGen.
+    Layout: >-
+      Componi la citazione in piano, a sinistra, con righe orizzontali dritte
+      e margine destro libero. Mantieni un corpo uniforme. Spezza le righe per
+      senso. Non ruotare, curvare, deformare, proiettare o sagomare le lettere.
+      Mantieni il testo fuori dagli oggetti e dalle linee di costruzione.
+    Copy: >-
+      Riporta la frase una sola volta, con maiuscole, accenti e punteggiatura
+      originali. Se è presente un’attribuzione, allineala a destra in corpo minore,
+      separata dal disegno. Evita qualsiasi altro testo, firma, cifra o etichetta.
+  Layout: >-
+    Inizia con margini laterali dell’8%. Riserva al testo circa il 40% superiore
+    per una frase media. Adatta lo spazio al testo e ridimensiona il disegno
+    per le frasi lunghe. Lascia una fascia libera tra i due. Verifica la lettura
+    a 320 pixel. Mantieni ben visibile il soggetto anche in miniatura.
+  Palette: >-
+    Blu cobalto saturo e uniforme fino ai bordi. Testo bianco. Reticolo discreto,
+    tratti bianchi di spessore differenziato e accenti ciano selettivi. Superfici
+    nitide. Evita carta, abrasioni, grafia manuale, effetti neon e pannelli di interfaccia.
+  Drawing: >-
+    Scegli un soggetto a partire dal significato della citazione. Disegna una
+    relazione osservabile tra le parti. Collega assi, archi e frecce di quota
+    alla geometria effettiva. Ometti le cifre. Usa una sola delle seguenti direzioni.
+  Studies:
+    A: >-
+      Sezione ortogonale su cobalto #074DB8. Mostra il funzionamento interno
+      con tratteggi e un percorso evidenziato in ciano. Testo bianco regolare.
+    B: >-
+      Esploso assonometrico su blu #063BB2. Distribuisci le parti lungo un asse,
+      con guide tratteggiate e trasparenze ciano. Testo monospaziato medio.
+      Puoi evidenziare in ciano l’ultima unità di senso.
+    C: >-
+      Superficie tridimensionale a reticolo su blu #004ABD. Usa rilievi, sezioni
+      e una traiettoria o un campo visivo per mostrare un cambiamento. Carattere
+      monospaziato squadrato. Un cursore sottile può chiudere il blocco di testo
+      se resta chiaramente distinto dalla punteggiatura.

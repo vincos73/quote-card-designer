@@ -1,0 +1,33 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 74,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_9e4346d2ca348191a07197f5b17cd839",
+  "commit_sha": "fda2115c95c30b48ca0b4c6264d22f4f4ccd76f1",
+  "deployment_id": "appgdep_6b140295a3448191810be43bbcd75dc0",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-05T12:25:11.467444+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.12",
+  "styles": 140,
+  "previews": 336,
+  "categories": 11,
+  "archive_sha256": "sha256:12de2be6739bc7e973b1e8ae1038f31b08e42e1fa873a252d176c2a40211f90e",
+  "archive_file_count": 625,
+  "previous_version": 73,
+  "added_styles": [
+    "blueprint"
+  ],
+  "updated_styles": [
+    "digital-blueprint"
+  ],
+  "removed_from_release": [
+    "motion-proof",
+    "impronta-di-gusto",
+    "carta-comune"
+  ],
+  "local_archive_sha256": "sha256:0b99fa0c83bcc91afb665a10f834155ceb23c7e9f67da00aa63c5ded0c547a09",
+  "qa_report": "../releases/0.5.12-qa.json"
+}

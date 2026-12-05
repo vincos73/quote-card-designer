@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.11
+catalog_version: 0.5.12
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -57,22 +57,43 @@ styles:
   - poster
   - collage
   profile: references/styles/neon-collage/profilo.yaml
+- id: blueprint
+  family: disegno-tecnico
+  name: Blueprint
+  aliases:
+  - cianografia
+  - blueprint storico
+  - cianografia d’officina
+  - tavola tecnica d’archivio
+  summary: Una cianografia su carta blu con tratti avorio e correzioni a matita rossa. La frase entra
+    nel cartiglio, nel profilo di un pezzo o nei piani di una sezione.
+  tags:
+  - cianografia
+  - disegno tecnico
+  - stampa
+  - carta blu
+  - cartiglio
+  - officina
+  - sezione
+  - matita rossa
+  profile: references/styles/blueprint/profilo.yaml
 - id: digital-blueprint
   family: disegno-tecnico
   name: Digital Blueprint
   aliases:
-  - blueprint
   - digital blueprint
   - blueprint digitale
   - disegno tecnico
-  summary: 'Disegno tecnico con font monospace digitale, griglia discreta e wireframe a linee sottili:
-    struttura e citazione composte insieme.'
+  summary: La citazione in caratteri tecnici monospaziati bianchi occupa la parte alta della griglia
+    blu cobalto. Sotto, una sezione tecnica usa il ciano per mostrare un movimento o una relazione.
   tags:
   - blueprint
-  - tecnico
-  - wireframe
-  - architettura
-  - modulare
+  - disegno tecnico
+  - sezione
+  - CAD
+  - monospaziato
+  - cobalto
+  - ciano
   profile: references/styles/digital-blueprint/profilo.yaml
 - id: playground-graffiti
   family: disegno-lettering
@@ -1197,65 +1218,6 @@ styles:
   - cavi
   - lettering
   profile: references/styles/neon-sign/profilo.yaml
-- id: motion-proof
-  family: fotografia-atmosfere
-  name: Sport
-  aliases:
-  - motion proof
-  - sport
-  - sport blur
-  - sport editoriale
-  - movimento e blur
-  summary: Gesti sportivi in campiture fotografiche e ampie scie di movimento, con la frase ferma e nitida.
-  tags:
-  - sport
-  - movimento
-  - blur
-  - fotografia
-  - stampa
-  - scie
-  profile: references/styles/motion-proof/profilo.yaml
-- id: impronta-di-gusto
-  family: illustrazione-decorazione
-  name: Food
-  aliases:
-  - impronta di gusto
-  - food
-  - cibo
-  - cucina
-  - culinary notebook
-  summary: Alimenti come matrici incise a colori e grandi grazie morbide; il profilo del soggetto modella
-    lo spazio della frase.
-  tags:
-  - cibo
-  - cucina
-  - incisione
-  - stampa
-  - lettering
-  - ingredienti
-  profile: references/styles/impronta-di-gusto/profilo.yaml
-- id: carta-comune
-  family: classici-incisioni
-  name: Civic
-  aliases:
-  - carta comune
-  - segni abitati
-  - diritto
-  - diritti
-  - politica
-  - vita pubblica
-  - civic editorial
-  - Carta Comune / Segni abitati
-  summary: Grandi segni tipografici aperti in sezione diventano passaggi e luoghi di parola, abitati da
-    piccole figure incise.
-  tags:
-  - diritto
-  - politica
-  - vita pubblica
-  - incisione
-  - tipografia
-  - segni
-  profile: references/styles/carta-comune/profilo.yaml
 - id: pollock
   family: disegno-lettering
   name: Pollock

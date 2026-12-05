@@ -1,11 +1,12 @@
 {
-  "catalog_version": "2026-12-04",
-  "v1_catalog_version": "0.5.11",
-  "generated_at_utc": "2026-12-04T16:13:10.469705+00:00",
+  "catalog_version": "2026-12-05",
+  "v1_catalog_version": "0.5.12",
+  "generated_at_utc": "2026-12-05T12:21:58.620068+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
-  "release_candidate_count": 111,
+  "release_candidate_count": 109,
   "release_candidate_ids": [
     "neon-collage",
+    "blueprint",
     "digital-blueprint",
     "playground-graffiti",
     "mixed-media-editorial",
@@ -65,9 +66,6 @@
     "decollage",
     "typewritten-marginalia",
     "neon-sign",
-    "motion-proof",
-    "impronta-di-gusto",
-    "carta-comune",
     "pollock",
     "mosaic",
     "stained-glass",
@@ -130,13 +128,32 @@
       "asset_bytes": 432591
     },
     {
-      "style_id": "digital-blueprint",
-      "source_gallery_asset": "assets/digital-blueprint.jpg",
-      "asset_path": "assets/digital-blueprint.jpg",
-      "asset_sha256": "75fda1e99f4a6e2789f84a3a0ae7e8ababde50becff047215bd266cdec214392",
+      "style_id": "blueprint",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/blueprint/studi/2026-12-05/battente.png",
+      "source_image_sha256": "b7882fcb89e4667037f2ab0fa49ce06c59f32e3dc72e59ddfbd81f66f72e8921",
+      "featured_example": 1,
+      "asset_path": "assets/blueprint.jpg",
+      "asset_sha256": "24ba2b45b93293293647224f2bb74dad53cbfc223d3312073c72375959ee80d3",
       "asset_width": 800,
       "asset_height": 1000,
-      "asset_bytes": 209088
+      "asset_bytes": 496668,
+      "source_image_width": 1122,
+      "source_image_height": 1402
+    },
+    {
+      "style_id": "digital-blueprint",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/digital-blueprint/studi/2026-12-05/a-ottica.png",
+      "source_image_sha256": "e7141e9b2de8f52ed90f6fa733a56c71d2c328df7d25eb84d46d69a09f5e3a38",
+      "featured_example": 1,
+      "asset_path": "assets/digital-blueprint.jpg",
+      "asset_sha256": "181fe9b3e884e93c965b83884ba2288458edb28dfd9d4795e59b64e10214aefa",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 289437,
+      "source_image_width": 1122,
+      "source_image_height": 1402
     },
     {
       "style_id": "playground-graffiti",
@@ -714,45 +731,6 @@
       "asset_width": 800,
       "asset_height": 1000,
       "asset_bytes": 129092
-    },
-    {
-      "style_id": "motion-proof",
-      "source_gallery_asset": "assets/motion-proof.jpg",
-      "source_kind": "existing_gallery_preview",
-      "source_image": "references/styles/motion-proof/gallery-v60/motion-proof.jpg",
-      "source_image_sha256": "e449e252ffec3ebb44cb640db305876bf90cd54feb73f76e754dfb09919c38df",
-      "featured_example": 1,
-      "asset_path": "assets/motion-proof.jpg",
-      "asset_sha256": "b8576e15734cce46613b7c29a656a617169ca061c2b3411684a05697e54e6b87",
-      "asset_width": 800,
-      "asset_height": 1000,
-      "asset_bytes": 139484
-    },
-    {
-      "style_id": "impronta-di-gusto",
-      "source_gallery_asset": "assets/impronta-di-gusto.jpg",
-      "source_kind": "existing_gallery_preview",
-      "source_image": "references/styles/impronta-di-gusto/gallery-v60/impronta-di-gusto.jpg",
-      "source_image_sha256": "59ec0f8001c633f0e25ca9884ed397cf11924cee8edfd504e3012fb630d57084",
-      "featured_example": 1,
-      "asset_path": "assets/impronta-di-gusto.jpg",
-      "asset_sha256": "35a9f6be8f9c4708ac463a08a7390f0b4ce05361cada0de8a8f1731177e0404f",
-      "asset_width": 800,
-      "asset_height": 1000,
-      "asset_bytes": 196576
-    },
-    {
-      "style_id": "carta-comune",
-      "source_gallery_asset": "assets/carta-comune.jpg",
-      "source_kind": "existing_gallery_preview",
-      "source_image": "references/styles/carta-comune/gallery-v60/carta-comune.jpg",
-      "source_image_sha256": "3ca9f695a89e7365d1354a285815d4e311f8d6f8a9a931ab397c87556fad651e",
-      "featured_example": 1,
-      "asset_path": "assets/carta-comune.jpg",
-      "asset_sha256": "eb0266f875f72587084ba25392686289d93c7ef6837c886d8aa9d6ca19d35e80",
-      "asset_width": 800,
-      "asset_height": 1000,
-      "asset_bytes": 182608
     },
     {
       "style_id": "pollock",
@@ -1393,14 +1371,19 @@
   "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4",
   "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte. Dynamic Gradient usa ora il nuovo asset nativo DG7, registrato per singola voce. Per le revisioni successive si veda la provenienza della singola immagine.",
   "local_release_update": {
-    "version": "0.5.11",
-    "base_version": "0.5.10",
-    "base_commit": "42ef6a4fb1fd1cbd435c0b8f3992cdaa4a8b9f4d",
-    "new_style_ids": [],
+    "version": "0.5.12",
+    "base_version": "0.5.11",
+    "base_commit": "5bdeffbcf3ccb0ce45ce2113029f35d02c409ae8",
+    "new_style_ids": [
+      "blueprint"
+    ],
     "updated_style_ids": [
-      "art-deco",
-      "art-nouveau",
-      "pixel-art"
+      "digital-blueprint"
+    ],
+    "removed_style_ids": [
+      "motion-proof",
+      "impronta-di-gusto",
+      "carta-comune"
     ]
   }
 }

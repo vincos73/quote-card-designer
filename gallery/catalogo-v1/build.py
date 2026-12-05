@@ -24,6 +24,8 @@ def build(output: Path) -> None:
         raise ValueError('Catalog and image manifest do not match')
     if set(ids) != set(by_id) or len(ids) != len(catalog['styles']):
         raise ValueError('Visual catalog and distributed style selection do not match')
+    if data['version'] != catalog['catalog_version'] or data['version'] != manifest['v1_catalog_version']:
+        raise ValueError('Visual catalog, image manifest and skill versions differ')
     if any(style['family'] not in families for style in data['items']):
         raise ValueError('Unknown category')
     output.mkdir(parents=True, exist_ok=True)
@@ -46,6 +48,17 @@ def build(output: Path) -> None:
         shutil.copy2(src / name, output / 'assets' / name)
     if (src / 'assets').is_dir():
         shutil.copytree(src / 'assets', output / 'assets', dirs_exist_ok=True)
+    # A reused output directory can still contain previews from earlier releases.
+    # Only remove exact copies of archived images, never unrelated local files.
+    active = {item['asset'] for item in data['items']}
+    for archived in (ROOT / 'archivio').glob('*/*.jpg'):
+        relative = f'assets/{archived.name}'
+        stale = output / relative
+        if relative in active or not stale.is_file():
+            continue
+        if stale.read_bytes() != archived.read_bytes():
+            raise ValueError(f'Unexpected local preview at {stale}. Use a fresh output directory.')
+        stale.unlink()
     print(f'{output}: {len(ids)} stili, {len(families)} categorie')
 
 

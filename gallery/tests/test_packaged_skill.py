@@ -38,6 +38,26 @@ class PackagedSkillTests(unittest.TestCase):
                 self.assertEqual(actual.get('Composition Library'), expected.get('Composition Library'))
                 self.assertEqual(actual['Design Style']['Name'], expected['Design Style']['Name'])
 
+    def test_archive_contains_only_selected_profiles(self):
+        expected = {style['profile'] for style in self.catalog['styles']}
+        library = yaml.safe_load((ROOT / 'references/catalogo-stili.yaml').read_text())
+        actual = {style['profile'] for style in library['styles']
+                  if (self.extracted / style['profile']).is_file()}
+        self.assertEqual(actual, expected)
+        directories = {p.name for p in (self.extracted / 'references/styles').iterdir() if p.is_dir()}
+        self.assertEqual(directories, {Path(profile).parts[2] for profile in expected})
+
+    def test_blueprint_names_resolve_to_distinct_profiles(self):
+        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
+        names = {}
+        for style in catalog['styles']:
+            for name in (style['id'], style['name'], *style['aliases']):
+                names.setdefault(name.strip().casefold(), set()).add(style['id'])
+        self.assertEqual(names['blueprint'], {'blueprint'})
+        self.assertEqual(names['cianografia'], {'blueprint'})
+        self.assertEqual(names['digital blueprint'], {'digital-blueprint'})
+        self.assertEqual(names['blueprint digitale'], {'digital-blueprint'})
+
     def test_export_changes_only_declared_archive_paths_in_yaml(self):
         base = f"{self.policy['archive_repository']}/blob/{self.policy['archive_revision']}/"
 

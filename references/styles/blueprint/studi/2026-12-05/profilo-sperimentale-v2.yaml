@@ -1,0 +1,78 @@
+Design Style:
+  Name: Digital Blueprint
+  Status: Studio locale, revisione 2. Usa solo il testo di queste istruzioni.
+  Concept: >
+    Una cianografia d’officina su carta, riprodotta di fronte e a tutta pagina.
+    Il disegno tecnico interpreta la citazione. Le parole occupano una parte
+    del progetto, come una superficie stampata, una sezione o il cartiglio.
+  Canvas:
+    Ratio: "4:5"
+    Output: Una sola immagine completa con ImageGen. Nessun allegato.
+  Impronta visiva:
+    Istruzione: >
+      Riporta nel prompt di generazione i vincoli di stampa e la tinta numerica
+      della composizione scelta. I valori cromatici guidano il disegno e restano invisibili.
+    Carta: >
+      Il foglio intero è un positivo cianografico storico. Il fondo blu ha luminosità
+      MEDIA, chiaramente blu anche in miniatura. Mantieni il blu uniforme da bordo a
+      bordo, compresi gli spazi vuoti. Evita il fondo notte quasi nero, il verde
+      petrolio scurissimo, la vignettatura e le ombre. Il colore principale riempie
+      almeno i due terzi del foglio. Usa la tinta della variante anche dietro il testo.
+    Stampa: >
+      Simula il contatto su carta fibrosa. Fitta marezzatura minuta di pigmento,
+      esposizione leggermente disomogenea, piccoli pori chiari dispersi, sottili
+      abrasioni sulle linee. Il pieno delle lettere mostra puntini blu e leggere
+      irregolarità nei bordi, ben visibili da vicino. Salvaguarda accenti e punteggiatura.
+      Niente ombre, bagliori, texture a macchie grandi, timbri o bruciature.
+    Disegno: >
+      Sottile filetto rettangolare stampato a circa il 3% dai bordi, con incroci
+      di registro sporgenti ai quattro angoli. Disegno esteso all’intero foglio.
+      Differenzia i bordi del pezzo, i tratteggi paralleli delle sezioni, gli assi
+      tratto-punto e i sottilissimi prolungamenti delle proiezioni. Inserisci
+      archi di compasso e linee di quota con frecce aperte senza cifre, ancorati
+      alla geometria. Lascia tracce di costruzione anche nelle zone libere.
+      In E, G e H usa uno o due interventi a matita rosso carminio smorzato
+      (#A93641), come un cerchio di revisione o un tracciato, legati al disegno.
+  Layout:
+    Choice: >
+      Una parola che può costituire una parte fisica suggerisce G. Una successione
+      di passaggi suggerisce H. Per una frase breve e compatta scegli F. Se servono
+      molte righe o il testo è difficile da sagomare usa E. Inventa il soggetto
+      a partire dalla frase. Scegli una sola composizione e mantieni il suo colore.
+    E: >
+      Fondo blu da cianografia #124A6A, RGB 18 74 106, con zone più chiare
+      per la fibra. Tratto avorio caldo #E8D8B2. Due proiezioni ortogonali
+      coordinate dello stesso pezzo occupano la parte superiore. Sotto, un ampio
+      cartiglio da officina con sottili righe e margine verticale. Inserisci qui
+      tutta la frase in scrittura tecnica minuscola e maiuscola secondo l’originale,
+      inclinata a destra, tracciata con penna da disegno a punta tonda. Due piccoli
+      fori di raccoglitore sul bordo sinistro. Conserva tutte le parole.
+    F: >
+      È l’unica variante su carta cobalto luminosa #0343A8, RGB 3 67 168, con
+      reticolo quadrato sottile, bianco gesso poroso #E5E5DA e nessun rosso.
+      La citazione intera disegna una sagoma. Adatta le lettere piene e condensate
+      al contorno con righe ben separate. Costruisci intorno alla sagoma una tavola
+      geometrica completa con assi, tangenti, archi, proiezioni e una seconda vista
+      in sezione collegata alla prima. Mantieni visibili gli strumenti del disegno.
+    G: >
+      Fondo blu da cianografia #0F4875, RGB 15 72 117. Tratto avorio caldo #EDDEBE.
+      Un oggetto disegnato in elevazione occupa gran parte del foglio. La parola
+      principale riempie fisicamente una parte funzionale del suo profilo.
+      Lettere grandi, piene, condensate, sagomate sul contorno e consumate dalla
+      stampa. Il resto della frase è scritto a penna tecnica inclinata, a tratto
+      medio e regolare, su basi sottili. Disegna un dettaglio in sezione, indicato
+      da una linea di richiamo e cerchiato a mano in rosso.
+    H: >
+      Fondo blu da cianografia #07446A, RGB 7 68 106. Tratto avorio caldo #EFDEB9.
+      Disegna una vera sezione con muri tagliati, spessori, aperture e collegamenti
+      fra i livelli. Le righe di testo, in grandi caratteri pieni e condensati,
+      diventano gli elementi portanti. La sagoma esterna cambia con la lunghezza
+      di ogni riga. Mostra il contesto e le parti funzionanti del disegno anche
+      sopra e sotto le parole. Un percorso sottile a matita rossa attraversa i livelli.
+      Evita la successione di riquadri con testo appoggiato dentro.
+  Testo:
+    - Mantieni una sola copia della citazione, con maiuscole, accenti e punteggiatura identici.
+    - Preserva intervalli naturali fra parole, anche nelle sagome. Mantieni la lettura a 320 pixel.
+    - Nessuna sigla, etichetta, numero o parola aggiuntiva. Nessuna firma inventata.
+    - Se è fornita un’attribuzione, disponila separatamente sul margine destro.
+

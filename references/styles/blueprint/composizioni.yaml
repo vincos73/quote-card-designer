@@ -1,0 +1,67 @@
+Composition Library:
+  Style Name: Blueprint
+  Selection:
+    Default: cartiglio
+    Basis: >-
+      Scegli il prospetto se una parola può diventare un pezzo funzionale.
+      Una successione di fasi o luoghi si presta alla sezione. Usa il
+      cartiglio per la prosa lunga o quando sagomare le parole ne ostacola
+      la lettura. Anche una frase di poche parole può occupare un cartiglio
+      oppure entrare in un pezzo. Scegli una sola struttura.
+  Families:
+  - id: cartiglio
+    Name: Due viste e cartiglio
+    Use When: La frase suggerisce un gesto, un oggetto o un meccanismo da osservare da due lati.
+    Structure: >-
+      Carta blu #124A6A (RGB 18, 74, 106) e tratto avorio #E8D8B2. In alto
+      disegna due proiezioni ortogonali coordinate dello stesso oggetto.
+      Allinea le parti corrispondenti e cerchia un particolare in rosso.
+      In basso traccia un cartiglio da officina con righe sottili e margine
+      verticale. Inserisci tutta la frase in scrittura tecnica inclinata.
+      Lascia due piccoli fori di raccoglitore sul bordo sinistro.
+    Text Adaptation: >-
+      Per poche parole usa una sola riga ampia o due righe ravvicinate,
+      accorcia il cartiglio e ingrandisci le viste. Per i testi lunghi alza
+      il bordo superiore del cartiglio e dividi la frase per gruppi di senso.
+    Format Adaptation: >-
+      In verticale sovrapponi le viste se il pezzo è largo. In quadrato
+      disponile sopra il cartiglio. In orizzontale puoi tenere una vista
+      grande a sinistra e allineare la seconda al cartiglio sulla destra.
+  - id: prospetto
+    Name: Parola nel prospetto
+    Use When: Una parola può prendere la forma di un elemento riconoscibile del disegno.
+    Structure: >-
+      Carta blu #0F4875 (RGB 15, 72, 117) e tratto avorio #EDDEBE. Disegna
+      un grande prospetto. La parola principale occupa lo spessore di una
+      parte funzionale. Le lettere piene condensate ne seguono il profilo.
+      Componi il resto in scrittura tecnica inclinata su linee sottili.
+      Una linea di richiamo a matita rossa collega un incastro alla sua
+      sezione ingrandita e cerchiata.
+    Text Adaptation: >-
+      Se la frase è breve, puoi inscriverla interamente nel pezzo. Fai
+      crescere il disegno intorno alle parole. Per una frase più lunga
+      conserva il percorso di lettura mettendo ciò che precede la parola
+      nel campo superiore e ciò che segue in quello inferiore.
+    Format Adaptation: >-
+      Fai occupare al prospetto la larghezza utile. In verticale colloca il
+      dettaglio sotto il testo. In quadrato o in orizzontale spostalo di lato
+      e orienta il richiamo in modo che eviti le lettere.
+  - id: sezione
+    Name: Frase su più livelli
+    Use When: Le parti della frase raccontano una progressione o due momenti collegati.
+    Structure: >-
+      Carta blu #07446A (RGB 7, 68, 106) e tratto avorio #EFDEB9. Disegna
+      una sezione con spessori tagliati, aperture e collegamenti fra piani.
+      Le righe di lettere piene condensate formano elementi portanti. Varia
+      la sagoma esterna secondo la lunghezza delle righe. Mostra le parti
+      funzionanti anche sopra e sotto il testo. Fai attraversare i livelli
+      da un percorso a matita rossa.
+    Text Adaptation: >-
+      Due passaggi brevi possono occupare due soli livelli con un raccordo
+      ben visibile. Per una sequenza più lunga assegna a ogni piano un gruppo
+      di senso e guida la lettura dall’alto verso il basso. Se i livelli
+      diventano troppo fitti, passa al cartiglio.
+    Format Adaptation: >-
+      In verticale sviluppa la sezione in altezza. Per formati più larghi
+      riunisci i gruppi brevi sullo stesso piano e prolunga lateralmente
+      il disegno dei collegamenti.
