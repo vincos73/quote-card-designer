@@ -5251,6 +5251,40 @@ styles:
   notes_2: references/styles/screened-forms/PROVENIENZA.md
   example_count: 2
   featured_example: 1
+- id: drawn-into-reality
+  name: Drawn Into Reality
+  family: fotografia-atmosfere
+  release_candidate: false
+  v1_shortlisted: true
+  production_mode: generative
+  aliases: [Second World, matita sulla fotografia, disegno nella foto]
+  summary: Una figura disegnata a matita usa un dettaglio della fotografia per raccontare
+    la frase. Una lancetta diventa un letto, una serratura un posto dove mettersi in
+    ascolto. La stessa matita, blu o nera, scrive le parole sulla scena.
+  tags: [fotografia, matita blu, matita nera, grafite, disegno a mano, interazione, cambio di scala]
+  profile: references/styles/drawn-into-reality/profilo.yaml
+  example_count: 4
+  featured_example: 1
+  example: references/styles/drawn-into-reality/veneziana.png
+  example_text: La curiosità cambia il colore delle cose
+  example_label: Veneziana · matita blu
+  example_prompt: references/styles/drawn-into-reality/prompt-veneziana.md
+  notes: references/styles/drawn-into-reality/PROVENIENZA.md
+  example_2: references/styles/drawn-into-reality/sveglia.png
+  example_2_text: Ancora cinque minuti.
+  example_2_label: Sveglia · matita blu
+  example_prompt_2: references/styles/drawn-into-reality/prompt-sveglia.md
+  notes_2: references/styles/drawn-into-reality/PROVENIENZA.md
+  example_3: references/styles/drawn-into-reality/chiavi.png
+  example_3_text: Di te mi manca il rumore delle chiavi.
+  example_3_label: Chiavi · matita nera
+  example_prompt_3: references/styles/drawn-into-reality/prompt-chiavi.md
+  notes_3: references/styles/drawn-into-reality/PROVENIENZA.md
+  example_4: references/styles/drawn-into-reality/riunione.png
+  example_4_text: Abbiamo fatto tre riunioni per decidere da che parte tirare.
+  example_4_label: Riunione · matita blu
+  example_prompt_4: references/styles/drawn-into-reality/prompt-riunione.md
+  notes_4: references/styles/drawn-into-reality/PROVENIENZA.md
 - id: visual-inventory
   name: Visual Inventory
   family: fotografia-atmosfere

@@ -1,0 +1,38 @@
+{
+  "veneziana": {
+    "source": "outputs/second-world-segni-2026-12-06/A.png",
+    "original": "exec-9980f550-ab42-4d57-baa9-ad27b7cfd43a.png",
+    "png_sha256": "076dfe30e20dc9cefc57ae8f22fb933e0b72b5cb44cd9dfe1f6990a3892d8d43",
+    "prompt_sha256": "51151e57f4d1db1dfe47e9a827ee3c96898b31d667025cbe58a62b70ea1fb8b0",
+    "quote": "La curiosità cambia il colore delle cose",
+    "reference": "studi/veneziana-avorio.png"
+  },
+  "sveglia": {
+    "source": "outputs/second-world-tre-frasi-2026-12-06/A.png",
+    "original": "exec-1769462d-1e7b-497f-996d-331f139ab0e6.png",
+    "png_sha256": "1205ff0427bdf2a3b0f5fa8b0edd9bfcbb56cea7d969503f532d558c850a46e3",
+    "prompt_sha256": "383bb2efd473968fcd17c783b09e1428467bb7e10a8249458e65001ff075c4e9",
+    "quote": "Ancora cinque minuti."
+  },
+  "chiavi": {
+    "source": "outputs/second-world-tre-frasi-2026-12-06/B.png",
+    "original": "exec-3f11c2fa-3a57-479c-93a6-a7f858d156b9.png",
+    "png_sha256": "cf7b983413af522c3b8b2f517a77f5800b8a2e4234a5413e31530dc3842baac3",
+    "prompt_sha256": "75447d80e7128b64f5151d623bc512acc997f5cb9ce58023e3c69b003a8d8e6f",
+    "quote": "Di te mi manca il rumore delle chiavi."
+  },
+  "riunione": {
+    "source": "outputs/second-world-tre-frasi-2026-12-06/C.png",
+    "original": "exec-65e6b30e-03d4-4ddd-b334-a88119510a9b.png",
+    "png_sha256": "2e9b13c7e8c269016ae0cca872c38959f776cba79f33d2f7c8370100c645ecb6",
+    "prompt_sha256": "93dbca274338b2f36b593aa3e63a6f7aba38088a3d16eca4516b17d8982bfb63",
+    "quote": "Abbiamo fatto tre riunioni per decidere da che parte tirare."
+  },
+  "veneziana-avorio": {
+    "source": "outputs/second-world-curiosita-2026-12-06/A.png",
+    "original": "exec-16c413ed-c450-4031-8890-c1e4fb9b4288.png",
+    "png_sha256": "ee8c5438c6e577d9f0219ac070ea8eef86db94e01b317ab596067d3a50a47c25",
+    "prompt_sha256": "7ea7846c76056f1bdb2803b48607af24eb07d57c5af3090df5d268a1d8974b40",
+    "quote": "La curiosità cambia il colore delle cose"
+  }
+}

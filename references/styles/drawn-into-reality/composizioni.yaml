@@ -1,0 +1,41 @@
+Composition Library:
+  Style Name: Drawn Into Reality
+  Selection:
+    Basis: >
+      Scegliere la relazione fisica che esprime meglio il senso della frase.
+      Queste strutture si possono variare o combinare. Il soggetto cambia
+      a ogni prova in base al testo e alle eventuali richieste.
+  Families:
+    - id: soglia
+      Name: Affacciarsi oltre un bordo
+      Use When: Curiosità, attesa, scoperta o rivelazione.
+      Structure: >
+        Una discontinuità nella foto crea un passaggio. La figura solleva,
+        scosta o apre un elemento e rivela qualcosa dietro di esso.
+        Il punto di presa e la direzione dello sguardo guidano la lettura.
+      Text Adaptation: Usare la superficie accanto al bordo, lasciando aria intorno alla scoperta.
+      Format Adaptation: Variare inclinazione e ampiezza del passaggio mantenendo visibile il contatto.
+    - id: appoggio
+      Name: Abitare un dettaglio
+      Use When: Ironia quotidiana, pausa, sproporzione o cambio di prospettiva.
+      Structure: >
+        Ingrandire una sporgenza o una linea reale finché possa sostenere
+        il peso di una persona. La postura ne suggerisce un uso imprevisto.
+      Text Adaptation: Seguire il campo libero sopra o sotto la figura senza stringere le parole.
+      Format Adaptation: Conservare il punto di appoggio e abbastanza contesto per riconoscere l'oggetto.
+    - id: ascolto
+      Name: Avvicinarsi a una traccia
+      Use When: Intimità, assenza, desiderio o memoria sensoriale.
+      Structure: >
+        Un particolare fotografato da vicino custodisce una presenza evocata
+        dal testo. Un gesto raccolto di ascolto o di contatto la rende percepibile.
+      Text Adaptation: Tenere la frase raccolta su un piano quieto, lontano da viso e mani.
+      Format Adaptation: Spostare insieme figura e dettaglio, allargando lo spazio sul lato più uniforme.
+    - id: relazione
+      Name: Agire sullo stesso oggetto
+      Use When: Collaborazione, conflitto, satira o legami fra persone.
+      Structure: >
+        Un elemento fotografico collega due gesti. La direzione dei corpi
+        mostra se le persone si aiutano, si ostacolano o si cercano.
+      Text Adaptation: Disporre la frase in un blocco che lasci leggibile l'intera azione.
+      Format Adaptation: Cambiare asse o scala preservando entrambi i punti di contatto.

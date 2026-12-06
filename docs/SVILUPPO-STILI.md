@@ -1,5 +1,11 @@
 # Libreria condivisa fra portatile e iMac
 
+## Drawn Into Reality candidato · 6 dicembre 2026
+
+[Drawn Into Reality](../references/styles/drawn-into-reality/PROVENIENZA.md) entra in Fotografia e atmosfere. Il nome di lavoro Second World resta fra gli alias. Una figura a matita blu o nera interagisce con un elemento della fotografia. La stessa matita scrive la frase. La veneziana blu apre la scheda, seguita da sveglia, chiavi e riunione.
+
+La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#drawn-into-reality) alla versione 81 raccoglie **143 stili e 353 anteprime**. I candidati sono Drawn Into Reality, Gouache e Visual Inventory. Altri 28 stili restano sperimentali. La build locale completa conta 359 immagini. Conservare le varianti online di Optical e Dynamic Gradient. La skill 0.5.16 e il catalogo pubblico Sites 17 mantengono 112 stili. [Verifiche](../gallery/pubblicazione-v81.json).
+
 ## Gouache candidato · 6 dicembre 2026
 
 [Gouache](../references/styles/gouache/PROVENIENZA.md) conserva il suo identificativo. La frase prende posto nella scena dipinta a guazzo. I quattro esempi approvati illustrano un unico profilo, con Mare in copertina. Il profilo precedente resta in archivio.

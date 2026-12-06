@@ -1,0 +1,70 @@
+Design Style:
+  Name: Drawn Into Reality
+  Concept: >
+    Una persona disegnata a matita entra in una fotografia e usa un dettaglio
+    reale in modo inatteso. Il gesto dà un secondo significato alla frase.
+    La stessa matita scrive le parole direttamente sulla scena.
+  Canvas:
+    Ratio: '4:5'
+    Output: >
+      Una card verticale a piena pagina. I quattro esempi sono in 3:4.
+      Adattare liberamente inquadratura e spazio di lettura al formato richiesto.
+  Mood: [Narrativo, Inatteso, Tattile]
+  Color Palette:
+    Fixed Colors: false
+    Photography: >
+      Scegliere colore, luce naturale e materiali in funzione della frase.
+      Usare anche fotografie a colori pieni. Il colore selettivo della veneziana
+      è una possibilità legata al senso di quella frase.
+    Pencil: >
+      Una sola matita per segno e scrittura. Scegliere blu intenso su superfici
+      chiare e neutre quando serve staccare la figura. Scegliere nero grafite
+      quando la scena ha già un colore espressivo o il blu perde contrasto.
+      Rispettare le preferenze esplicite e cercare un piano adatto alla lettura.
+  Imagery:
+    Photography: >
+      Partire dalla frase e cercare una forma fisica che suggerisca un verbo.
+      Decidere cosa la persona può fare grazie a quella forma. Scegliere scala
+      e punto di vista che rendano evidente il rapporto anche in miniatura.
+      Usare soggetti nuovi, anche ambienti ampi o dettagli quotidiani.
+      Se viene fornita una foto, partire dalle sue strutture e conservarne
+      soggetto, relazioni, luce e colori salvo indicazioni diverse.
+    Drawing: >
+      Disegnare una figura o più figure se il senso nasce dalla loro relazione.
+      Pochi tratti osservati dal vero, pressione variabile, grana di matita,
+      tratteggi e riprese di linea. Variare volti, età, pose e abiti.
+      Mostrare il peso del corpo, la presa, lo sguardo o il punto di ascolto.
+      Regolare il gesto sul tono della frase, dall'intimità alla satira.
+  Elements:
+    Contact: >
+      Far coincidere dita, piedi o corpo con il dettaglio fotografato che
+      sostiene l'azione. Curare anatomia, direzione delle forze e sovrapposizioni.
+      Se si togliesse quel particolare della foto, il gesto perderebbe senso.
+  Effects: >
+    Conservare le ombre ottiche e la materia della fotografia sotto il segno.
+    Mantenere riconoscibili la superficie reale e il tratto a mano libera.
+  Typography:
+    Quote: >
+      Scrivere a mano con la matita scelta. Tratti sicuri e abbastanza spessi,
+      lettere aperte, parole ben distinte, ritmo naturale. Riprodurre il testo
+      esatto una sola volta, con maiuscole, accenti e punteggiatura originali.
+    Attribution: >
+      Se fornita o verificata, scriverla sotto la frase, allineata a destra
+      rispetto al blocco, più piccola e leggera, sempre leggibile. Se manca,
+      ricomporre lo spazio senza firma né segnaposto.
+  Layout: >
+    Riservare alla frase un piano fotografico continuo e abbastanza luminoso.
+    Lasciare liberi il gesto e il dettaglio che lo rende possibile. Distribuire
+    parole e disegno secondo la geometria della scena. Per testi più estesi,
+    allargare il piano libero e spezzare le righe in gruppi di senso.
+  Rules:
+    Exclusions: >
+      Evitare metà pagina di carta avorio prestabilita, strappi, riquadri,
+      sagome adesive, contorni bianchi, personaggi in posa decorativa,
+      fumetti, scritte accessorie e firme inventate.
+    Production: Generare con ImageGen l'intera card, fotografia, figure e testo compresi.
+    Check: >
+      A 320 px verificare che si capisca il gesto e si legga la frase completa.
+      Controllare i margini, le mani, i punti di appoggio, il contrasto locale,
+      la spaziatura e l'eventuale attribuzione confrontando il testo con la fonte.
+Composition Library: composizioni.yaml

@@ -1,0 +1,53 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 81,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_30566c397b8081919957fe4fc6a8e3e7",
+  "commit_sha": "16620e3360af48195bc9cc26445411a2f31c8f5c",
+  "deployment_id": "appgdep_6b15c908236c819181fc7639f4c4e1f5",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-06T20:44:07.144980+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.16",
+  "styles": 143,
+  "previews": 353,
+  "categories": 11,
+  "release_styles": 112,
+  "development_only": 31,
+  "candidates": [
+    "drawn-into-reality",
+    "gouache",
+    "visual-inventory"
+  ],
+  "archive_sha256": "sha256:69623749beeeb250edf5fb86a4d2880830e9e4015e65fa0db1937f72dcabe67b",
+  "archive_file_count": 643,
+  "previous_version": 80,
+  "added_styles": [
+    "drawn-into-reality"
+  ],
+  "promoted": [],
+  "removed_from_release": [],
+  "local_archive_sha256": "sha256:86ef5d8f53b6e60682f54cccd9fb423c1b0d849bfefcf6a79a9d816b46d0c141",
+  "verified": {
+    "previous_cards_unchanged": 142,
+    "local_preview_widths": [
+      320,
+      1440
+    ],
+    "local_candidate_filter": [
+      "drawn-into-reality",
+      "gouache",
+      "visual-inventory"
+    ],
+    "local_images_loaded": 4,
+    "local_alias_search": "Second World",
+    "installed_files_matching_release_manifest": 280,
+    "packaged_files_matching_release_manifest": 280,
+    "public_catalog_unchanged": true,
+    "public_catalog_version": 17,
+    "public_catalog_version_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2~appgver_2f9123d77d288191ac2c52344a9cc7ab",
+    "public_catalog_access_policy_revision": 2
+  }
+}
