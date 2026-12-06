@@ -5236,6 +5236,39 @@ styles:
   notes_2: references/styles/screened-forms/PROVENIENZA.md
   example_count: 2
   featured_example: 1
+- id: visual-inventory
+  name: Visual Inventory
+  family: fotografia-atmosfere
+  release_candidate: false
+  v1_shortlisted: true
+  production_mode: generative
+  aliases: [inventario visivo, inventario aperto, inventario a scomparti]
+  summary: Una raccolta di oggetti fotografati dall’alto racconta la frase. Le parole
+    trovano spazio sul piano aperto oppure nel vano più grande di un cassetto da collezionista.
+  tags: [fotografia zenitale, oggetti, collezione, natura morta, flat lay, cassetto, scomparti]
+  profile: references/styles/visual-inventory/profilo.yaml
+  example_count: 4
+  featured_example: 1
+  example: references/styles/visual-inventory/progetto-aperto.png
+  example_text: Un progetto prende forma quando decidiamo cosa lasciare fuori.
+  example_label: Progetto · aperto
+  example_prompt: references/styles/visual-inventory/prompt-progetto-aperto.md
+  notes: references/styles/visual-inventory/PROVENIENZA.md
+  example_2: references/styles/visual-inventory/progetto-scomparti.png
+  example_2_text: Un progetto prende forma quando decidiamo cosa lasciare fuori.
+  example_2_label: Progetto · scomparti
+  example_prompt_2: references/styles/visual-inventory/prompt-progetto-scomparti.md
+  notes_2: references/styles/visual-inventory/PROVENIENZA.md
+  example_3: references/styles/visual-inventory/memoria-aperto.png
+  example_3_text: Prima conserviamo le cose per usarle. Poi le conserviamo per ricordare.
+  example_3_label: Memoria · aperto
+  example_prompt_3: references/styles/visual-inventory/prompt-memoria-aperto.md
+  notes_3: references/styles/visual-inventory/PROVENIENZA.md
+  example_4: references/styles/visual-inventory/memoria-scomparti.png
+  example_4_text: Prima conserviamo le cose per usarle. Poi le conserviamo per ricordare.
+  example_4_label: Memoria · scomparti
+  example_prompt_4: references/styles/visual-inventory/prompt-memoria-scomparti.md
+  notes_4: references/styles/visual-inventory/PROVENIENZA.md
 - id: spec-sheet
   name: Spec Sheet
   family: disegno-tecnico

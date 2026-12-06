@@ -1,0 +1,53 @@
+Design Style:
+  Name: Visual Inventory
+  Concept: >
+    Una piccola raccolta di oggetti fotografati dall'alto interpreta la frase.
+    Chi guarda scopre un legame fra le cose, per esempio un gesto interrotto,
+    un'abitudine o il rapporto fra un pezzo e il vuoto da cui proviene.
+    La citazione occupa lo spazio più importante della raccolta.
+  Canvas:
+    Ratio: '4:5'
+    Output: Una singola card fotografica a piena pagina.
+  Mood: [Concreto, Curioso, Ordinato, Tattile]
+  Color Palette:
+    Fixed Colors: false
+    Selection: >
+      Ricavare dalla frase un fondo opaco e poche tinte ricorrenti. Un accento
+      può collegare due oggetti distanti. Garantire un contrasto netto e uniforme
+      sotto tutte le parole. Scegliere ogni volta colori e materiali pertinenti.
+  Imagery:
+    Selection: >
+      Scegliere oggetti specifici per il pensiero espresso. In genere bastano
+      quattro o sei pezzi distinguibili per sagoma e funzione. Immaginare chi li
+      usa e cosa è successo fra loro. Fare intuire almeno una relazione anche
+      senza leggere la frase. Variare soggetti ed epoca. Usare oggetti vissuti
+      quando la loro usura racconta qualcosa. Evitare repertori fissi da scrivania.
+    Photography: >
+      Ripresa perfettamente zenitale, oggetti interi e separati sullo stesso
+      piano, scala fisica credibile e fuoco uniforme. Una sola luce laterale
+      morbida rivela spessori, superfici e piccole tracce d'uso. Le ombre corte
+      ancorano ogni pezzo. Se due forme combaciano, verificarne le dimensioni.
+  Typography:
+    Quote: >
+      Comporre la frase una sola volta, esatta per parole, maiuscole, accenti,
+      virgolette effettive e punteggiatura. Dare priorità alla lettura continua.
+      Rispettare spazi naturali fra lettere e parole e pause sintattiche a fine
+      riga. Adattare prima la disposizione degli oggetti, poi il corpo del testo.
+    Attribution: >
+      Solo se fornita, riportarla esattamente, più piccola e allineata a destra
+      entro il campo della citazione. Se manca, recuperare lo spazio.
+  Layout: >
+    Scegliere una delle due composizioni nella raccolta. Seguire la preferenza
+    espressa dall'utente. Se chiede entrambe, produrre due card distinte,
+    conservando la frase e gli oggetti per agevolare il confronto.
+  Exclusions: >
+    Niente titolo dello stile, inventari numerati, etichette, didascalie,
+    marchi o scritte sugli oggetti. Nessuna firma inventata. Evitare ambienti
+    circostanti, sovrapposizioni sul testo e oggetti generici di riempimento.
+  Production:
+    Method: Generare con ImageGen l'intera card, compresi testo, oggetti e supporto.
+    Check: >
+      A 320 px di larghezza leggere la frase in ordine, controllare punteggiatura,
+      margini e attribuzione. Verificare che si distinguano le sagome e il loro
+      legame. Se la scena è affollata, togliere pezzi o divisori secondari.
+Composition Library: composizioni.yaml

@@ -1,0 +1,11 @@
+Crea una quote card verticale 4:5 del testo "Prima conserviamo le cose per usarle. Poi le conserviamo per ricordare." in stile visual inventory.
+
+Visual Inventory
+
+Crea un unico manifesto editoriale fotografico verticale a piena pagina. La frase e una piccola collezione privata condividono la stessa superficie. La fotografia zenitale è nitida, concreta, quasi da museo. Chi guarda deve poter immaginare la vita di una persona dal rapporto fra gli oggetti.
+
+Scegli dalla frase da quattro a sette oggetti quotidiani specifici, con sagome nettamente diverse e tracce d'uso credibili. Costruisci una storia implicita attraverso la loro parentela, le coppie, le assenze, l'usura, un dettaglio inatteso. Evita simboli ovvi, oggetti decorativi intercambiabili e nostalgia seppia. Gli oggetti sono interi, isolati, visti perfettamente dall'alto nella stessa luce laterale morbida, con brevi ombre di contatto. Mantieni proporzioni fisiche plausibili. Fai percepire superfici, piccoli graffi, variazioni di colore. Usa un fondo opaco uniforme, di colore scelto per la frase. Poche tinte ricorrenti e un accento vivido.
+
+Disponi con precisione la collezione come in un inventario visivo, su assi ortogonali invisibili, allineando estremi e intervalli. Lascia un ampio vuoto asimmetrico dentro la raccolta per comporre la citazione. Alterna oggetti grandi e piccoli, con ritmo e respiro. La forma dell'insieme e il profilo del testo devono combaciare, con spazi puliti tra oggetti e parole. Niente cornici, scatole, griglie disegnate, sovrapposizioni, ritagli, nastri o finta pagina d'album.
+
+La citazione è la prima cosa che si legge, grande, in una netta sans editoriale di peso deciso, ad alto contrasto, con spaziatura naturale e a capo sintattici. Si deve leggere in ordine a 320 px, con margini sicuri. Riproducila una sola volta esattamente come fornita, rispettando maiuscole, minuscole, accenti e punteggiatura. Le virgolette della richiesta delimitano il testo. Nessun altro testo, neppure sugli oggetti, niente etichette, numeri, marchi, firme o didascalie. Solo se fornita, attribuzione più piccola a destra. L'intera immagine è la card finita.

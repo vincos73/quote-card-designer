@@ -27,6 +27,8 @@ test('Libreria di sviluppo, filtro testi lunghi e combinazioni', {timeout: 12000
     await page.setViewportSize({width, height: 900});
     const response = await page.goto(url.href);
     assert.ok(response.ok());
+    const library = await page.locator('article.style').evaluateAll(nodes => nodes.map(node => node.id).sort());
+    const unreleased = library.filter(id => !published.includes(id));
     assert.ok(await length.isChecked());
     const allLong = await visibleIds();
     assert.deepEqual(allLong, longPublished);
@@ -65,7 +67,7 @@ test('Libreria di sviluppo, filtro testi lunghi e combinazioni', {timeout: 12000
     await release('unreleased').check();
     assert.equal(await visible.count(), 0);
     await page.locator('#reset-search').click();
-    assert.equal(await visible.count(), 141);
+    assert.deepEqual(await visibleIds(), library);
     assert.equal(await search.inputValue(), '');
     assert.ok(await release('all').isChecked());
     assert.ok(!(await length.isChecked()));
@@ -74,7 +76,7 @@ test('Libreria di sviluppo, filtro testi lunghi e combinazioni', {timeout: 12000
     await release('selected').check();
     assert.deepEqual(await visibleIds(), published);
     await release('unreleased').check();
-    assert.equal(await visible.count(), 141 - published.length);
+    assert.deepEqual(await visibleIds(), unreleased);
     await release('all').check();
     await length.focus();
     await page.keyboard.press('Space');
@@ -82,7 +84,7 @@ test('Libreria di sviluppo, filtro testi lunghi e combinazioni', {timeout: 12000
     assert.deepEqual(await visibleIds(), allLong);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     await page.locator('#reset-filters').click();
-    assert.equal(await visible.count(), 141);
+    assert.deepEqual(await visibleIds(), library);
     assert.ok(await page.locator('#reset-filters').isDisabled());
   }
   assert.deepEqual(errors, []);

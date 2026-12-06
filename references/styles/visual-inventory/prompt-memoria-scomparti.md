@@ -1,0 +1,1 @@
+Crea una quote card verticale 4:5 del testo "Prima conserviamo le cose per usarle. Poi le conserviamo per ricordare." in stile visual inventory.

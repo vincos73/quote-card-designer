@@ -1,0 +1,26 @@
+{
+  "memoria-aperto": {
+    "sorgente": "outputs/test-cieco-inventory-transition-2026-12-06/card/A.png",
+    "originale": "exec-d608a267-4602-4b2e-8ae1-a9dd6c20309e.png",
+    "png_sha256": "a3eb68002902ef5784fbdbd411500eee4bd0ddea265ac27a668657b5f4d39ac0",
+    "prompt_sha256": "eba72647cd7c68faf949692aaf4d62e9754ac4446bff20fd3aa54d8b1a70c783"
+  },
+  "progetto-aperto": {
+    "sorgente": "outputs/visual-inventory-lavoro-2026-12-06/aperto.png",
+    "originale": "exec-17f843c0-b163-4413-b5de-7e45423acdd9.png",
+    "png_sha256": "4f6af277f47d8d75853f18c72aefb87f1e00b9a4773bc5cafe04c841e3538bbc",
+    "prompt_sha256": "c46753c840acf7143a7b051009251d92d6c4984458579972b0410b807e38f983"
+  },
+  "memoria-scomparti": {
+    "sorgente": "outputs/test-cieco-inventory-transition-2026-12-06/card/B.png",
+    "originale": "exec-60659706-de54-436d-9c27-fd1be5ae3b5e.png",
+    "png_sha256": "3cab449f81f660de5a1c0ced0bc6f7fc94912de24c603e9fc9792a143120e541",
+    "prompt_sha256": "2cf4fc06fb961f7b1121c596d8a5b700845e80a4be86796837ebad31afbf534e"
+  },
+  "progetto-scomparti": {
+    "sorgente": "outputs/visual-inventory-lavoro-2026-12-06/scomparti.png",
+    "originale": "exec-10325c26-a879-497e-adab-6c536e99999f.png",
+    "png_sha256": "8ccd134da5732ce1723b97937182b2c9e32752a8df606d8edd9257694881e892",
+    "prompt_sha256": "884357ff2c0922dae88593530c53fc6c08489c85932f77b4d6644337143a4a3e"
+  }
+}

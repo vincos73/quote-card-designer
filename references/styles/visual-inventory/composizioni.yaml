@@ -1,0 +1,45 @@
+Composition Library:
+  Style Name: Visual Inventory
+  Selection:
+    Basis: >
+      Scegliere l'inventario aperto quando contano la distanza fra due oggetti,
+      una forma mancante o la lettura immediata. Preferire gli scomparti quando
+      ogni pezzo merita un posto distinto e l'insieme suggerisce una collezione.
+      Entrambe le soluzioni si prestano a temi contemporanei e personali.
+  Families:
+    - id: inventario-aperto
+      Name: Inventario aperto
+      Use When: La frase si legge come un'affermazione diretta o mette in relazione oggetti distanti.
+      Structure: >
+        Disporre i pezzi su un unico piano colorato continuo. Allineare alcuni
+        estremi lungo assi invisibili e alternare volumi grandi e piccoli.
+        Lasciare fra loro una zona ampia, anche asimmetrica, che segua il
+        profilo delle righe. Stampare qui la frase direttamente sul fondo,
+        senza riquadro, foglio, cassetto o griglia visibile.
+      Text Adaptation: >
+        Usare una sans editoriale decisa, grande e generalmente allineata a
+        sinistra. Per una frase breve sfruttare un incavo fra i pezzi. Con più
+        righe liberare una fascia più larga e spostare gli oggetti ai bordi.
+      Format Adaptation: >
+        In verticale collegare visivamente alto e basso attraverso la frase.
+        In quadrato equilibrare i pesi sui lati. In orizzontale lasciare un
+        intervallo ampio fra due gruppi. Mantenere interi i pezzi.
+    - id: inventario-a-scomparti
+      Name: Inventario a scomparti
+      Use When: La frase unisce esperienze, strumenti o reperti che possono essere osservati uno alla volta.
+      Structure: >
+        Un cassetto da collezionista riempie l'inquadratura fino ai bordi.
+        Divisori sottili con spessore e ombre reali formano vani rettangolari
+        di misure diverse. Distribuire di norma un oggetto per vano. Scegliere
+        la finitura del legno o del materiale e il colore del fondo in relazione
+        agli oggetti. Riservare il vano più ampio a un cartoncino opaco con la
+        citazione. Il cartoncino può essere fissato da una piccola clip.
+      Text Adaptation: >
+        Comporre sul cartoncino una serif editoriale ben leggibile a inchiostro
+        scuro. Un corsivo può sottolineare una parola o una breve svolta della
+        frase. Ampliare il vano e ridurre quelli accessori quando il testo cresce.
+        Lasciare liberi i margini interni e tenere le ombre lontane dai caratteri.
+      Format Adaptation: >
+        In verticale organizzare i vani sopra e sotto la frase oppure lungo i
+        fianchi. In quadrato o in orizzontale ridisegnare i divisori intorno
+        al cartoncino, anche decentrato. Evitare celle minuscole o tagliate.

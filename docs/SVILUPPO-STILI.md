@@ -1,5 +1,11 @@
 # Libreria condivisa fra portatile e iMac
 
+## Visual Inventory candidato · 6 dicembre 2026
+
+[Visual Inventory](../references/styles/visual-inventory/PROVENIENZA.md) entra nella libreria di sviluppo come unico candidato, nella categoria Fotografia e atmosfere. Il profilo offre Inventario aperto e Inventario a scomparti. La scheda raccoglie le due prove sul progetto e le due sulla memoria. Progetto aperto è la copertina.
+
+La libreria locale conta **142 stili e 352 anteprime**. Dei 30 stili fuori release, uno è candidato e 29 restano sperimentali. La 0.5.16 conserva i suoi 112 stili. Questa candidatura non aggiorna la skill installata né i siti.
+
 ## Sei stili per i testi lunghi · 6 dicembre 2026
 
 La skill 0.5.16 sceglie tre proposte per i brani lunghi fra gli stessi sei stili del filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1). A Story in the Margin e Literary Editorial si aggiungono Editorial Matrix, Modern Minimalism, Filament Collage e Marker Editorial. La richiesta esplicita di uno stile ha precedenza. La [guida alla scelta](../references/scelta-stile.md) spiega come adattare le proposte al brano.
