@@ -1,0 +1,38 @@
+Design Style:
+  Name: Literary Editorial
+  Status: Proposta di revisione della pagina annotata
+  Concept: >
+    Una pagina di rivista letteraria con una nota di lettura. La pagina
+    funziona anche coprendo il margine. Scoprendolo, si coglie una possibilità
+    che il brano lascia implicita.
+  Canvas:
+    Ratio: '4:5'
+    Surface: Carta avorio, grana discreta, stampa piana.
+  Typography: >
+    Serif da libro di grande leggibilità, inchiostro bruno scuro. Tondo
+    regolare con un passaggio in corsivo vero. A capo nei cambi di voce,
+    spazi bianchi tra i momenti della storia. Una serie di ricordi può
+    diventare una breve strofa. Capolettera facoltativo integrato nella
+    prima parola. Bandiera sinistra e spazi naturali.
+  Marginalia:
+    Purpose: >
+      Scegli un gesto, un silenzio o un’ambiguità. Quale altra intenzione
+      potrebbe spiegare il gesto? Che cosa potrebbe succedere dopo?
+      Formula una domanda breve, oppure un’osservazione che apra una lettura
+      originale. Se il brano risponde già esplicitamente, cerca un’altra idea.
+      Evita estratti, parafrasi, riassunti, massime generiche e fatti inventati.
+    Placement: >
+      Una sola nota a lato, idealmente da quattro a nove parole. Inchiostro
+      vermiglio, corsivo leggibile anche a 320 pixel. Affiancala al passaggio
+      preciso e collegala con un tratto sottile. Un piccolo disegno a penna
+      può suggerire la relazione. Se il testo cresce, libera spazio nel
+      margine in corrispondenza della sola nota e allarga altrove la colonna.
+    Authorship: >
+      Distingui visivamente la voce editoriale da quella dell’autore. Usa
+      alla lettera una nota fornita. Se è richiesto il solo testo originale
+      o manca un’osservazione utile, usa un segno figurativo che aggiunga
+      una lettura oppure lascia il margine libero. Nessuna firma inventata.
+  Rules:
+    - Il brano rimane integro una volta sola nella colonna principale, con punteggiatura e accenti originali.
+    - L’eventuale attribuzione va allineata a destra sotto il brano e resta separata dalla nota.
+    - Genera tutta la composizione con ImageGen. Controlla entrambe le voci a 320 pixel.

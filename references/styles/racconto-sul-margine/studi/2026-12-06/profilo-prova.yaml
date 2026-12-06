@@ -1,0 +1,37 @@
+Design Style:
+  Name: Racconto sul margine
+  Status: Seconda proposta di sviluppo
+  Concept: >
+    Il disegno scorre lungo il margine come una seconda lettura della storia.
+    A ogni svolta del brano corrispondono una pausa visibile nel testo e
+    un cambiamento nell’illustrazione.
+  Canvas:
+    Ratio: '4:5'
+    Surface: Carta chiara, calda, con una grana leggera.
+  Typography:
+    Body: >
+      Serif da lettura con occhio ampio, tondo regolare, nero. Bandiera
+      sinistra, spazi naturali. La pagina deve leggersi a 320 pixel.
+    Rhythm: >
+      Leggi il brano ad alta voce. Individua la situazione iniziale, il punto
+      in cui cambia qualcosa e il congedo. Per un brano di 35–55 parole prova
+      tre o quattro gruppi separati da un intervallo visibile. Se il finale
+      contiene un elenco, manda a capo ogni elemento. Una frase breve può
+      avere una riga propria. Evita di spezzare articoli e nomi.
+    Emphasis: >
+      Scegli una svolta precisa. Dalle un corsivo vero o un peso più deciso
+      nel colore del disegno. Se serve, aumenta leggermente il corpo.
+      Una seconda enfasi più quieta può chiudere il racconto. Conserva
+      abbastanza tondo regolare perché il cambio di voce si senta.
+  Illustration: >
+    Disegno verticale continuo a pennino e pennello sul lato sinistro,
+    largo circa un quinto della pagina. Nero e un inchiostro colorato,
+    verde bosco come prima scelta. Lascia evolvere un dettaglio del brano
+    dall'alto in basso. Avvicina ogni passaggio alla riga che gli dà senso.
+    Chiudi alla base con una piccola scena. Proteggi le lettere e lascia
+    spazio per il respiro tra paragrafi. Semplifica il disegno se il testo cresce.
+  Rules:
+    - Mantieni il brano completo una sola volta, compresi accenti, maiuscole e punteggiatura.
+    - Rispetta i versi e i capoversi intenzionali forniti. Nessun titolo o testo di contorno inventato.
+    - Allinea l’eventuale attribuzione a destra, ben distinta e leggibile.
+    - Genera tutta la composizione con ImageGen. Verifica testo e ritmo anche a 320 pixel.

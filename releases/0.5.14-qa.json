@@ -1,0 +1,136 @@
+{
+  "version": "0.5.14",
+  "date": "2026-12-06",
+  "selection": {
+    "included": 112,
+    "candidates": 0,
+    "excluded": 29,
+    "categories": 11,
+    "added": [
+      "racconto-sul-margine",
+      "literary-editorial"
+    ],
+    "updated": [],
+    "development_only_since_this_release": [],
+    "long_text": [
+      "racconto-sul-margine",
+      "literary-editorial"
+    ]
+  },
+  "package": {
+    "tests_passed": 22,
+    "file_count": 280,
+    "composition_libraries": 80,
+    "sha256": "9d34b5760026f97beca69f27781b912580b1f46f78e1c3545821fb148b96a3bc",
+    "rebuilt_from_git_index": true,
+    "extracted_trees_identical": true,
+    "previous_package_sha256_verified": true,
+    "local_install_matches_extracted_zip": true,
+    "previous_install_backed_up": true
+  },
+  "development_gallery": {
+    "styles": 141,
+    "previews": 348,
+    "validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "long_text.cjs"
+    ],
+    "local_browser_widths": [
+      1440,
+      390,
+      320
+    ],
+    "sites": {
+      "version": 76,
+      "access": "custom",
+      "access_policy_revision": 1,
+      "styles": 141,
+      "previews": 342,
+      "preserved_online_variants": [
+        "optical-motion",
+        "dynamic-gradient"
+      ],
+      "release_filters_checked": [
+        112,
+        29,
+        141
+      ],
+      "local_browser_widths": [
+        1440,
+        390,
+        320
+      ],
+      "deployment_confirmed_by_sites": true,
+      "receipt": "../gallery/pubblicazione-v76.json",
+      "unchanged_style_cards": 139
+    }
+  },
+  "v1_catalog": {
+    "styles": 112,
+    "categories": 11,
+    "unchanged_previews": 110,
+    "build_validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "browser.cjs",
+      "release-0.5.14.cjs"
+    ],
+    "browser_tests_live": [
+      "browser.cjs",
+      "release-0.5.14.cjs"
+    ],
+    "live_preview_hashes_checked": 112,
+    "sites_version": 15,
+    "access": "public",
+    "access_policy_revision": 2,
+    "receipt": "../gallery/catalogo-v1/pubblicazione-v15.json"
+  },
+  "blind_tests": {
+    "evaluators": 1,
+    "word_counts": [
+      43,
+      62
+    ],
+    "display_width": 320,
+    "first_output_per_method": true,
+    "reference_images": false,
+    "scope": "Un valutatore ha confrontato le versioni sperimentali. Le modifiche successive ai colori e alle note precedono la pubblicazione. Il formato poteva suggerire il metodo e influire sulla leggibilità.",
+    "formats": {
+      "literal": [
+        1254,
+        1254
+      ],
+      "profile": [
+        1122,
+        1402
+      ]
+    },
+    "racconto_sul_margine": {
+      "publication": {
+        "profile": 1,
+        "literal": 0,
+        "ties": 1,
+        "profile_win_words": 43
+      },
+      "readability": {
+        "profile": 2,
+        "literal": 0,
+        "ties": 0
+      }
+    },
+    "literary_editorial": {
+      "publication": {
+        "profile": 1,
+        "literal": 0,
+        "ties": 1,
+        "profile_win_words": 62
+      },
+      "readability": {
+        "profile": 2,
+        "literal": 0,
+        "ties": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "project_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2",
+  "version_number": 15,
+  "version_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2~appgver_d4df3730eab88191842048c49d5c41fa",
+  "commit_sha": "b4db71f2ce60ddbee66c179bed86e8c90be0c560",
+  "deployment_id": "appgdep_6b1502848e448191995a4baf2bfcd70f",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-catalogo-v1.vincos.chatgpt.site",
+  "published_at": "2026-12-06T06:37:03.887186+00:00",
+  "access_mode": "public",
+  "access_policy_revision": 2,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.14",
+  "styles": 112,
+  "previews": 112,
+  "categories": 11,
+  "release_styles": 112,
+  "development_only": 0,
+  "long_text": [
+    "racconto-sul-margine",
+    "literary-editorial"
+  ],
+  "long_text_url": "https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1",
+  "archive_sha256": "sha256:e727e49891bebeea043184c02e41fadeb239d0816110a4caaac8da1336c6f1e1",
+  "archive_file_count": 124,
+  "previous_version": 14,
+  "added_styles": [
+    "racconto-sul-margine",
+    "literary-editorial"
+  ],
+  "updated_styles": [],
+  "promoted": [
+    "racconto-sul-margine",
+    "literary-editorial"
+  ],
+  "removed_from_release": [],
+  "local_archive_sha256": "sha256:43f38e6bd6389b5670d92e79355e7c6a9e9c9636a0e99a42d1c7351c99d04104",
+  "qa_report": "../../releases/0.5.14-qa.json"
+}

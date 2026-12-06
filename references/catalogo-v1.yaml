@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.13
+catalog_version: 0.5.14
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -2017,3 +2017,44 @@ styles:
   - micrografica
   - tipografia
   profile: references/styles/spec-sheet/profilo.yaml
+- id: racconto-sul-margine
+  family: illustrazione-decorazione
+  name: Racconto sul margine
+  aliases:
+  - racconto illustrato
+  - margine illustrato
+  - illustrated margin
+  - story in the margin
+  summary: Un disegno continuo scende lungo il margine e cambia insieme alla storia. Gli a capo, il corsivo
+    e pochi accenti di colore danno ritmo ai brani lunghi.
+  tags:
+  - illustrazione
+  - narrazione
+  - margine
+  - pennino
+  - corsivo
+  - racconto
+  - tipografia
+  long_text: true
+  profile: references/styles/racconto-sul-margine/profilo.yaml
+- id: literary-editorial
+  family: tipografia-editoriale
+  name: Literary Editorial
+  aliases:
+  - editoriale letterario
+  - letterario
+  - literary editorial
+  - marginalia
+  - pagina annotata
+  summary: Una pagina da leggere con calma. La serif, i corsivi e le pause guidano anche i brani lunghi.
+    Una breve nota a margine può suggerire una seconda interpretazione.
+  tags:
+  - letterario
+  - editoriale
+  - serif
+  - corsivo
+  - annotazioni
+  - carta
+  - tipografia
+  long_text: true
+  profile: references/styles/literary-editorial/profilo.yaml

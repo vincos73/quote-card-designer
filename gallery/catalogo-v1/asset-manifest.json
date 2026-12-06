@@ -1,9 +1,9 @@
 {
-  "catalog_version": "2026-12-05",
-  "v1_catalog_version": "0.5.13",
-  "generated_at_utc": "2026-12-05T18:18:40.868493+00:00",
+  "catalog_version": "2026-12-06",
+  "v1_catalog_version": "0.5.14",
+  "generated_at_utc": "2026-12-06T06:34:07.557733+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
-  "release_candidate_count": 110,
+  "release_candidate_count": 112,
   "release_candidate_ids": [
     "neon-collage",
     "blueprint",
@@ -114,7 +114,9 @@
     "editorial-matrix",
     "ascii-metamorphosis",
     "code-veil",
-    "spec-sheet"
+    "spec-sheet",
+    "racconto-sul-margine",
+    "literary-editorial"
   ],
   "experimental_count": 0,
   "experimental_ids": [],
@@ -1382,16 +1384,47 @@
       "source_image_width": 1122,
       "source_image_height": 1402,
       "export": "JPEG, sips qualità 90, lato lungo 1000 px"
+    },
+    {
+      "style_id": "racconto-sul-margine",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/racconto-sul-margine/studi/2026-12-06/principale.png",
+      "source_image_sha256": "37e342af7ef22e1f84cf6feab6dc2117b4d7236d32e801c1e9417afb76c89328",
+      "featured_example": 1,
+      "asset_path": "assets/racconto-sul-margine.jpg",
+      "asset_sha256": "0ee9623f4d42f95b621d2b38883e82f1c0004a63a0d1e9d992fe300f550c268e",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 378411,
+      "source_image_width": 1122,
+      "source_image_height": 1402,
+      "export": "JPEG, sips qualità 90, lato lungo 1000 px"
+    },
+    {
+      "style_id": "literary-editorial",
+      "source_kind": "generated_native",
+      "source_image": "references/styles/literary-editorial/studi/2026-12-06/principale.png",
+      "source_image_sha256": "65ac517833dc037ec077a4f5ad33f40b41e7490c0cffdb20a07798740c472603",
+      "featured_example": 5,
+      "asset_path": "assets/literary-editorial.jpg",
+      "asset_sha256": "e91e56ebab2527e3d112f4540ddea1a68b431f4744ea100d58e37879fe8a5b68",
+      "asset_width": 800,
+      "asset_height": 1000,
+      "asset_bytes": 308168,
+      "source_image_width": 1122,
+      "source_image_height": 1402,
+      "export": "JPEG, sips qualità 90, lato lungo 1000 px"
     }
   ],
   "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4",
   "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte. Dynamic Gradient usa ora il nuovo asset nativo DG7, registrato per singola voce. Per le revisioni successive si veda la provenienza della singola immagine.",
   "local_release_update": {
-    "version": "0.5.13",
-    "base_version": "0.5.12",
-    "base_commit": "8d24b23a4556fa94db77df4a9867c536a8ddf495",
+    "version": "0.5.14",
+    "base_version": "0.5.13",
+    "base_commit": "e9d95a30837904ae057561c680b2f4dbcb327b8a",
     "new_style_ids": [
-      "spec-sheet"
+      "racconto-sul-margine",
+      "literary-editorial"
     ],
     "updated_style_ids": [],
     "removed_style_ids": []

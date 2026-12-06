@@ -3,6 +3,8 @@
   const grid = document.getElementById('style-grid');
   const search = document.getElementById('search-input');
   const filter = document.getElementById('family-filter');
+  const longText = document.getElementById('long-text-filter');
+  longText.checked = new URL(location.href).searchParams.get('testi-lunghi') === '1';
   const nav = document.getElementById('family-nav');
   const count = document.getElementById('result-count');
   const empty = document.getElementById('empty-state');
@@ -32,13 +34,15 @@
     const query = normalize(search.value);
     const visible = data.items.filter(style => {
       if (category && style.family !== category) return false;
+      if (longText.checked && !style.long_text) return false;
       const fields = [style.name, style.summary, style.familyName, style.exampleLabel, ...(style.aliases || []), ...(style.tags || [])];
       return !query || fields.some(field => field && normalize(field).includes(query));
     });
     grid.replaceChildren(...visible.map(createCard));
-    count.textContent = `${visible.length} ${visible.length === 1 ? 'stile' : 'stili'}${category || query ? ` di ${data.items.length}` : ''}`;
+    const filtered = Boolean(category || query || longText.checked);
+    count.textContent = `${visible.length} ${visible.length === 1 ? 'stile' : 'stili'}${filtered ? ` di ${data.items.length}` : ''}`;
     empty.hidden = visible.length !== 0;
-    reset.hidden = !(category || query);
+    reset.hidden = !filtered;
     nav.querySelectorAll('.family-button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.category === category)));
   }
   function createCard(style) {
@@ -73,7 +77,26 @@
     status.textContent = copied ? `Nome copiato: ${name}` : `Copia non disponibile. Seleziona e copia questo nome: ${name}`;
     statusTimer = setTimeout(() => { status.textContent = ''; }, 5000);
   }
-  function clearFilters() { category = ''; filter.value = ''; search.value = ''; render(); search.focus(); }
+  function syncLengthLink() {
+    if (location.protocol === 'file:') return;
+    const url = new URL(location.href);
+    if (longText.checked) url.searchParams.set('testi-lunghi', '1');
+    else url.searchParams.delete('testi-lunghi');
+    history.replaceState(history.state, '', url);
+  }
+  longText.addEventListener('change', () => {
+    syncLengthLink();
+    render();
+  });
+  function clearFilters() {
+    category = '';
+    filter.value = '';
+    search.value = '';
+    longText.checked = false;
+    syncLengthLink();
+    render();
+    search.focus();
+  }
   reset.addEventListener('click', clearFilters); document.getElementById('reset-empty').addEventListener('click', clearFilters);
   filter.addEventListener('change', () => { category = filter.value; render(); }); search.addEventListener('input', render);
   document.getElementById('dialog-close').addEventListener('click', () => dialog.close());
@@ -90,6 +113,7 @@
     document.getElementById('page-title').textContent = title;
     document.getElementById('catalog-intro').textContent = 'Ingrandisci le anteprime e copia il nome dello stile che preferisci.';
     catalogUrl.searchParams.delete('confronta');
+    catalogUrl.searchParams.delete('testi-lunghi');
     const all = document.getElementById('compare-all');
     all.href = catalogUrl.href;
     all.hidden = false;

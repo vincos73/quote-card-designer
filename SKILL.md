@@ -2,7 +2,7 @@
 name: quote-card-designer
 description: "Crea o modifica quote card artistiche da frasi, testi o articoli, preservando la citazione. Aiuta a esplorare e scegliere gli stili disponibili."
 metadata:
-  version: "0.5.13"
+  version: "0.5.14"
 ---
 
 # Quote Card Designer
@@ -38,7 +38,7 @@ proponi tre punti di partenza con le informazioni disponibili, nello stesso
 messaggio in cui chiedi ciò che manca. Vale anche per un'invocazione senza
 una richiesta riconoscibile, in cui inviti l'utente a indicare cosa vuole fare.
 
-Per un articolo o un testo lungo, mostra i tre stili e i due link nella stessa
+Quando selezioni un estratto, mostra i tre stili e i due link nella stessa
 risposta che propone citazione e attribuzione. Vale anche per «estrai una
 frase». In quel caso presenta gli stili per un'eventuale card e fermati alla
 proposta. Se l'utente ha già scelto uno stile, mettilo per primo e presenta
@@ -75,10 +75,14 @@ conversazione continua.
   che la fonte consente di verificare. Prima di generare, raccogli la scelta del
   testo e dello stile; salta questa attesa solo se l'utente delega esplicitamente
   la selezione e la creazione.
-- Per un testo lungo fornito, applica lo stesso processo editoriale e proponi
-  un passaggio letterale prima di creare, salvo delega esplicita.
+- Se l’utente indica un brano da impaginare, conservalo per intero anche
+  quando è lungo. Per le proposte consulta le voci `long_text: true` del
+  catalogo e la [guida alla scelta](references/scelta-stile.md). Rispetta
+  lo stile richiesto anche se è fuori dalla selezione. Se invece l’utente
+  chiede di ricavare una citazione da una fonte, applica il processo
+  editoriale e proponi un passaggio letterale, salvo delega esplicita.
 - Risolvi nomi e alias nel [catalogo V1 incluso](references/catalogo-v1.yaml),
-  che fa fede per i 110 stili disponibili. Leggi il profilo YAML completo di
+  che fa fede per i 112 stili disponibili. Leggi il profilo YAML completo di
   ciascuno stile proposto e usa quello scelto per la generazione. Conserva le
   personalizzazioni esplicite. Se lo stile richiesto non è disponibile,
   spiega il limite e presenta le tre proposte dal catalogo attivo.
@@ -181,6 +185,10 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
 - Controlla testo, accenti, punteggiatura, attribuzione, leggibilità e rapporto
   fra lettering e immagine. Verifica le virgolette rispetto alla richiesta
   dell'utente, non ai delimitatori usati per scrivere il prompt.
+  Per i brani lunghi verifica anche la lettura a 320 pixel di larghezza.
+  Se è faticosa, libera spazio, separa i passaggi e riduci gli elementi
+  secondari. In Literary Editorial controlla che l’eventuale nota aggiunga
+  una lettura, resti distinta dalle parole dell’autore e sia leggibile.
   Se c'è un logo, controlla variante, fedeltà al file, leggibilità e posizione
   periferica, oltre alle modifiche collaterali della card.
   Distingui ciò che hai verificato dai limiti del

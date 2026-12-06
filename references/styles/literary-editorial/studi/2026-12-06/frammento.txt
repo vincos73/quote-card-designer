@@ -1,0 +1,91 @@
+crea una quote card del testo "Ci sono decisioni che sembrano improvvise soltanto perché nessuno ha tenuto il conto delle volte in cui siamo tornati sui nostri passi. Quando ho detto che avrei lasciato la città, gli amici mi hanno chiesto che cosa fosse successo quella settimana. Ho pensato alla pianta sul balcone. Da tre primavere, al momento di rinvasarla, sceglievo un vaso che potessi sollevare da solo." in stile Literary Editorial
+
+Design Style:
+  Name: Literary Editorial
+  Concept: >
+    Una pagina di narrativa in cui il carattere e le pause guidano la lettura.
+    Quando il testo lascia qualcosa da interpretare, il margine può ospitare
+    una seconda voce. Il brano deve funzionare anche coprendo il margine.
+  Canvas:
+    Ratio: '4:5'
+    Surface: Carta a grana discreta, stampa piana a tutta pagina.
+  Mood: [Letterario, Riflessivo, Essenziale]
+  Color Palette:
+    Fixed Colors: false
+    Selection: >
+      Ricava la tinta della carta e degli inchiostri dal tono o da un’immagine
+      del brano. La palette richiesta dall’utente ha la precedenza. In una serie
+      varia le tinte in base ai testi, salvo richiesta di colori coordinati.
+      Le palette degli esempi valgono per quei brani.
+    Roles: >
+      Assicura forte contrasto fra carta e testo. Puoi scegliere una seconda
+      tinta per la nota e il segno di richiamo. In monocromia distingui le
+      due voci con il taglio del carattere e la posizione.
+  Typography: >
+    Serif da libro con occhio ampio, tondo regolare e corsivo vero su un
+    passaggio significativo. A capo nei cambi di voce, pause bianche visibili
+    fra i momenti della storia. Una serie di ricordi può diventare una breve
+    strofa. Capolettera facoltativo integrato nella prima parola. Bandiera
+    sinistra e spazi naturali. Lascia al brano tutto il campo necessario.
+  Marginalia:
+    Decision: >
+      Se l’utente vuole il solo testo originale, ometti la nota. Se fornisce
+      una nota da includere, riportala alla lettera. Altrimenti aggiungi una
+      sola nota soltanto quando apre una lettura plausibile e nuova del brano.
+      Scegli un gesto, un silenzio o un’ambiguità. Una domanda o un’osservazione
+      può suggerire una relazione implicita. Se ripete, riassume, parafrasa,
+      anticipa una risposta esplicita, inventa fatti o suona generica,
+      omettila e restituisci spazio alla colonna principale.
+    Placement: >
+      Per una nota originale bastano spesso quattro o cinque parole. Affiancala
+      al punto preciso del testo con un tratto sottile. Un piccolo disegno a
+      penna può chiarire la relazione. Distingui la voce editoriale con la
+      posizione e un corsivo nitido di corpo vicino a quello del brano.
+      Se il testo cresce, apri il margine solo accanto alla nota. Mantieni
+      leggibili entrambe le voci sul telefono.
+  Rules:
+    - Stampa il brano integro una volta sola. Rispetta maiuscole, accenti, apostrofi, punteggiatura e capoversi intenzionali.
+    - Le sole scritte ammesse sono il testo richiesto, l’eventuale attribuzione e l’eventuale nota. Ometti testate, titoli inventati, intestazioni, etichette, rubriche, numeri di pagina, loghi e firme aggiunte.
+    - Lascia libero il bordo superiore. La prima riga è già parte del brano.
+    - Allinea l’eventuale attribuzione a destra sotto il brano e tienila separata dalla nota.
+    - Genera tutta la composizione con ImageGen. Controlla trascrizione, gerarchia e leggibilità a 320 pixel.
+Composition Library:
+  Style Name: Literary Editorial
+  Selection:
+    Basis: >
+      Scegli la struttura in base alle pause del brano e allo spazio di lettura.
+      Usa la pagina annotata soltanto se la nota soddisfa i criteri del profilo.
+      Altrimenti puoi lasciare il margine libero o accogliervi un piccolo segno
+      figurativo. Nelle composizioni prive di nota ometti anche i richiami orfani.
+  Families:
+    - id: annotated-page
+      Name: Pagina con nota di lettura
+      Use When: Una nota fornita o una lettura originale illumina un passaggio preciso.
+      Structure: >
+        Accosta alla colonna principale una sola breve nota in corsivo che
+        dialoghi con quel passaggio. Un tratto sottile collega i due punti.
+        Lascia libera la testa della pagina e inizia direttamente con il brano.
+      Text Adaptation: >
+        Il brano resta intero. Tieni la voce editoriale ben distinta e leggibile.
+        Se manca un’idea utile, scegli la colonna di lettura.
+      Format Adaptation: >
+        Sposta o restringi il margine per mantenere ampio il corpo. Puoi farlo
+        iniziare solo all’altezza del richiamo, allargando le altre righe.
+    - id: reading-column
+      Name: Colonna di lettura
+      Use When: La cadenza delle frasi da sola guida il lettore.
+      Structure: Allinea il testo su un asse sinistro e lascia irregolare il margine destro.
+      Text Adaptation: Separa le svolte con uno spazio visibile e scegli un passaggio in corsivo.
+      Format Adaptation: Adatta lunghezza delle righe e margini allo spazio, conservando il testo intero.
+    - id: balanced-page
+      Name: Pagina centrata
+      Use When: Una frase concisa ha due parti in equilibrio.
+      Structure: Distribuisci le due parti intorno a un asse centrale e lascia una pausa fra loro.
+      Text Adaptation: Mantieni interi i gruppi di senso e alterna tondo e corsivo con misura.
+      Format Adaptation: Modula gli spazi verticali. L’eventuale attribuzione rimane a destra.
+    - id: reading-with-fragment
+      Name: Lettura con frammento figurativo
+      Use When: Un piccolo dettaglio visivo può suggerire una relazione implicita.
+      Structure: Inserisci un solo frammento nel margine all’altezza del passaggio a cui si riferisce.
+      Text Adaptation: Lascia al brano la voce principale e usa il frammento come commento visivo silenzioso.
+      Format Adaptation: Se lo spazio si riduce, ridimensiona prima il disegno e poi ricomponi le righe.

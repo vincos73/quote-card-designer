@@ -1,5 +1,13 @@
 # Libreria condivisa fra portatile e iMac
 
+## Racconto sul margine e Literary Editorial · 6 dicembre 2026
+
+La skill 0.5.14 e il catalogo pubblico Sites 15 offrono **112 stili in 11 categorie**. Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1) raccoglie i due profili promossi. Per estendere la selezione, indica `long_text: true` nella voce di sviluppo e riporta il valore nei cataloghi distribuiti se lo stile è incluso. Valuta la leggibilità del brano nella dimensione d’uso. Il numero di parole è indicativo.
+
+La libreria riservata Sites 76 comprende **141 stili e 342 immagini**. Include 112 stili distribuiti e 29 in sviluppo. La build locale completa produce 348 immagini. Per riprodurre la versione online conserva le varianti di Optical e Dynamic Gradient già pubblicate. Su un altro computer installa la cartella estratta dallo ZIP della release.
+
+[Note della release](../releases/0.5.14.md) · [Catalogo](../gallery/catalogo-v1/pubblicazione-v15.json) · [Libreria](../gallery/pubblicazione-v76.json) · [Verifiche](../releases/0.5.14-qa.json)
+
 ## Spec Sheet · 5 dicembre 2026
 
 La skill 0.5.13 e il catalogo pubblico Sites 14 offrono **110 stili in 11 categorie**. Spec Sheet entra con il profilo e le tre composizioni già presenti nella libreria. Trama resta l’anteprima principale. Surreal Editorial e Screened Forms restano in sviluppo.

@@ -28,6 +28,25 @@ impedisce una scelta utile. Se due interpretazioni sono entrambe percorribili,
 puoi presentarle come alternative nello stesso messaggio di scelta. In sola
 esplorazione confronta gli effetti senza esigere una frase.
 
+## Quando il brano occupa più righe
+
+Per un brano da riportare integralmente parti dagli stili con
+`long_text: true`. Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1)
+mostra la stessa selezione nel catalogo pubblico. Puoi affiancare questo link
+al confronto e al catalogo completo quando l’utente cerca stili per un brano.
+La selezione è un consiglio editoriale. Valuta lo spazio che richiedono
+le parole, i capoversi, l’eventuale attribuzione e il formato richiesto.
+Evita soglie rigide di lunghezza.
+
+- **Racconto sul margine** accompagna la lettura con un disegno verticale.
+  Lascia una pausa alle svolte del racconto e usa il corsivo o il colore
+  per dare rilievo a poche parole. Scegli i colori in base al brano e
+  alle indicazioni dell’utente.
+- **Literary Editorial** mette al centro il brano, come in una rivista.
+  Una nota laterale può suggerire una lettura ulteriore. Omettila se
+  ripete il testo, se toglie spazio alla lettura o se l’utente vuole
+  solo le proprie parole. Evita testate, titoli e diciture inventate.
+
 ## Confronta pochi candidati
 
 Usa l'indice del catalogo attivo per individuare i candidati: quello incluso

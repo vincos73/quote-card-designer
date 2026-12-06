@@ -1,0 +1,16 @@
+Recompose this Italian literary card as a beautifully printed, front-facing full-bleed 4:5 page of a sophisticated literary quarterly. Preserve the warm ivory page, dark brown handsome humanist book serif, restrained vermilion and the distinctive editorial marginalia of the reference. Remove the old repeated marginal excerpt entirely. Reset the main passage in a wide flush-left column occupying about 72 percent of the page. Large, inviting regular serif type, natural spacing and ragged right. Create a clearly visible gap between each short paragraph below, a deliberate rhythm with real italics. Prioritize legibility when the page is only 320 pixels wide. Do not justify, hyphenate, abbreviate or duplicate. Set just one short NEW reader's question in the LEFT margin, in a distinctly separate medium-weight brick-red italic, comfortably legible. Give it room to wrap in short lines. A small, finely drawn vermilion pen vignette above the question and a fine vermilion pointer toward the relevant line of the passage bind the note to the text. Use the otherwise empty margin sparingly. Keep all illustration confined to the small note. The note is editorial commentary, separate from the quotation. No other text, metadata, headings, attribution, numbers, logos, frames or quotation marks. Retain exact Italian spelling, punctuation, accents and apostrophes.
+Preserve the beautiful vermilion initial P as the first letter of Per. Place just this new question in the margin, exactly:
+Un promemoria
+per la prossima
+conversazione?
+Break it over more lines if needed. Draw two tiny interlocking red speech bubbles like the cogs of a watch, without text, just above the question. Connect the note to “Accanto a ogni nome” with a subtle red line. Use real italics in the body for “non riguardava mai l’ora.” Let the three memories each begin on a fresh line like a stanza. Full body text follows, with four separate paragraphs:
+
+Per anni ho pensato che il lavoro di mio nonno fosse riparare orologi.
+
+Poi, riordinando il suo laboratorio, ho trovato il quaderno dove segnava le consegne.
+
+Accanto a ogni nome aveva scritto qualcosa che non riguardava mai l’ora.
+
+Una figlia all’estero,
+un esame da rifare,
+una gamba che faceva ancora male quando cambiava il tempo.

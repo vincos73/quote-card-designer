@@ -1,0 +1,50 @@
+Design Style:
+  Name: Racconto sul margine
+  Concept: >
+    Il disegno scorre lungo il margine come una seconda lettura della storia.
+    A ogni svolta del brano corrispondono una pausa visibile nel testo e
+    un cambiamento nell’illustrazione.
+  Canvas:
+    Ratio: '4:5'
+    Surface: Pagina piana, carta a grana leggera, immagine fino ai bordi.
+  Mood: [Narrativo, Illustrato, Intimo]
+  Color Palette:
+    Fixed Colors: false
+    Selection: >
+      Scegli ogni volta i colori a partire da un dettaglio concreto del brano,
+      dalla luce della scena o dal tono del racconto. La palette richiesta
+      dall’utente ha la precedenza. In una serie varia gli inchiostri fra le
+      card quando cambia il soggetto, salvo richiesta di colori coordinati.
+    Roles: >
+      Carta e caratteri devono avere un contrasto forte. Usa pochi inchiostri
+      per il disegno e riprendine uno su un passaggio significativo. Anche la
+      carta può cambiare tinta. Con una sola tinta, distingui le enfasi con il
+      corsivo, il peso o il corpo. I colori degli esempi valgono per quelle scene.
+  Typography:
+    Body: >
+      Serif da lettura con occhio ampio, tondo regolare. Bandiera sinistra,
+      spazi naturali. La pagina deve leggersi a 320 pixel di larghezza.
+    Rhythm: >
+      Individua la situazione iniziale, il punto in cui cambia qualcosa e il
+      congedo. Per i brani lunghi prova tre o quattro gruppi separati da un
+      intervallo ben visibile. In un elenco narrativo puoi mandare a capo ogni
+      elemento. Una frase breve può avere una riga propria. Tieni insieme
+      articoli e nomi. Adatta il numero delle pause al senso del testo.
+    Emphasis: >
+      Scegli una svolta precisa. Dalle un corsivo vero o un peso più deciso
+      nel colore del disegno. Se serve, aumenta leggermente il corpo.
+      Una seconda enfasi più quieta può chiudere il racconto. Conserva
+      abbastanza tondo regolare perché il cambio di voce si senta.
+  Illustration: >
+    Disegna a pennino e pennello una sequenza verticale continua sul margine
+    sinistro, larga circa un quinto della pagina. Fai evolvere un dettaglio
+    concreto del brano dall’alto in basso. Accosta ogni passaggio alle righe
+    corrispondenti. Una piccola scena alla base conclude il disegno. Lascia
+    libero il campo di lettura. Per una frase breve bastano un gesto e la sua
+    conseguenza. Se lo spazio si riduce, semplifica il disegno per conservare
+    la dimensione delle lettere e la pausa tra i capoversi.
+  Rules:
+    - Trascrivi il brano completo una sola volta, rispettando maiuscole, accenti, apostrofi, punteggiatura e capoversi intenzionali.
+    - Stampa soltanto il testo fornito. Ometti nome dello stile, titoli, testate, etichette, didascalie e firme inventate.
+    - Allinea l’eventuale attribuzione a destra sotto il brano, ben distinta e leggibile.
+    - Genera tutta la composizione con ImageGen. Controlla trascrizione, ritmo e leggibilità a 320 pixel.

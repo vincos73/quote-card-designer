@@ -1,5 +1,5 @@
 {
-  "version": "0.5.13",
+  "version": "0.5.14",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -2118,6 +2118,65 @@
         "micrografica",
         "tipografia"
       ]
+    },
+    {
+      "id": "racconto-sul-margine",
+      "index": 111,
+      "name": "Racconto sul margine",
+      "aliases": [
+        "racconto illustrato",
+        "margine illustrato",
+        "illustrated margin",
+        "story in the margin"
+      ],
+      "summary": "Un disegno continuo scende lungo il margine e cambia insieme alla storia. Gli a capo, il corsivo e pochi accenti di colore danno ritmo ai brani lunghi.",
+      "family": "illustrazione-decorazione",
+      "familyName": "Illustrazione e decorazione",
+      "exampleLabel": "1 · Il traghetto · segnale nella notte",
+      "availability": "included",
+      "asset": "assets/racconto-sul-margine.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "illustrazione",
+        "narrazione",
+        "margine",
+        "pennino",
+        "corsivo",
+        "racconto",
+        "tipografia"
+      ],
+      "long_text": true
+    },
+    {
+      "id": "literary-editorial",
+      "index": 112,
+      "name": "Literary Editorial",
+      "aliases": [
+        "editoriale letterario",
+        "letterario",
+        "literary editorial",
+        "marginalia",
+        "pagina annotata"
+      ],
+      "summary": "Una pagina da leggere con calma. La serif, i corsivi e le pause guidano anche i brani lunghi. Una breve nota a margine può suggerire una seconda interpretazione.",
+      "family": "tipografia-editoriale",
+      "familyName": "Tipografia e impaginazione",
+      "exampleLabel": "5 · Il vaso · nota di lettura",
+      "availability": "included",
+      "asset": "assets/literary-editorial.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "letterario",
+        "editoriale",
+        "serif",
+        "corsivo",
+        "annotazioni",
+        "carta",
+        "tipografia"
+      ],
+      "long_text": true
     }
   ]
 }

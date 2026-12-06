@@ -1,0 +1,15 @@
+Refine this Italian literary editorial page as a complete flat 4:5 portrait print. Preserve the exact main text, warm ivory paper, brown letterpress type, vermilion drop cap P, paragraph spacing, italic emphasis and short final lines. Fix the marginal note, which is too tiny to read. REPLACE the old red question completely. The only marginal text now reads exactly these three short lines:
+Un diario
+a più
+voci?
+Set it in a VERY LEGIBLE, substantial dark vermilion italic, about 80 percent of the main text size, large enough to read at phone size. Give it the left quarter of the sheet at the level of “Accanto a ogni nome”. Allow an extra indentation of just that paragraph if needed. Keep generous whitespace. Above this three-line question draw two interlocking speech balloons in vermilion pen, no words inside. Connect the question to the passage with the fine vermilion rule. Maintain one clear reading order for the large dark main text. Preserve all words, punctuation and accents, no hyphenation. Use the whole page, with generous but efficient outer margins. No other text, no metadata, no author. The main text, exactly once including its initial P, is:
+
+Per anni ho pensato che il lavoro di mio nonno fosse riparare orologi.
+
+Poi, riordinando il suo laboratorio, ho trovato il quaderno dove segnava le consegne.
+
+Accanto a ogni nome aveva scritto qualcosa che non riguardava mai l’ora.
+
+Una figlia all’estero,
+un esame da rifare,
+una gamba che faceva ancora male quando cambiava il tempo.

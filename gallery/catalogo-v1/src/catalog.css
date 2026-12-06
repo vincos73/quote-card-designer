@@ -86,3 +86,23 @@ body{font-size:14px}
   .comparing .card-title { min-height: 2.8em; font-size: 13px; }
   .comparing .copy-button { padding-inline: 6px; }
 }
+
+.results-line { flex-wrap: wrap; gap: 4px 16px; margin-block: 6px; }
+.results-line p { margin-left: auto; }
+.long-text-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+}
+.long-text-option input { width: 18px; height: 18px; margin: 0; accent-color: var(--focus); }
+@media (max-width: 620px) {
+  .results-line { margin-bottom: 14px; }
+  .long-text-option { width: 100%; }
+  .results-line p { margin-left: 0; }
+  .reset-button { min-height: 44px; font-size: 13px; }
+}

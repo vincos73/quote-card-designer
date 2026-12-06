@@ -32,6 +32,9 @@ def build(output: Path) -> None:
     (output / 'assets').mkdir(exist_ok=True)
     for style in data['items']:
         entry = by_id[style['id']]
+        long_text = entry.get('long_text', False)
+        if not isinstance(long_text, bool) or style.get('long_text', False) is not long_text:
+            raise ValueError(f"Long text filter differs from the skill catalog: {style['id']}")
         style['aliases'] = entry['aliases']
         style['tags'] = entry['tags']
         relative = Path(style['asset'])

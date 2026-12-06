@@ -7,3 +7,20 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
 .style[hidden]{display:none!important}
+
+.long-text-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.long-text-option input { width: 18px; height: 18px; margin: 0; accent-color: var(--focus); }
+.long-text-option input:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+@media (max-width: 600px) {
+  .toolbar .long-text-option { flex-basis: 100%; }
+  .toolbar .text-button { min-height: 44px; font-size: 13px; }
+}
+@media print { .long-text-option { display: none; } }

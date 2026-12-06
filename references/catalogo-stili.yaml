@@ -40,7 +40,7 @@ families:
 release_selection:
   status: selected
   selected_by: user
-  date: '2026-12-05'
+  date: '2026-12-06'
   styles:
   - neon-collage
   - blueprint
@@ -152,7 +152,9 @@ release_selection:
   - ascii-metamorphosis
   - code-veil
   - spec-sheet
-  catalog_version: 0.5.13
+  - racconto-sul-margine
+  - literary-editorial
+  catalog_version: 0.5.14
 styles:
 - id: dada-black
   release_candidate: true
@@ -2956,7 +2958,8 @@ styles:
   example_2_text: Le idee migliori prendono strade inattese.
   example_2_label: Sentiero impossibile · nero e ocra
 - id: literary-editorial
-  release_candidate: false
+  release_candidate: true
+  long_text: true
   v1_shortlisted: false
   production_mode: generative
   family: tipografia-editoriale
@@ -2967,8 +2970,8 @@ styles:
   - literary editorial
   - marginalia
   - pagina annotata
-  summary: Stile in esplorazione con serif da lettura, corsivo e margini ampi. La variante annotata collega
-    un estratto della frase alla sua ripresa laterale.
+  summary: Una pagina da leggere con calma. La serif, i corsivi e le pause guidano anche i brani lunghi.
+    Una breve nota a margine può suggerire una seconda interpretazione.
   tags:
   - letterario
   - editoriale
@@ -2978,18 +2981,73 @@ styles:
   - carta
   - tipografia
   profile: references/styles/literary-editorial/profilo.yaml
-  example_count: 2
-  featured_example: 2
+  example_count: 5
+  featured_example: 5
   example: references/styles/literary-editorial/esempio.png
-  example_label: Prima esplorazione · colonna letteraria
+  example_label: Archivio · colonna letteraria
   example_text: Leggere è dare tempo a un’altra vita.
   notes: references/styles/literary-editorial/note.md
   example_prompt: references/styles/literary-editorial/prompt-esempio.md
   example_2: references/styles/literary-editorial/esempio-2.png
-  example_2_label: Seconda esplorazione · pagina annotata
+  example_2_label: Archivio · nota con estratto
   example_2_text: Ciò che resta ai margini cambia il centro.
   notes_2: references/styles/literary-editorial/note-2.md
   example_prompt_2: references/styles/literary-editorial/prompt-esempio-2.md
+  example_3: references/styles/literary-editorial/studi/2026-12-06/orologiaio.png
+  example_3_label: L’orologiaio · nota di lettura
+  example_3_text: Per anni ho pensato che il lavoro di mio nonno fosse riparare orologi. Poi, riordinando il suo laboratorio, ho trovato il quaderno dove segnava le consegne. Accanto a ogni nome aveva scritto qualcosa che non riguardava mai l’ora. Una figlia all’estero, un esame da rifare, una gamba che faceva ancora male quando cambiava il tempo.
+  example_prompt_3: references/styles/literary-editorial/studi/2026-12-06/orologiaio.txt
+  notes_3: references/styles/literary-editorial/PROVENIENZA.md
+  example_4: references/styles/literary-editorial/studi/2026-12-06/frammento.png
+  example_4_label: Il vaso · disegno a margine
+  example_4_text: Ci sono decisioni che sembrano improvvise soltanto perché nessuno ha tenuto il conto delle volte in cui siamo tornati sui nostri passi. Quando ho detto che avrei lasciato la città, gli amici mi hanno chiesto che cosa fosse successo quella settimana. Ho pensato alla pianta sul balcone. Da tre primavere, al momento di rinvasarla, sceglievo un vaso che potessi sollevare da solo.
+  example_prompt_4: references/styles/literary-editorial/studi/2026-12-06/frammento.txt
+  notes_4: references/styles/literary-editorial/PROVENIENZA.md
+  example_5: references/styles/literary-editorial/studi/2026-12-06/principale.png
+  example_5_label: Il vaso · nota di lettura
+  example_5_text: Ci sono decisioni che sembrano improvvise soltanto perché nessuno ha tenuto il conto delle volte in cui siamo tornati sui nostri passi. Quando ho detto che avrei lasciato la città, gli amici mi hanno chiesto che cosa fosse successo quella settimana. Ho pensato alla pianta sul balcone. Da tre primavere, al momento di rinvasarla, sceglievo un vaso che potessi sollevare da solo.
+  example_prompt_5: references/styles/literary-editorial/studi/2026-12-06/principale.txt
+  notes_5: references/styles/literary-editorial/PROVENIENZA.md
+- id: racconto-sul-margine
+  release_candidate: true
+  long_text: true
+  v1_shortlisted: false
+  production_mode: generative
+  family: illustrazione-decorazione
+  name: Racconto sul margine
+  aliases:
+  - racconto illustrato
+  - margine illustrato
+  - illustrated margin
+  - story in the margin
+  summary: Un disegno continuo scende lungo il margine e cambia insieme alla storia. Gli a capo,
+    il corsivo e pochi accenti di colore danno ritmo ai brani lunghi.
+  tags:
+  - illustrazione
+  - narrazione
+  - margine
+  - pennino
+  - corsivo
+  - racconto
+  - tipografia
+  profile: references/styles/racconto-sul-margine/profilo.yaml
+  example_count: 3
+  featured_example: 1
+  example: references/styles/racconto-sul-margine/studi/2026-12-06/principale.png
+  example_label: Il traghetto · segnale nella notte
+  example_text: Sul traghetto della sera mia madre restava sul ponte anche in pieno inverno. Aspettava che le luci del porto diventassero un filo sottile. Poi tirava fuori dalla tasca una piccola torcia rossa e salutava qualcuno che da terra, diceva, sapeva dove guardare.
+  example_prompt: references/styles/racconto-sul-margine/studi/2026-12-06/principale.txt
+  notes: references/styles/racconto-sul-margine/PROVENIENZA.md
+  example_2: references/styles/racconto-sul-margine/studi/2026-12-06/finestra.png
+  example_2_label: La finestra · tre scene
+  example_2_text: Il giorno in cui hanno tolto le impalcature, tutti in strada guardavano la facciata restaurata. Io cercavo la finestra del terzo piano. Per sei mesi, ogni mattina, da quella finestra una bambina aveva passato un biscotto al muratore che lavorava alla sua altezza.
+  example_prompt_2: references/styles/racconto-sul-margine/studi/2026-12-06/finestra.txt
+  notes_2: references/styles/racconto-sul-margine/PROVENIENZA.md
+  example_3: references/styles/racconto-sul-margine/studi/2026-12-06/biblioteca.png
+  example_3_label: La biblioteca · pause e corsivo
+  example_3_text: Alla chiusura della biblioteca, la ragazza del banco mi ha chiesto come finiva il libro. Le ho risposto che mi mancavano due pagine. Ha riacceso la lampada sul tavolo e si è seduta ad aspettare.
+  example_prompt_3: references/styles/racconto-sul-margine/studi/2026-12-06/biblioteca.txt
+  notes_3: references/styles/racconto-sul-margine/PROVENIENZA.md
 - id: symbolic-modernism
   release_candidate: true
   v1_shortlisted: false

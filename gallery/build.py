@@ -54,6 +54,8 @@ const count = document.getElementById('result-count');
 const empty = document.getElementById('empty');
 const expand = document.getElementById('expand-all');
 const resetFilters = document.getElementById('reset-filters');
+const longText = document.getElementById('long-text-filter');
+longText.checked = new URL(location.href).searchParams.get('testi-lunghi') === '1';
 const releaseFilters = [...document.querySelectorAll('input[name="release-status"]')];
 const familyOptions = [...document.querySelectorAll('.family-option')];
 const familyTags = [...document.querySelectorAll('.family-tag')];
@@ -79,7 +81,8 @@ function applyFilters(){
       || (releaseStatus === 'selected' && style.dataset.releaseCandidate === 'true')
       || (releaseStatus === 'shortlisted' && style.dataset.v1Shortlisted === 'true')
       || (releaseStatus === 'unreleased' && style.dataset.releaseCandidate === 'false');
-    style.hidden = !(familyMatches && searchMatches && releaseMatches);
+    const lengthMatches = !longText.checked || style.dataset.longText === 'true';
+    style.hidden = !(familyMatches && searchMatches && releaseMatches && lengthMatches);
   });
   familyOptions.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.familyFilter === selectedFamily)));
   familyTags.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.familyFilter === selectedFamily)));
@@ -88,9 +91,20 @@ function applyFilters(){
   const n = visibleStyles().length;
   count.textContent = n === styles.length ? `${n} stili` : `${n} di ${styles.length} stili`;
   empty.hidden = n !== 0;
-  resetFilters.disabled = !selectedFamily && !search.value && releaseStatus === 'all';
+  resetFilters.disabled = !selectedFamily && !search.value && releaseStatus === 'all' && !longText.checked;
   updateExpand();
 }
+function syncLengthLink() {
+  if (location.protocol === 'file:') return;
+  const url = new URL(location.href);
+  if (longText.checked) url.searchParams.set('testi-lunghi', '1');
+  else url.searchParams.delete('testi-lunghi');
+  history.replaceState(history.state, '', url);
+}
+longText.addEventListener('change', () => {
+  syncLengthLink();
+  applyFilters();
+});
 search.addEventListener('input',applyFilters);
 releaseFilters.forEach(input => input.addEventListener('change',applyFilters));
 document.querySelectorAll('[data-family-filter]').forEach(button => button.addEventListener('click',()=>{
@@ -98,8 +112,15 @@ document.querySelectorAll('[data-family-filter]').forEach(button => button.addEv
   applyFilters();
 }));
 function clearFilters(){
-  search.value = ''; selectedFamily = ''; releaseFilters[0].checked = true; applyFilters(); search.focus();
+  search.value = '';
+  selectedFamily = '';
+  releaseFilters[0].checked = true;
+  longText.checked = false;
+  syncLengthLink();
+  applyFilters();
+  search.focus();
 }
+applyFilters();
 resetFilters.addEventListener('click',clearFilters);
 document.getElementById('reset-search').addEventListener('click',clearFilters);
 expand.addEventListener('click',()=>{
@@ -244,6 +265,9 @@ def build():
         identifier = style['id']
         family_id = style['family']
         family_name = family_by_id[family_id]
+        if not isinstance(style.get('long_text', False), bool):
+            raise ValueError(f'Valore long_text non valido per {identifier}')
+        length_attribute = ' data-long-text="true"' if style.get('long_text') else ''
         is_candidate = bool(style.get('release_candidate'))
         is_shortlisted = bool(style.get('v1_shortlisted'))
         if is_candidate and is_shortlisted:
@@ -290,7 +314,7 @@ def build():
             label = 'Palette variabile' if variable_palette else 'Colori nel profilo'
             palette_info = f'<span class="palette-note">{label}</span>'
         search = ' '.join([style['name'], style['summary'], style.get('search_terms', ''), family_name, method, *style['tags'], *style['aliases'], *profile.get('Mood',[])])
-        cards.append(f'''<article class="style" id="{identifier}" data-family="{escape(family_id)}" data-release-candidate="{str(is_candidate).lower()}" data-v1-shortlisted="{str(is_shortlisted).lower()}" data-production-mode="{escape(style.get('production_mode', ''))}" data-search="{escape(search)}">
+        cards.append(f'''<article class="style" id="{identifier}"{length_attribute} data-family="{escape(family_id)}" data-release-candidate="{str(is_candidate).lower()}" data-v1-shortlisted="{str(is_shortlisted).lower()}" data-production-mode="{escape(style.get('production_mode', ''))}" data-search="{escape(search)}">
 <div class="examples">{example_html}</div>
 <div class="style-info"><div class="style-header"><h2>{escape(style['name'])}</h2>{palette_info}</div>
 <button class="family-tag" data-family-filter="{escape(family_id)}" aria-controls="catalogo" aria-pressed="false" aria-label="Filtra per categoria: {escape(family_name)}">{escape(family_name)}</button>
@@ -317,8 +341,9 @@ def build():
 <main><div class="intro"><div><h1>Catalogo degli stili</h1><p>Esplora gli esempi disponibili per ogni linguaggio visivo ed espandi la scheda per consultare il profilo completo.</p>{comparison_link}</div></div>
 <section aria-label="Strumenti del catalogo" class="toolbar">
 <label class="searchbox" for="search"><span>Cerca uno stile</span><span class="input-wrap">{ICONS['search']}<input id="search" type="search" placeholder="Nome, categoria, atmosfera o tecnica" autocomplete="off" aria-controls="catalogo"></span></label>
+<label class="long-text-option"><input id="long-text-filter" type="checkbox" aria-controls="catalogo">Adatti ai testi lunghi</label>
 <div class="toolbar-right"><span class="count" id="result-count" role="status" aria-live="polite">{count} stili</span><button class="text-button reset-filters" id="reset-filters" disabled>Azzera filtri</button><button class="text-button" id="expand-all" aria-controls="catalogo" aria-expanded="false">Apri tutte le descrizioni</button></div></section>
-<fieldset class="family-filters"><legend>Filtra per categoria</legend><div class="family-options"><button class="family-option" data-family-filter="" aria-controls="catalogo" aria-pressed="true"><span>Tutte le categorie</span><span class="family-number">{count}</span></button>{family_filters}</div><p class="filter-note" id="family-description" aria-live="polite">Ogni stile ha una categoria principale. Puoi combinarla con la ricerca e lo stato release.</p></fieldset>
+<fieldset class="family-filters"><legend>Filtra per categoria</legend><div class="family-options"><button class="family-option" data-family-filter="" aria-controls="catalogo" aria-pressed="true"><span>Tutte le categorie</span><span class="family-number">{count}</span></button>{family_filters}</div><p class="filter-note" id="family-description" aria-live="polite">Ogni stile ha una categoria principale. Puoi combinarla con la ricerca, la lunghezza del testo e lo stato della release.</p></fieldset>
 <fieldset class="release-filters"><legend>Stato release</legend><div class="release-options">
 <label class="release-filter"><input name="release-status" type="radio" value="all" aria-controls="catalogo" checked><span>Tutti ({count})</span></label>
 <label class="release-filter"><input name="release-status" type="radio" value="selected" aria-controls="catalogo"><span>Selezionati V1 ({release_count})</span></label>

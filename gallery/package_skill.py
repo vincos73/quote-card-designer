@@ -40,7 +40,13 @@ def package(destination=None):
     names = {}
     composition_count = 0
     for style in catalog['styles']:
-        if style != {k: by_id[style['id']][k] for k in INDEX_KEYS}:
+        source = by_id[style['id']]
+        expected = {key: source[key] for key in INDEX_KEYS}
+        if 'long_text' in source:
+            if type(source['long_text']) is not bool or type(style.get('long_text')) is not bool:
+                raise ValueError(f"Invalid long_text flag for {style['id']}")
+            expected['long_text'] = source['long_text']
+        if style != expected:
             raise ValueError(f"V1 metadata differs for {style['id']}")
         if style['family'] not in families:
             raise ValueError(f"Unknown family for {style['id']}")

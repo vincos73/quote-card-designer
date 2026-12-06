@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **110 stili in 11 categorie** della skill **0.5.13**. L’interfaccia è Indice svizzero.
+I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **112 stili in 11 categorie** della skill **0.5.14**. L’interfaccia è Indice svizzero.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
@@ -77,3 +77,11 @@ Sites ha pubblicato la versione 13 con lo stesso accesso pubblico. I test sul do
 [Spec Sheet, Blueprint e Digital Blueprint a confronto](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=spec-sheet,blueprint,digital-blueprint). La nuova anteprima di Spec Sheet deriva dal PNG ImageGen di Trama, il terzo esempio della libreria. Il manifesto registra la provenienza e gli hash del PNG e del JPEG. Le 109 anteprime precedenti sono invariate.
 
 La [versione 14 di Sites](pubblicazione-v14.json) mantiene l’accesso pubblico. Il test [release-0.5.13.cjs](tests/release-0.5.13.cjs) controlla selezione, ricerca per nome e alias, anteprime e impronte delle 110 immagini. [Verifiche](../../releases/0.5.13-qa.json)
+
+## Testi lunghi · 0.5.14 · 6 dicembre 2026
+
+Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1) seleziona Racconto sul margine e Literary Editorial. Il parametro `testi-lunghi=1` apre la selezione. Il campo facoltativo `long_text: true` deve coincidere nella voce di sviluppo, nel catalogo distribuito e in `src/style-data.json`. Se il campo manca, lo stile resta visibile nel catalogo completo. Il filtro esprime una scelta editoriale e si può combinare con ricerca e categoria.
+
+Il manifesto registra la provenienza dei due nuovi JPEG, esportati dai PNG generati con ImageGen. Le 110 anteprime precedenti sono invariate. Il test [release-0.5.14.cjs](tests/release-0.5.14.cjs) verifica la selezione, le anteprime e il filtro.
+
+[Pubblicazione Sites 15](pubblicazione-v15.json) · [Verifiche](../../releases/0.5.14-qa.json)

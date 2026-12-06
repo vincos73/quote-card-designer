@@ -47,6 +47,15 @@ class PackagedSkillTests(unittest.TestCase):
         directories = {p.name for p in (self.extracted / 'references/styles').iterdir() if p.is_dir()}
         self.assertEqual(directories, {Path(profile).parts[2] for profile in expected})
 
+    def test_long_text_selection_matches_the_distributed_portion_of_the_library(self):
+        library = yaml.safe_load((ROOT / 'references/catalogo-stili.yaml').read_text())
+        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
+        expected = {s['id'] for s in library['styles']
+                    if s.get('release_candidate') and s.get('long_text') is True}
+        actual = {s['id'] for s in catalog['styles'] if s.get('long_text') is True}
+        self.assertEqual(actual, expected)
+        self.assertTrue({'racconto-sul-margine', 'literary-editorial'} <= actual)
+
     def test_spec_sheet_aliases_load_the_three_development_compositions(self):
         catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
         styles = {s['id']: s for s in catalog['styles']}

@@ -132,6 +132,10 @@ Usa una struttura leggibile, in italiano o inglese secondo l'ambiente:
    specifica che non devono comparire nell'immagine. Conserva le virgolette
    interne che fanno parte del contenuto, senza aggiungerne attorno alla frase.
    Spiega al generatore che una firma personale non è l'autore della citazione.
+   In Literary Editorial, se il profilo e la richiesta consentono una breve
+   nota che arricchisce la lettura, scrivila per esteso in un campo separato.
+   Distingui il commento dal brano e dall’attribuzione anche sulla pagina.
+   Se la nota è superflua, restituisci lo spazio al testo.
 5. Per un logo generato insieme alla nuova card, passa il file della variante selezionata come
    input immagine, distinguendolo dalla base da modificare e dalle reference di
    stile. Specifica una sola posizione periferica, il rapporto di scala con la
@@ -141,7 +145,7 @@ Usa una struttura leggibile, in italiano o inglese secondo l'ambiente:
    seconda firma scritta.
    Se occorre riprodurre fedelmente il marchio, chiedi a ImageGen la card completa con
    la frase e una zona periferica libera. Applica poi il logo originale come livello.
-6. Vincoli di leggibilità e divieto di testi inventati.
+6. Vincoli di leggibilità. Limita le scritte agli elementi definiti sopra.
 
 Mantieni i dati visivi concreti. Non ridurre una scheda a «bello, artistico,
 nello stile indicato». Evita anche di appesantire il prompt con altri stili,
