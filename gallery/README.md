@@ -1,5 +1,11 @@
 # Galleria degli stili
 
+## Visual Inventory · 6 dicembre 2026
+
+La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#visual-inventory) alla versione 79 mostra 142 stili e 346 immagini. Il filtro Candidates restituisce Visual Inventory con quattro esempi. Le 141 schede precedenti restano identiche, incluse le varianti online di Optical e Dynamic Gradient. Per aggiornare il sito partire dalla versione online, che contiene sei immagini in meno della build locale completa. Accessi, catalogo pubblico Sites 17 e skill 0.5.16 invariati.
+
+[Ricevuta e verifiche](pubblicazione-v79.json) · [Provenienza degli esempi](../references/styles/visual-inventory/PROVENIENZA.md)
+
 ## Sei stili per i testi lunghi · 6 dicembre 2026
 
 La skill 0.5.16 sceglie tre proposte per i brani lunghi fra gli stessi sei stili del filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1). A Story in the Margin e Literary Editorial si aggiungono Editorial Matrix, Modern Minimalism, Filament Collage e Marker Editorial. La richiesta esplicita di uno stile ha precedenza. La [guida alla scelta](../references/scelta-stile.md) spiega come adattare le proposte al brano.

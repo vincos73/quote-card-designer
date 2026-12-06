@@ -4,7 +4,7 @@
 
 [Visual Inventory](../references/styles/visual-inventory/PROVENIENZA.md) entra nella libreria di sviluppo come unico candidato, nella categoria Fotografia e atmosfere. Il profilo offre Inventario aperto e Inventario a scomparti. La scheda raccoglie le due prove sul progetto e le due sulla memoria. Progetto aperto è la copertina.
 
-La libreria locale conta **142 stili e 352 anteprime**. Dei 30 stili fuori release, uno è candidato e 29 restano sperimentali. La 0.5.16 conserva i suoi 112 stili. Questa candidatura non aggiorna la skill installata né i siti.
+La [gallery riservata su Sites](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#visual-inventory) è alla versione 79 con **142 stili e 346 anteprime**. Dei 30 stili fuori release, uno è candidato e 29 restano sperimentali. La build locale completa produce 352 anteprime. Nei prossimi aggiornamenti conservare le varianti online di Optical e Dynamic Gradient. La skill 0.5.16 e il catalogo pubblico Sites 17 mantengono i 112 stili distribuiti. Accessi invariati. [Ricevuta e verifiche](../gallery/pubblicazione-v79.json).
 
 ## Sei stili per i testi lunghi · 6 dicembre 2026
 

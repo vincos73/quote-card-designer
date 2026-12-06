@@ -1,0 +1,47 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 79,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_ea0362db117c8191b7abf7f6900857b4",
+  "commit_sha": "44cc59eb9bbb79108472007fbb2853601eb63271",
+  "deployment_id": "appgdep_6b1540e0030c819181aa6d22907645d0",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-06T11:03:13.768339+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.16",
+  "styles": 142,
+  "previews": 346,
+  "categories": 11,
+  "release_styles": 112,
+  "development_only": 30,
+  "candidates": [
+    "visual-inventory"
+  ],
+  "archive_sha256": "sha256:271d9b22e3a7acc8ae92083c421e5260f42c58e0c1536b8ea1335446f3c32070",
+  "archive_file_count": 635,
+  "previous_version": 78,
+  "added_styles": [
+    "visual-inventory"
+  ],
+  "promoted": [],
+  "removed_from_release": [],
+  "local_archive_sha256": "sha256:4ecae9dc4daae5e7dbffd9f3ad644d7f0966788ce12ce7f349fa20ed4c27cd9d",
+  "verified": {
+    "previous_cards_unchanged": 141,
+    "local_preview_widths": [
+      320,
+      1440
+    ],
+    "live_candidate_filter": [
+      "visual-inventory"
+    ],
+    "live_images_loaded": 4,
+    "installed_files_matching_release_manifest": 280,
+    "public_catalog_unchanged": true,
+    "public_catalog_version": 17,
+    "public_catalog_version_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2~appgver_2f9123d77d288191ac2c52344a9cc7ab",
+    "public_catalog_access_policy_revision": 2
+  }
+}
