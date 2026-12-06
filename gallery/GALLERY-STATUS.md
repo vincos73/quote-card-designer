@@ -1,5 +1,13 @@
 # Gallery di sviluppo
 
+## Story in the Margin · 6 dicembre 2026
+
+La skill 0.5.15 e il catalogo pubblico Sites 16 conservano **112 stili in 11 categorie**. Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1) mostra **Story in the Margin** e **Literary Editorial**. Chi cerca «Racconto sul margine» trova lo stesso profilo. Mantieni l’identificativo `racconto-sul-margine` per preservare i link e i percorsi delle immagini. Le prove originali conservano il nome dell’epoca.
+
+La libreria riservata Sites 77 contiene **141 stili e 342 immagini**, con 29 stili in sviluppo. La build locale completa produce 348 immagini. Per riprodurre la versione online conserva le varianti di Optical e Dynamic Gradient già pubblicate. Per aggiornare un altro computer usa lo ZIP della release.
+
+[Note della release](../releases/0.5.15.md) · [Catalogo](../gallery/catalogo-v1/pubblicazione-v16.json) · [Libreria](../gallery/pubblicazione-v77.json) · [Verifiche](../releases/0.5.15-qa.json)
+
 ## Racconto sul margine e Literary Editorial · 6 dicembre 2026
 
 La skill 0.5.14 e il catalogo pubblico Sites 15 offrono **112 stili in 11 categorie**. Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1) raccoglie i due profili promossi. Per estendere la selezione, indica `long_text: true` nella voce di sviluppo e riporta il valore nei cataloghi distribuiti se lo stile è incluso. Valuta la leggibilità del brano nella dimensione d’uso. Il numero di parole è indicativo.

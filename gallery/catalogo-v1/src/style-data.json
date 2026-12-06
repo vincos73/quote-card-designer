@@ -1,5 +1,5 @@
 {
-  "version": "0.5.14",
+  "version": "0.5.15",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -2122,12 +2122,12 @@
     {
       "id": "racconto-sul-margine",
       "index": 111,
-      "name": "Racconto sul margine",
+      "name": "Story in the Margin",
       "aliases": [
         "racconto illustrato",
         "margine illustrato",
         "illustrated margin",
-        "story in the margin"
+        "racconto sul margine"
       ],
       "summary": "Un disegno continuo scende lungo il margine e cambia insieme alla storia. Gli a capo, il corsivo e pochi accenti di colore danno ritmo ai brani lunghi.",
       "family": "illustrazione-decorazione",

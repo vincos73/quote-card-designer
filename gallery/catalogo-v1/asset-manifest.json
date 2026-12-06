@@ -1,7 +1,7 @@
 {
   "catalog_version": "2026-12-06",
-  "v1_catalog_version": "0.5.14",
-  "generated_at_utc": "2026-12-06T06:34:07.557733+00:00",
+  "v1_catalog_version": "0.5.15",
+  "generated_at_utc": "2026-12-06T07:06:08.154930+00:00",
   "source_release_commit": "78c5b4ffcbb6717c7eca9ea19446df11b3f49e2d",
   "release_candidate_count": 112,
   "release_candidate_ids": [
@@ -1419,14 +1419,13 @@
   "source_interface_commit": "1ed9f83416baa108d9d4539e56b7c2df3356f0e4",
   "source_release_commit_scope": "Revisione storica dei 103 stili precedenti; gli 8 nuovi asset di 0.5.7 e 0.5.8 hanno provenienza nativa locale per singola voce. L’anteprima storica monospace di ASCII Editorial è stata ripristinata byte per byte. Dynamic Gradient usa ora il nuovo asset nativo DG7, registrato per singola voce. Per le revisioni successive si veda la provenienza della singola immagine.",
   "local_release_update": {
-    "version": "0.5.14",
-    "base_version": "0.5.13",
-    "base_commit": "e9d95a30837904ae057561c680b2f4dbcb327b8a",
-    "new_style_ids": [
-      "racconto-sul-margine",
-      "literary-editorial"
+    "version": "0.5.15",
+    "base_version": "0.5.14",
+    "base_commit": "cfc60d89c7ca8bc04356aecc12cda096c7eb0e06",
+    "new_style_ids": [],
+    "updated_style_ids": [
+      "racconto-sul-margine"
     ],
-    "updated_style_ids": [],
     "removed_style_ids": []
   }
 }

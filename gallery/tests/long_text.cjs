@@ -48,8 +48,21 @@ test('Libreria di sviluppo, filtro testi lunghi e combinazioni', {timeout: 12000
     const target = page.locator('#racconto-sul-margine');
     const family = await target.getAttribute('data-family');
     await page.locator('.family-option[data-family-filter="' + family + '"]').click();
-    await search.fill('racconto sul margine');
-    assert.deepEqual(await visibleIds(), ['racconto-sul-margine']);
+    for (const query of ['Story in the Margin', 'Racconto sul margine']) {
+      await search.fill(query);
+      assert.deepEqual(await visibleIds(), ['racconto-sul-margine']);
+      assert.equal(await target.locator('h2').innerText(), 'Story in the Margin');
+    }
+    // Inspect the copied YAML without replacing the user's clipboard.
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = async text => { window.copiedProfile = text; };
+    });
+    await target.locator('summary').click();
+    await target.locator('[data-copy]').click();
+    const copied = await page.evaluate(() => window.copiedProfile);
+    assert.match(copied, /^  Name: Story in the Margin$/m);
+    assert.equal(copied, await target.locator('pre.yaml').textContent());
+    await target.locator('summary').click();
     await release('unreleased').check();
     assert.equal(await visible.count(), 0);
     await page.locator('#reset-search').click();

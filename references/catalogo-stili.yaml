@@ -154,7 +154,7 @@ release_selection:
   - spec-sheet
   - racconto-sul-margine
   - literary-editorial
-  catalog_version: 0.5.14
+  catalog_version: 0.5.15
 styles:
 - id: dada-black
   release_candidate: true
@@ -3014,12 +3014,12 @@ styles:
   v1_shortlisted: false
   production_mode: generative
   family: illustrazione-decorazione
-  name: Racconto sul margine
+  name: Story in the Margin
   aliases:
   - racconto illustrato
   - margine illustrato
   - illustrated margin
-  - story in the margin
+  - racconto sul margine
   summary: Un disegno continuo scende lungo il margine e cambia insieme alla storia. Gli a capo,
     il corsivo e pochi accenti di colore danno ritmo ai brani lunghi.
   tags:

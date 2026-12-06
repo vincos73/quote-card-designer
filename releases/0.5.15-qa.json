@@ -1,0 +1,99 @@
+{
+  "version": "0.5.15",
+  "date": "2026-12-06",
+  "selection": {
+    "included": 112,
+    "candidates": 0,
+    "excluded": 29,
+    "categories": 11,
+    "added": [],
+    "updated": [
+      "racconto-sul-margine"
+    ],
+    "development_only_since_this_release": [],
+    "long_text": [
+      "racconto-sul-margine",
+      "literary-editorial"
+    ]
+  },
+  "rename": {
+    "style_id": "racconto-sul-margine",
+    "previous_name": "Racconto sul margine",
+    "name": "Story in the Margin",
+    "previous_name_searchable": true,
+    "comparison_link_verified": true,
+    "copy_name_payload_verified": true,
+    "copy_profile_payload_verified": true,
+    "visual_instructions_unchanged": true,
+    "historical_test_results": "0.5.14-qa.json"
+  },
+  "package": {
+    "tests_passed": 23,
+    "file_count": 280,
+    "composition_libraries": 80,
+    "sha256": "f10d88e67afa00c75061b123287f4f15962bd9aad810483efb13d6afa596202d",
+    "rebuilt_from_git_index": true,
+    "extracted_trees_identical": true,
+    "previous_package_sha256_verified": true,
+    "local_install_matches_extracted_zip": true,
+    "previous_install_backed_up": true
+  },
+  "development_gallery": {
+    "styles": 141,
+    "previews": 348,
+    "validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "long_text.cjs"
+    ],
+    "local_browser_widths": [
+      1440,
+      390,
+      320
+    ],
+    "sites": {
+      "version": 77,
+      "access": "custom",
+      "access_policy_revision": 1,
+      "styles": 141,
+      "previews": 342,
+      "preserved_online_variants": [
+        "optical-motion",
+        "dynamic-gradient"
+      ],
+      "release_filters_checked": [
+        112,
+        29,
+        141
+      ],
+      "local_browser_widths": [
+        1440,
+        390,
+        320
+      ],
+      "deployment_confirmed_by_sites": true,
+      "receipt": "../gallery/pubblicazione-v77.json",
+      "unchanged_style_cards": 140
+    }
+  },
+  "v1_catalog": {
+    "styles": 112,
+    "categories": 11,
+    "unchanged_previews": 112,
+    "build_validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "browser.cjs",
+      "release-0.5.15.cjs"
+    ],
+    "browser_tests_live": [
+      "browser.cjs",
+      "release-0.5.15.cjs"
+    ],
+    "live_preview_hashes_checked": 112,
+    "sites_version": 16,
+    "access": "public",
+    "access_policy_revision": 2,
+    "receipt": "../gallery/catalogo-v1/pubblicazione-v16.json"
+  }
+}

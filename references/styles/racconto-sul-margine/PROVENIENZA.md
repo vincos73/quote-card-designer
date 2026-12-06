@@ -1,4 +1,6 @@
-# Racconto sul margine
+# Story in the Margin
+
+Dalla versione 0.5.15 lo stile ha il nome inglese **Story in the Margin**. Il nome originale «Racconto sul margine» resta valido per la ricerca e compare nei materiali delle prove. Il percorso delle immagini e del profilo è rimasto invariato.
 
 Profilo promosso il 6 dicembre 2026. I brani sono originali e senza attribuzione. ImageGen ha composto l’intera pagina, testo e disegno inclusi. Nella cartella [studi del 6 dicembre](studi/2026-12-06/) ogni PNG nativo ha il prompt nel file TXT omonimo.
 

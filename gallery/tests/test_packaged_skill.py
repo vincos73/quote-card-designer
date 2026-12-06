@@ -56,6 +56,15 @@ class PackagedSkillTests(unittest.TestCase):
         self.assertEqual(actual, expected)
         self.assertTrue({'racconto-sul-margine', 'literary-editorial'} <= actual)
 
+    def test_story_in_the_margin_preserves_the_original_name_and_path(self):
+        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
+        entry = next(s for s in catalog['styles'] if s['id'] == 'racconto-sul-margine')
+        self.assertEqual(entry['name'], 'Story in the Margin')
+        self.assertIn('racconto sul margine', entry['aliases'])
+        self.assertEqual(entry['profile'], 'references/styles/racconto-sul-margine/profilo.yaml')
+        profile, _ = load_style_document(self.extracted / entry['profile'])
+        self.assertEqual(profile['Design Style']['Name'], entry['name'])
+
     def test_spec_sheet_aliases_load_the_three_development_compositions(self):
         catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
         styles = {s['id']: s for s in catalog['styles']}

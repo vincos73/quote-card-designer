@@ -1,0 +1,40 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 77,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_96adecdc306481919dfdca5db5287687",
+  "commit_sha": "d43bc93ff9833654f06754b630316a5e243d45d0",
+  "deployment_id": "appgdep_6b1509c30ff88191819bc56e99ebbe80",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-06T07:08:01.357679+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.15",
+  "styles": 141,
+  "previews": 342,
+  "categories": 11,
+  "release_styles": 112,
+  "development_only": 29,
+  "long_text": [
+    "racconto-sul-margine",
+    "literary-editorial"
+  ],
+  "long_text_url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site/?testi-lunghi=1",
+  "archive_sha256": "sha256:a95de009b4a473bf9049312047cdbb4b26db347abcaf4b85379ffb83cc8c8e3e",
+  "archive_file_count": 631,
+  "previous_version": 76,
+  "added_styles": [],
+  "updated_styles": [
+    "racconto-sul-margine"
+  ],
+  "renamed": {
+    "id": "racconto-sul-margine",
+    "from": "Racconto sul margine",
+    "to": "Story in the Margin"
+  },
+  "promoted": [],
+  "removed_from_release": [],
+  "local_archive_sha256": "sha256:44696966b1c328f3dce14daa6e6e1a84b9c4cb38eb577f9934a2997617e0f571",
+  "qa_report": "../releases/0.5.15-qa.json"
+}

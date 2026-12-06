@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.14
+catalog_version: 0.5.15
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -2019,12 +2019,12 @@ styles:
   profile: references/styles/spec-sheet/profilo.yaml
 - id: racconto-sul-margine
   family: illustrazione-decorazione
-  name: Racconto sul margine
+  name: Story in the Margin
   aliases:
   - racconto illustrato
   - margine illustrato
   - illustrated margin
-  - story in the margin
+  - racconto sul margine
   summary: Un disegno continuo scende lungo il margine e cambia insieme alla storia. Gli a capo, il corsivo
     e pochi accenti di colore danno ritmo ai brani lunghi.
   tags:

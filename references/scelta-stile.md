@@ -38,7 +38,8 @@ La selezione è un consiglio editoriale. Valuta lo spazio che richiedono
 le parole, i capoversi, l’eventuale attribuzione e il formato richiesto.
 Evita soglie rigide di lunghezza.
 
-- **Racconto sul margine** accompagna la lettura con un disegno verticale.
+- **Story in the Margin** accompagna la lettura con un disegno verticale.
+  Se l’utente chiede «Racconto sul margine», usa questo stesso profilo.
   Lascia una pausa alle svolte del racconto e usa il corsivo o il colore
   per dare rilievo a poche parole. Scegli i colori in base al brano e
   alle indicazioni dell’utente.
