@@ -1,0 +1,48 @@
+{
+  "project_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2",
+  "version_number": 17,
+  "version_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2~appgver_2f9123d77d288191ac2c52344a9cc7ab",
+  "commit_sha": "551b3c8015d18c3892122645b15426ddb2fd11b7",
+  "deployment_id": "appgdep_6b151cbf69bc81919cbb8122119c878a",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-catalogo-v1.vincos.chatgpt.site",
+  "published_at": "2026-12-06T08:28:58.043426+00:00",
+  "access_mode": "public",
+  "access_policy_revision": 2,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.16",
+  "styles": 112,
+  "previews": 112,
+  "categories": 11,
+  "release_styles": 112,
+  "development_only": 0,
+  "long_text": [
+    "racconto-sul-margine",
+    "literary-editorial",
+    "editorial-matrix",
+    "grottesco-editoriale-doppia-lettura",
+    "filament-collage",
+    "marker-editorial"
+  ],
+  "long_text_url": "https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1",
+  "archive_sha256": "sha256:5344ff0d883926ab13791a12c91429262d70a903df6abc5696a7987baa6900fa",
+  "archive_file_count": 124,
+  "previous_version": 16,
+  "added_styles": [],
+  "updated_styles": [
+    "editorial-matrix",
+    "grottesco-editoriale-doppia-lettura",
+    "filament-collage",
+    "marker-editorial"
+  ],
+  "added_to_long_text": [
+    "editorial-matrix",
+    "grottesco-editoriale-doppia-lettura",
+    "filament-collage",
+    "marker-editorial"
+  ],
+  "promoted": [],
+  "removed_from_release": [],
+  "local_archive_sha256": "sha256:228c265f660e7c987a39c924de9f128101f5e07a5257bed2cad98a7a03928aed",
+  "qa_report": "../../releases/0.5.16-qa.json"
+}

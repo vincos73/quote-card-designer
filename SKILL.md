@@ -1,8 +1,8 @@
 ---
 name: quote-card-designer
-description: "Crea o modifica quote card artistiche da frasi, testi o articoli, preservando la citazione. Aiuta a esplorare e scegliere gli stili disponibili."
+description: "Crea o modifica quote card artistiche da frasi, testi o articoli, preservando la citazione. Consiglia gli stili in base al testo da mostrare, anche per brani lunghi."
 metadata:
-  version: "0.5.15"
+  version: "0.5.16"
 ---
 
 # Quote Card Designer
@@ -27,9 +27,23 @@ Parti dalla richiesta corrente e dalle informazioni già disponibili:
 
 ## Mostra subito tre stili e il confronto visivo
 
+Prima di scegliere, valuta quanto testo dovrà comparire **sulla card**.
+Se l’utente cerca idee per testi lunghi o il brano richiede più passaggi
+di lettura, applica subito la [guida per i brani lunghi](references/scelta-stile.md#brani-lunghi),
+anche se l’utente ha semplicemente incollato il testo. Per le tre proposte
+privilegia i profili con `long_text: true` nel [catalogo](references/catalogo-v1.yaml).
+Sceglili in base alle pause, al tono e al ruolo delle immagini. Spiega in
+una frase per stile come aiuterebbe a leggere quel brano. Aggiungi il link
+[Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1)
+ai link abituali. Uno stile già richiesto resta la prima scelta anche
+fuori dal filtro. Se devi estrarre una frase, valuta la lunghezza
+dell’estratto effettivo. Per una citazione breve considera tutto il catalogo.
+
 Nella prima risposta utile per una nuova card, un'estrazione di citazione o
-un'esplorazione di stili, mostra sempre **tre stili distinti**, ciascuno con
-una breve ragione. Subito sotto aggiungi i link **Confronta questi tre stili**
+un'esplorazione di stili, scegli **tre stili distinti** da confrontare e
+motiva ciascuna proposta. Se l’utente chiede tutti gli stili adatti ai testi
+lunghi, elenca anche le altre voci del filtro dopo i tre consigli iniziali.
+Sotto le proposte aggiungi i link **Confronta questi tre stili**
 e [Catalogo completo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
 Il primo apre gli esempi nello stesso ordine della risposta. Costruiscilo con
 gli ID delle tre proposte come indicato in [come scegliere lo stile](references/scelta-stile.md).
@@ -38,7 +52,7 @@ proponi tre punti di partenza con le informazioni disponibili, nello stesso
 messaggio in cui chiedi ciò che manca. Vale anche per un'invocazione senza
 una richiesta riconoscibile, in cui inviti l'utente a indicare cosa vuole fare.
 
-Quando selezioni un estratto, mostra i tre stili e i due link nella stessa
+Quando selezioni un estratto, mostra i tre stili e i link pertinenti nella stessa
 risposta che propone citazione e attribuzione. Vale anche per «estrai una
 frase». In quel caso presenta gli stili per un'eventuale card e fermati alla
 proposta. Se l'utente ha già scelto uno stile, mettilo per primo e presenta
@@ -47,14 +61,14 @@ usi e procedi quando anche il testo è definito o delegato.
 
 Con «crea una card in stile collage» l'utente ha già scelto il collage.
 Se indica solo la tecnica, scegli dal catalogo il tipo di collage più adatto
-alla frase, presentalo per primo con due alternative e i due link. Appena
+alla frase, presentalo per primo con due alternative e i link pertinenti. Appena
 hai il testo e le eventuali personalizzazioni richieste, genera la card
 nello stesso turno. Se l'utente vuole confrontare i tipi di collage prima
 di decidere, fermati alle proposte e attendi la sua scelta.
 
 Invita a rispondere con il nome di uno stile oppure «scegli tu» quando la
 scelta è aperta. La pagina del catalogo non comunica la selezione alla chat.
-Prima di generare una nuova card, verifica che le tre proposte e i due link
+Prima di generare una nuova card, verifica che le tre proposte e i link pertinenti
 siano già comparsi per questa card. Se mancano, mostrali ora. Se l'utente
 dice solo «ok» alla citazione o «crea card» e la scelta dello stile è ancora
 aperta, chiedi solo lo stile. Riusa le opzioni già presentate quando la
@@ -75,11 +89,10 @@ conversazione continua.
   che la fonte consente di verificare. Prima di generare, raccogli la scelta del
   testo e dello stile; salta questa attesa solo se l'utente delega esplicitamente
   la selezione e la creazione.
-- Se l’utente indica un brano da impaginare, conservalo per intero anche
-  quando è lungo. Per le proposte consulta le voci `long_text: true` del
-  catalogo e la [guida alla scelta](references/scelta-stile.md). Rispetta
-  lo stile richiesto anche se è fuori dalla selezione. Se invece l’utente
-  chiede di ricavare una citazione da una fonte, applica il processo
+- Se l’utente indica un brano da impaginare, conservalo per intero.
+  Rispetta le pause di senso con gli a capo e usa pochi accenti coerenti
+  con lo stile. Riduci prima gli elementi accessori se manca spazio.
+  Se invece chiede di ricavare una citazione da una fonte, applica il processo
   editoriale e proponi un passaggio letterale, salvo delega esplicita.
 - Risolvi nomi e alias nel [catalogo V1 incluso](references/catalogo-v1.yaml),
   che fa fede per i 112 stili disponibili. Leggi il profilo YAML completo di

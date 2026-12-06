@@ -1,0 +1,163 @@
+{
+  "version": "0.5.16",
+  "date": "2026-12-06",
+  "selection": {
+    "included": 112,
+    "candidates": 0,
+    "excluded": 29,
+    "categories": 11,
+    "added": [],
+    "updated": [
+      "marker-editorial",
+      "filament-collage",
+      "grottesco-editoriale-doppia-lettura",
+      "editorial-matrix"
+    ],
+    "development_only_since_this_release": [],
+    "long_text": [
+      "marker-editorial",
+      "filament-collage",
+      "grottesco-editoriale-doppia-lettura",
+      "editorial-matrix",
+      "racconto-sul-margine",
+      "literary-editorial"
+    ]
+  },
+  "package": {
+    "tests_passed": 23,
+    "file_count": 280,
+    "composition_libraries": 80,
+    "sha256": "8c84f813a326eab80cd498fb54c3cd0b0dc86dbcdd2e819ad3085be13f37bcd8",
+    "rebuilt_from_git_index": true,
+    "extracted_trees_identical": true,
+    "previous_package_sha256_verified": true,
+    "local_install_matches_extracted_zip": true,
+    "previous_install_backed_up": true,
+    "files_changed_since_previous_release": [
+      "SKILL.md",
+      "references/catalogo-v1.yaml",
+      "references/scelta-stile.md"
+    ]
+  },
+  "development_gallery": {
+    "styles": 141,
+    "previews": 348,
+    "validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "long_text.cjs"
+    ],
+    "local_browser_widths": [
+      1440,
+      390,
+      320
+    ],
+    "sites": {
+      "version": 78,
+      "access": "custom",
+      "access_policy_revision": 1,
+      "styles": 141,
+      "previews": 342,
+      "preserved_online_variants": [
+        "optical-motion",
+        "dynamic-gradient"
+      ],
+      "release_filters_checked": [
+        112,
+        29,
+        141
+      ],
+      "local_browser_widths": [
+        1440,
+        390,
+        320
+      ],
+      "deployment_confirmed_by_sites": true,
+      "receipt": "../gallery/pubblicazione-v78.json",
+      "unchanged_style_cards": 137
+    }
+  },
+  "v1_catalog": {
+    "styles": 112,
+    "categories": 11,
+    "unchanged_previews": 112,
+    "build_validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "browser.cjs",
+      "release-0.5.16.cjs"
+    ],
+    "browser_tests_live": [
+      "browser.cjs",
+      "release-0.5.16.cjs"
+    ],
+    "live_preview_hashes_checked": 112,
+    "sites_version": 17,
+    "access": "public",
+    "access_policy_revision": 2,
+    "receipt": "../gallery/catalogo-v1/pubblicazione-v17.json"
+  },
+  "long_text_review": {
+    "previous_selection": [
+      "racconto-sul-margine",
+      "literary-editorial"
+    ],
+    "additional_styles": [
+      "marker-editorial",
+      "filament-collage",
+      "grottesco-editoriale-doppia-lettura",
+      "editorial-matrix"
+    ],
+    "words_in_shared_passage": 62,
+    "first_results_per_additional_style": 1,
+    "reference_images": false,
+    "generalist_comparison": false,
+    "reading_width_px": 320,
+    "scope": "One passage per additional style. The word count is not a threshold for style suggestions."
+  },
+  "recommendation_checks": {
+    "method": "Qualitative review by an independent agent using the instructions and profiles, without image generation.",
+    "scope": "Observed choices in five scenarios. The final wording then clarified the full list and the filter link.",
+    "observations": [
+      {
+        "request": "Pasted narrative passage",
+        "result": "Story in the Margin first, with two more styles from the selection"
+      },
+      {
+        "request": "All styles for long passages",
+        "result": "Six styles"
+      },
+      {
+        "request": "Explicit Digital Collage choice",
+        "result": "Digital Collage"
+      },
+      {
+        "request": "Short pop-style extract from the same long source",
+        "result": "Warhol / Pop Art"
+      },
+      {
+        "request": "Collage for the full passage",
+        "result": "Filament Collage"
+      }
+    ],
+    "installed_skill_followup": {
+      "method": "Qualitative simulation with the final installed skill. No images were generated.",
+      "previous_five_cases_confirmed": true,
+      "additional_cases": [
+        {
+          "request": "Long passage with typography only",
+          "first_choice": "Modern Minimalism"
+        },
+        {
+          "request": "General advice for long passages without a quotation",
+          "choices": [
+            "Literary Editorial",
+            "Story in the Margin",
+            "Modern Minimalism"
+          ],
+          "includes_filtered_catalog_link": true
+        }
+      ]
+    }
+  }
+}

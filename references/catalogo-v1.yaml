@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.15
+catalog_version: 0.5.16
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -1376,6 +1376,7 @@ styles:
   - scarabocchi
   - frecce
   - lettering manuale
+  long_text: true
   profile: references/styles/marker-editorial/profilo.yaml
 - id: anaglyph-editorial
   family: fotografia-atmosfere
@@ -1888,6 +1889,7 @@ styles:
   - carta
   - tipografia editoriale
   - spazio negativo
+  long_text: true
   profile: references/styles/filament-collage/profilo.yaml
 - id: art-journal
   family: illustrazione-decorazione
@@ -1940,6 +1942,7 @@ styles:
   - filetti sottili
   - filetti sfalsati
   - spazio negativo
+  long_text: true
   profile: references/styles/grottesco-editoriale-doppia-lettura/profilo.yaml
 - id: editorial-matrix
   family: tipografia-editoriale
@@ -1962,6 +1965,7 @@ styles:
   - asimmetria
   - proporzioni naturali
   - contrasto di scala
+  long_text: true
   profile: references/styles/editorial-matrix/profilo.yaml
 - id: ascii-metamorphosis
   family: cultura-digitale

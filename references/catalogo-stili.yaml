@@ -154,7 +154,7 @@ release_selection:
   - spec-sheet
   - racconto-sul-margine
   - literary-editorial
-  catalog_version: 0.5.15
+  catalog_version: 0.5.16
 styles:
 - id: dada-black
   release_candidate: true
@@ -2117,6 +2117,7 @@ styles:
 - id: grottesco-editoriale-doppia-lettura
   pilot_selected: true
   release_candidate: true
+  long_text: true
   production_mode: hybrid
   family: tipografia-editoriale
   name: Modern Minimalism
@@ -3802,6 +3803,7 @@ styles:
   example_2_label: Ambra · stampa e apertura
 - id: filament-collage
   release_candidate: true
+  long_text: true
   production_mode: generative
   family: collage-fotomontaggio
   name: Filament Collage
@@ -3998,6 +4000,7 @@ styles:
   featured_example: 1
 - id: marker-editorial
   release_candidate: true
+  long_text: true
   production_mode: generative
   family: tipografia-editoriale
   name: Marker Editorial
@@ -5275,6 +5278,7 @@ styles:
   name: Editorial Matrix
   family: tipografia-editoriale
   release_candidate: true
+  long_text: true
   v1_shortlisted: false
   production_mode: generative
   aliases:

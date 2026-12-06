@@ -28,25 +28,56 @@ impedisce una scelta utile. Se due interpretazioni sono entrambe percorribili,
 puoi presentarle come alternative nello stesso messaggio di scelta. In sola
 esplorazione confronta gli effetti senza esigere una frase.
 
-## Quando il brano occupa più righe
+## Brani lunghi
 
-Per un brano da riportare integralmente parti dagli stili con
-`long_text: true`. Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1)
-mostra la stessa selezione nel catalogo pubblico. Puoi affiancare questo link
-al confronto e al catalogo completo quando l’utente cerca stili per un brano.
-La selezione è un consiglio editoriale. Valuta lo spazio che richiedono
-le parole, i capoversi, l’eventuale attribuzione e il formato richiesto.
-Evita soglie rigide di lunghezza.
+Applica questi consigli quando l’utente cerca stili per testi lunghi,
+anche prima di ricevere il brano. Riconosci anche le richieste implicite.
+Un racconto di più periodi, un ragionamento con una svolta, una lettera
+o una citazione che diventerebbe un blocco fitto nel formato richiesto
+possono aver bisogno di pause e di una gerarchia di lettura. Considera
+lo spazio per firma e attribuzione. Evita soglie rigide di parole.
+Se la fonte è lunga ma l’utente vuole estrarne una frase breve, valuta
+solo il testo scelto per la card e considera tutti gli stili.
 
-- **Story in the Margin** accompagna la lettura con un disegno verticale.
-  Se l’utente chiede «Racconto sul margine», usa questo stesso profilo.
-  Lascia una pausa alle svolte del racconto e usa il corsivo o il colore
-  per dare rilievo a poche parole. Scegli i colori in base al brano e
-  alle indicazioni dell’utente.
-- **Literary Editorial** mette al centro il brano, come in una rivista.
-  Una nota laterale può suggerire una lettura ulteriore. Omettila se
-  ripete il testo, se toglie spazio alla lettura o se l’utente vuole
-  solo le proprie parole. Evita testate, titoli e diciture inventate.
+Per le tre proposte parti dalle voci `long_text: true` del catalogo attivo.
+Scegli di volta in volta le tre più pertinenti e ordinale per utilità
+per quel brano. Metti in relazione ogni consiglio con un passaggio del
+testo, quando disponibile. Offri il confronto fra le tre, il catalogo
+completo e il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1).
+Se l’utente chiede l’elenco completo, mostragli tutte le voci del filtro.
+Se ha scelto uno stile, usalo anche fuori dalla selezione. Rispetta
+tecnica, tono ed esclusioni richieste anche quando questo richiede di
+cercare alternative nel resto del catalogo.
+
+- **Story in the Margin** accompagna una storia che cambia scena o si
+  sviluppa nel tempo. Il disegno corre lungo il margine. Gli a capo e
+  pochi accenti in corsivo o a colori seguono le svolte del racconto.
+  «Racconto sul margine» è lo stesso profilo.
+- **Literary Editorial** si presta alla prosa riflessiva e alla lettura
+  continua. Aggiungi una nota laterale solo se offre una chiave di lettura
+  nuova. Omettila se ripete il testo, sottrae spazio o l’utente vuole solo
+  le proprie parole. Evita testate, titoli e diciture inventate.
+- **Editorial Matrix** distingue le tappe di un ragionamento o di un
+  racconto con blocchi successivi e un ritaglio fotografico. Mantieni
+  evidente l’ordine di lettura anche quando i blocchi cambiano larghezza.
+- **Modern Minimalism** è adatto a chi vuole solo tipografia. Una parola
+  decisiva emerge in corsivo nella sua posizione originale. Conserva
+  spazio per i capoversi e per la chiusa.
+- **Marker Editorial** funziona quando alcuni passaggi meritano di essere
+  sottolineati come su una pagina annotata. Per brani densi preferisci
+  il testo stampato, con pochi segni a mano lontani da lettere e punteggiatura.
+- **Filament Collage** valorizza un oggetto o un’immagine che dà senso
+  al brano. Contieni il fotomontaggio e guida lo sguardo con fili sottili,
+  lasciando spazio ai capoversi e a un accento tipografico se utile.
+
+Per le illustrazioni scegli i colori in funzione del testo e delle preferenze
+espresse. Una palette vista in un esempio non vincola le card successive.
+
+Per esempio, per un ricordo che attraversa più stagioni puoi partire da
+Story in the Margin. Se l’utente vuole soprattutto far risaltare una parola
+in una pagina essenziale, parti da Modern Minimalism. Per un brano lungo
+richiesto genericamente «in stile collage» valuta prima Filament Collage.
+Se viene chiesto esplicitamente Digital Collage, mantieni Digital Collage.
 
 ## Confronta pochi candidati
 
@@ -115,6 +146,7 @@ un'estrazione, affiancale alla citazione anche se l'utente non ha ancora
 chiesto la card.
 
 Sotto le tre proposte, aggiungi «Confronta questi tre stili» e «Catalogo completo».
+Per un brano lungo includi anche «Adatti ai testi lunghi», come indicato sopra.
 Per il confronto, prendi `visual_catalog_url` dal [catalogo V1](catalogo-v1.yaml)
 e aggiungi `?confronta=` seguito dai tre valori `id`, separati da virgole
 senza spazi, nell'ordine dei nomi presentati. Anche se l'utente usa un alias,

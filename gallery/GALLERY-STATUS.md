@@ -1,5 +1,13 @@
 # Gallery di sviluppo
 
+## Sei stili per i testi lunghi · 6 dicembre 2026
+
+La skill 0.5.16 sceglie tre proposte per i brani lunghi fra gli stessi sei stili del filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1). A Story in the Margin e Literary Editorial si aggiungono Editorial Matrix, Modern Minimalism, Filament Collage e Marker Editorial. La richiesta esplicita di uno stile ha precedenza. La [guida alla scelta](../references/scelta-stile.md) spiega come adattare le proposte al brano.
+
+Per estendere la selezione, allinea il campo `long_text` nei due cataloghi YAML e nei dati del catalogo pubblico. Verifica anche il contenuto dello ZIP e il filtro combinato con la ricerca. Il catalogo pubblico Sites 17 conserva **112 stili in 11 categorie**. La libreria riservata Sites 78 conserva **141 stili e 342 immagini**, con 29 stili disponibili solo in sviluppo. La build locale completa contiene 348 immagini. Mantieni le varianti online di Optical e Dynamic Gradient. Per aggiornare un altro computer usa lo ZIP della release.
+
+[Note della release](../releases/0.5.16.md) · [Catalogo](../gallery/catalogo-v1/pubblicazione-v17.json) · [Libreria](../gallery/pubblicazione-v78.json) · [Verifiche](../releases/0.5.16-qa.json)
+
 ## Story in the Margin · 6 dicembre 2026
 
 La skill 0.5.15 e il catalogo pubblico Sites 16 conservano **112 stili in 11 categorie**. Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1) mostra **Story in the Margin** e **Literary Editorial**. Chi cerca «Racconto sul margine» trova lo stesso profilo. Mantieni l’identificativo `racconto-sul-margine` per preservare i link e i percorsi delle immagini. Le prove originali conservano il nome dell’epoca.

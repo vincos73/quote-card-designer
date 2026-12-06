@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **112 stili in 11 categorie** della skill **0.5.15**. L’interfaccia è Indice svizzero.
+I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **112 stili in 11 categorie** della skill **0.5.16**. L’interfaccia è Indice svizzero.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
@@ -91,3 +91,9 @@ Il manifesto registra la provenienza dei due nuovi JPEG, esportati dai PNG gener
 Il catalogo mostra e copia il nome inglese. La ricerca accetta anche «Racconto sul margine». Restano invariati l’identificativo `racconto-sul-margine`, i link di confronto, le 112 anteprime e la selezione per i testi lunghi. Dopo `browser.cjs` esegui [release-0.5.15.cjs](tests/release-0.5.15.cjs) sull’URL della build locale o del catalogo pubblicato.
 
 [Pubblicazione Sites 16](pubblicazione-v16.json) · [Verifiche](../../releases/0.5.15-qa.json)
+
+## Sei stili per i testi lunghi · 0.5.16 · 6 dicembre 2026
+
+Il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1) comprende Story in the Margin, Literary Editorial, Editorial Matrix, Modern Minimalism, Filament Collage e Marker Editorial. Il catalogo conserva le stesse 112 anteprime. Per verificare il filtro e le immagini, esegui `browser.cjs` e [release-0.5.16.cjs](tests/release-0.5.16.cjs) sulla build locale e sul catalogo pubblicato.
+
+[Pubblicazione Sites 17](pubblicazione-v17.json) · [Verifiche](../../releases/0.5.16-qa.json)

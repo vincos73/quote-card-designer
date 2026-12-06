@@ -1,5 +1,5 @@
 {
-  "version": "0.5.15",
+  "version": "0.5.16",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -1449,7 +1449,8 @@
       "aliases": [],
       "summary": "Frase stampata o scritta a pennarello, con scarabocchi, simboli ed evidenziatore sulle parole importanti. Variante con fotografia segnata a mano.",
       "family": "tipografia-editoriale",
-      "familyName": "Tipografia e impaginazione"
+      "familyName": "Tipografia e impaginazione",
+      "long_text": true
     },
     {
       "id": "anaglyph-editorial",
@@ -1993,7 +1994,8 @@
       "availability": "included",
       "asset": "assets/filament-collage.jpg",
       "width": 800,
-      "height": 1000
+      "height": 1000,
+      "long_text": true
     },
     {
       "id": "art-journal",
@@ -2036,7 +2038,8 @@
       "availability": "included",
       "asset": "assets/grottesco-editoriale-doppia-lettura.jpg",
       "width": 800,
-      "height": 1000
+      "height": 1000,
+      "long_text": true
     },
     {
       "id": "editorial-matrix",
@@ -2055,7 +2058,8 @@
       "availability": "included",
       "asset": "assets/editorial-matrix.jpg",
       "width": 800,
-      "height": 1000
+      "height": 1000,
+      "long_text": true
     },
     {
       "id": "ascii-metamorphosis",

@@ -21,8 +21,7 @@ test('Libreria di sviluppo, filtro testi lunghi e combinazioni', {timeout: 12000
   const visibleIds = () => visible.evaluateAll(nodes => nodes.map(node => node.id).sort());
   const published = catalog.items.map(item => item.id).sort();
   const longPublished = catalog.items.filter(item => item.long_text).map(item => item.id).sort();
-  const promoted = ['literary-editorial', 'racconto-sul-margine'];
-  for (const id of promoted) assert.ok(longPublished.includes(id));
+  assert.ok(longPublished.length > 0);
 
   for (const width of [1440, 390, 320]) {
     await page.setViewportSize({width, height: 900});
@@ -30,17 +29,17 @@ test('Libreria di sviluppo, filtro testi lunghi e combinazioni', {timeout: 12000
     assert.ok(response.ok());
     assert.ok(await length.isChecked());
     const allLong = await visibleIds();
-    assert.ok(allLong.length >= longPublished.length);
+    assert.deepEqual(allLong, longPublished);
     await release('selected').check();
     assert.deepEqual(await visibleIds(), longPublished);
 
-    for (const id of promoted) {
+    for (const id of longPublished) {
       const card = page.locator('#' + id);
       await card.locator('img').evaluateAll(images => Promise.all(images.map(image => {
         image.loading = 'eager';
         return image.decode();
       })));
-      await card.locator('.preview:visible').click();
+      await card.locator('.preview:visible').first().click();
       await page.locator('dialog[open] img').evaluate(image => image.decode());
       await page.keyboard.press('Escape');
     }

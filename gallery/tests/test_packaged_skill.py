@@ -54,7 +54,10 @@ class PackagedSkillTests(unittest.TestCase):
                     if s.get('release_candidate') and s.get('long_text') is True}
         actual = {s['id'] for s in catalog['styles'] if s.get('long_text') is True}
         self.assertEqual(actual, expected)
-        self.assertTrue({'racconto-sul-margine', 'literary-editorial'} <= actual)
+        self.assertEqual(actual, {
+            'editorial-matrix', 'filament-collage', 'grottesco-editoriale-doppia-lettura',
+            'literary-editorial', 'marker-editorial', 'racconto-sul-margine',
+        })
 
     def test_story_in_the_margin_preserves_the_original_name_and_path(self):
         catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
