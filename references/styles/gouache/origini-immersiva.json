@@ -1,0 +1,30 @@
+{
+  "mare": {
+    "source": "outputs/gouache-tre-direzioni-2026-12-06/immersiva.png",
+    "original": "exec-887f47ca-fff3-4140-abb5-92ac52e4484e.png",
+    "png_sha256": "f0f047a2158e3913b80734b561fc1b3d7d53dd02a4829917ff86fce6ee0be843",
+    "prompt_sha256": "d2dc2d99d024a6839a1648c3759bf65e810e61b668facd79f64643b938570602",
+    "quote": "La curiosità cambia il colore delle cose"
+  },
+  "neve": {
+    "source": "outputs/gouache-immersiva-2026-12-06/neve.png",
+    "original": "exec-15e8c9cd-cbf0-424f-8271-e527eddd03b1.png",
+    "png_sha256": "abb78069cf0ebdb2f1e61e87d43dadd6b8bd252cf2d58ddc29b23ceb5645a3ca",
+    "prompt_sha256": "12d1fee660790dc5003ccaf03948ecfb3178373d16cb0540181004aa8b35d814",
+    "quote": "La neve abbassa la voce."
+  },
+  "tram": {
+    "source": "outputs/gouache-immersiva-2026-12-06/tram.png",
+    "original": "exec-65009837-dce2-4438-afe7-200e693756cb.png",
+    "png_sha256": "397ae5db827b24ba9c7e8606d2d666c8832613bb9cf2b39f20b2a1021cde9805",
+    "prompt_sha256": "b294eb149132e12bc8b2fa418b34633ce6b0cb4ffb122f64bf3f34db7ee6fe54",
+    "quote": "A volte bisogna perdere un tram per accorgersi della città."
+  },
+  "tavola": {
+    "source": "outputs/gouache-immersiva-2026-12-06/tavola.png",
+    "original": "exec-d37febd0-bba1-4e4d-87ea-32c2cd353516.png",
+    "png_sha256": "1e3db8e2625714dcb29e651d96c6384800673324e6d10a0a08f21e71faf56b0f",
+    "prompt_sha256": "aa640baf65fac2ce30bc25fdbb2e4f6c392b214dfc977633aa6a83b6fa1fab04",
+    "quote": "Quando eravamo piccoli, in cucina c’era sempre posto per un altro. Bastava stringersi un po’ e aggiungere un piatto."
+  }
+}

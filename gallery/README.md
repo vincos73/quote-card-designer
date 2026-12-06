@@ -1,5 +1,11 @@
 # Galleria degli stili
 
+## Gouache immersivo · 6 dicembre 2026
+
+La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#gouache) alla versione 80 mostra **142 stili e 349 immagini**. Candidates comprende Gouache e Visual Inventory. Mare apre i quattro esempi di Gouache. Le altre 141 schede e gli accessi restano invariati. Per aggiornare il sito conservare le versioni online di Optical e Dynamic Gradient. La build locale completa conta 355 immagini. La skill 0.5.16 e il catalogo pubblico Sites 17 conservano 112 stili.
+
+[Ricevuta e verifiche](pubblicazione-v80.json) · [Provenienza degli esempi](../references/styles/gouache/PROVENIENZA.md)
+
 ## Visual Inventory · 6 dicembre 2026
 
 La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#visual-inventory) alla versione 79 mostra 142 stili e 346 immagini. Il filtro Candidates restituisce Visual Inventory con quattro esempi. Le 141 schede precedenti restano identiche, incluse le varianti online di Optical e Dynamic Gradient. Per aggiornare il sito partire dalla versione online, che contiene sei immagini in meno della build locale completa. Accessi, catalogo pubblico Sites 17 e skill 0.5.16 invariati.

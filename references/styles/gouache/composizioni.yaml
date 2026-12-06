@@ -1,0 +1,41 @@
+Composition Library:
+  Style Name: Gouache
+  Selection:
+    Basis: >
+      Scegliere il rapporto fra parole e ambiente che interpreta meglio la
+      frase. Le quattro soluzioni descrivono possibilità della stessa pittura
+      immersiva. Inventare anche altre inquadrature quando il testo lo suggerisce.
+  Families:
+    - id: profondita
+      Name: Apertura nella scena
+      Use When: Scoperta, immersione o passaggio fra due mondi.
+      Structure: >
+        I piani vicini e lontani si diradano in una zona di colore continuo.
+        Un gesto guida lo sguardo verso le parole. Nel Mare lo spazio è l'acqua
+        fra i coralli, sotto la figura che si tuffa.
+      Text Adaptation: Seguire il profilo dell'apertura con righe larghe e leggibili.
+      Format Adaptation: Spostare la zona libera lungo la direzione dello sguardo.
+    - id: distesa
+      Name: Distesa e figura piccola
+      Use When: Silenzio, distanza o contrasto di scala.
+      Structure: >
+        Una superficie ampia ospita la frase. Una piccola presenza e le sue
+        tracce danno la misura del luogo. Nella Neve il bosco delimita il pendio.
+      Text Adaptation: Dare grande respiro alle lettere e sfalsare le righe lungo il paesaggio.
+      Format Adaptation: Riequilibrare pieni e distanze intorno alla figura senza tagliare il testo.
+    - id: luce
+      Name: Campo di luce o di ombra
+      Use When: Una svolta, un movimento o un cambio di prospettiva.
+      Structure: >
+        Una variazione di luce già motivata dalla scena offre spazio e contrasto
+        alla citazione. Nella Città l'ombra del palazzo attraversa la strada.
+      Text Adaptation: Seguire con misura la direzione della luce senza deformare i caratteri.
+      Format Adaptation: Ridisegnare la diagonale e ampliare il campo prima di ridurre il corpo.
+    - id: gesto
+      Name: Spazio aperto da un gesto
+      Use When: Relazioni, vita quotidiana o brevi racconti.
+      Structure: >
+        Avvicinarsi al gesto che libera una superficie. Gli oggetti raccontano
+        cosa accade attorno alle parole. In Cucina le mani fanno spazio sulla tovaglia.
+      Text Adaptation: Comporre più righe su un asse stabile e distinguere le pause del racconto.
+      Format Adaptation: Cambiare il taglio dei dettagli periferici per conservare l'area di lettura.

@@ -1,5 +1,11 @@
 # Libreria condivisa fra portatile e iMac
 
+## Gouache candidato · 6 dicembre 2026
+
+[Gouache](../references/styles/gouache/PROVENIENZA.md) conserva il suo identificativo. La frase prende posto nella scena dipinta a guazzo. I quattro esempi approvati illustrano un unico profilo, con Mare in copertina. Il profilo precedente resta in archivio.
+
+La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#gouache) è alla versione 80 con **142 stili e 349 anteprime**. Gouache e Visual Inventory sono i due candidati. Altri 28 stili restano sperimentali. La skill 0.5.16 e il catalogo pubblico Sites 17 conservano 112 stili. La build locale ha 355 anteprime. Conservare le varianti online di Optical e Dynamic Gradient negli aggiornamenti successivi. [Verifiche](../gallery/pubblicazione-v80.json).
+
 ## Visual Inventory candidato · 6 dicembre 2026
 
 [Visual Inventory](../references/styles/visual-inventory/PROVENIENZA.md) entra nella libreria di sviluppo come unico candidato, nella categoria Fotografia e atmosfere. Il profilo offre Inventario aperto e Inventario a scomparti. La scheda raccoglie le due prove sul progetto e le due sulla memoria. Progetto aperto è la copertina.

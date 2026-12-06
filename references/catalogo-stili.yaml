@@ -4323,26 +4323,41 @@ styles:
   featured_example: 1
 - id: gouache
   release_candidate: false
+  v1_shortlisted: true
   production_mode: generative
   family: disegno-lettering
   name: Gouache
-  aliases: []
-  summary: Campiture opache e bordi dipinti manuali collegano frase e piccolo disegno; il colore interpreta
-    il contenuto con strati piatti e coprenti.
-  tags: []
+  aliases: [guazzo, gouache immersiva, guazzo immersivo]
+  summary: La frase è dipinta a guazzo dentro una scena a tutta pagina. L’acqua, la neve,
+    un’ombra o il tessuto offrono spazio alle parole e suggeriscono il ritmo delle righe.
+  tags: [pittura, tempera, illustrazione immersiva, lettering dipinto, pigmento opaco, scena]
   profile: references/styles/gouache/profilo.yaml
-  v1_shortlisted: false
-  gallery_snapshot: sites-v60
-  search_terms: Gouache Campiture opache e bordi dipinti manuali collegano frase e piccolo disegno; il
-    colore interpreta il contenuto con strati piatti e coprenti. Disegno e lettering Generativa guazzo
-    pittura opaco colore tecniche pittoriche e stampa guazzo tempera gouache gouache D i r e t t o ,   c
-    u r i o s o ,   c a l d o ,   m a n u a l e ;   v a r i a b i l e   s e c o n d o   i l   c o n t
-    e n u t o .
-  example: references/styles/gouache/gallery-v60/gouache.jpg
-  example_text: La curiosità cambia il colore delle cose.
-  example_label: Finestra e trasformazione cromatica · studio A/B
-  example_count: 1
+  example_count: 4
   featured_example: 1
+  example: references/styles/gouache/mare.png
+  example_asset_suffix: '-2'
+  example_text: La curiosità cambia il colore delle cose
+  example_label: Mare · tra i coralli
+  example_prompt: references/styles/gouache/prompt-mare.md
+  notes: references/styles/gouache/PROVENIENZA.md
+  example_2: references/styles/gouache/neve.png
+  example_2_asset_suffix: '-3'
+  example_2_text: La neve abbassa la voce.
+  example_2_label: Neve · sul pendio
+  example_prompt_2: references/styles/gouache/prompt-neve.md
+  notes_2: references/styles/gouache/PROVENIENZA.md
+  example_3: references/styles/gouache/tram.png
+  example_3_asset_suffix: '-4'
+  example_3_text: A volte bisogna perdere un tram per accorgersi della città.
+  example_3_label: Città · nell’ombra
+  example_prompt_3: references/styles/gouache/prompt-tram.md
+  notes_3: references/styles/gouache/PROVENIENZA.md
+  example_4: references/styles/gouache/tavola.png
+  example_4_asset_suffix: '-5'
+  example_4_text: Quando eravamo piccoli, in cucina c’era sempre posto per un altro. Bastava stringersi un po’ e aggiungere un piatto.
+  example_4_label: Cucina · sulla tovaglia
+  example_prompt_4: references/styles/gouache/prompt-tavola.md
+  notes_4: references/styles/gouache/PROVENIENZA.md
 - id: stencil-print
   release_candidate: false
   production_mode: generative

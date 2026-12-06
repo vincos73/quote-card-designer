@@ -1,0 +1,22 @@
+- id: gouache
+  release_candidate: false
+  production_mode: generative
+  family: disegno-lettering
+  name: Gouache
+  aliases: []
+  summary: Campiture opache e bordi dipinti manuali collegano frase e piccolo disegno; il colore interpreta
+    il contenuto con strati piatti e coprenti.
+  tags: []
+  profile: references/styles/gouache/profilo.yaml
+  v1_shortlisted: false
+  gallery_snapshot: sites-v60
+  search_terms: Gouache Campiture opache e bordi dipinti manuali collegano frase e piccolo disegno; il
+    colore interpreta il contenuto con strati piatti e coprenti. Disegno e lettering Generativa guazzo
+    pittura opaco colore tecniche pittoriche e stampa guazzo tempera gouache gouache D i r e t t o ,   c
+    u r i o s o ,   c a l d o ,   m a n u a l e ;   v a r i a b i l e   s e c o n d o   i l   c o n t
+    e n u t o .
+  example: references/styles/gouache/gallery-v60/gouache.jpg
+  example_text: La curiosità cambia il colore delle cose.
+  example_label: Finestra e trasformazione cromatica · studio A/B
+  example_count: 1
+  featured_example: 1
