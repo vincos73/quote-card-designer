@@ -5285,6 +5285,29 @@ styles:
   example_4_label: Riunione · matita blu
   example_prompt_4: references/styles/drawn-into-reality/prompt-riunione.md
   notes_4: references/styles/drawn-into-reality/PROVENIENZA.md
+- id: color-field
+  name: Color Field
+  family: disegno-lettering
+  release_candidate: false
+  v1_shortlisted: true
+  production_mode: generative
+  aliases: [color field painting, colour field, campi di colore, parole in riserva, distanza fra le parole]
+  summary: Grandi campi di pigmento attraversano la tela. Le lettere emergono dalla tela lasciata
+    scoperta in Parole in riserva. In Distanza fra le parole lo spazio dipinto fra i gruppi dà ritmo alla frase.
+  tags: [pittura astratta, campiture, tela, pigmento, velature, riserva, pause, lettering]
+  profile: references/styles/color-field/profilo.yaml
+  example_count: 2
+  featured_example: 1
+  example: references/styles/color-field/riserva.png
+  example_text: Tra quello che sento e quello che dico c’è un mondo
+  example_label: Parole in riserva
+  example_prompt: references/styles/color-field/prompt-riserva.md
+  notes: references/styles/color-field/PROVENIENZA.md
+  example_2: references/styles/color-field/distanza.png
+  example_2_text: Tra quello che sento e quello che dico c’è un mondo
+  example_2_label: Distanza fra le parole
+  example_prompt_2: references/styles/color-field/prompt-distanza.md
+  notes_2: references/styles/color-field/PROVENIENZA.md
 - id: visual-inventory
   name: Visual Inventory
   family: fotografia-atmosfere

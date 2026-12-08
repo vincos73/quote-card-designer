@@ -1,0 +1,48 @@
+Design Style:
+  Name: Color Field
+  Concept: >
+    Pochi campi di colore occupano tutta la tela. Il loro peso, la temperatura
+    e la distanza fra le parole danno ritmo alla lettura. La frase è l’unica
+    forma riconoscibile. Può emergere dalla tela lasciata scoperta oppure
+    distribuirsi in gruppi separati da ampie superfici dipinte.
+  Canvas:
+    Ratio: '4:5'
+    Output: Una singola card dipinta fino ai bordi, vista di fronte.
+  Mood: [Astratto, Pittorico, Essenziale, Tattile]
+  Color Palette:
+    Fixed Colors: false
+    Selection: >
+      Scegliere due o tre pigmenti a partire dal tono della frase. Variare la
+      superficie occupata da ciascuno. Un colore può affiorare sotto un altro.
+      Usare il contrasto di luminosità per tenere leggibile ogni riga anche
+      dove cambia la densità del pigmento. Variare tavolozza e orientamento fra le card.
+  Imagery:
+    Surface: >
+      Rendere visibili la trama fine della tela, i passaggi tra velature e i
+      margini irregolari dovuti all’assorbimento. Alternare zone dense e zone
+      più leggere. Da lontano si distinguono grandi masse, da vicino le fibre.
+    Exclusions: >
+      Evitare figure, paesaggi, icone, finte cornici, quadri ambientati, sfumature
+      digitali uniformi, bagliori e texture applicate indistintamente. Evitare
+      di riprodurre la disposizione o i colori di un dipinto famoso.
+  Typography:
+    Style: >
+      Lettere senza grazie, solide, con contatori aperti. Conservare spazi
+      naturali tra le parole e margini sufficienti anche nelle righe più lunghe.
+      Scegliere il trattamento delle lettere insieme alla composizione.
+    Content: >
+      Riportare la frase una volta, rispettando ordine, maiuscole, accenti e
+      punteggiatura forniti. Aggiungere solo l’eventuale attribuzione richiesta,
+      più piccola e allineata a destra sotto l’ultimo gruppo.
+  Layout:
+    Selection: >
+      Usare una sola delle due composizioni per card. Seguire la preferenza
+      esplicita. Altrimenti leggere la frase ad alta voce per individuare
+      eventuali pause che vale la pena rendere visibili.
+  Production:
+    Method: Generare con ImageGen l’intera card, compreso il testo.
+    Check: >
+      A 320 px verificare la trascrizione, i margini, la separazione fra le
+      parole e l’ordine di lettura. Se occorre spazio, semplificare le campiture
+      e ridurre il numero di gruppi prima di rimpicciolire il testo.
+Composition Library: composizioni.yaml

@@ -1,0 +1,58 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 82,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_27303f9237848191b6645253bc4fced4",
+  "commit_sha": "9bd3bd2b98f0162ec99d38731999cf8a70757717",
+  "deployment_id": "appgdep_6b186114e0308191a0a0e07f4442e235",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-08T19:57:26.180522+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.16",
+  "styles": 144,
+  "previews": 355,
+  "categories": 11,
+  "release_styles": 112,
+  "development_only": 32,
+  "candidates": [
+    "color-field",
+    "drawn-into-reality",
+    "gouache",
+    "visual-inventory"
+  ],
+  "archive_sha256": "sha256:2c8993927ca6c0bb50b7b803063eb5630c188118f0c220dcb781de5433f2339a",
+  "archive_file_count": 645,
+  "previous_version": 81,
+  "added_styles": [
+    "color-field"
+  ],
+  "promoted": [],
+  "removed_from_release": [],
+  "local_archive_sha256": "sha256:64f268d38b1a07e6b60c0c6347c1dfa60586454a7d9042dea7e02bda003e946d",
+  "verified": {
+    "previous_cards_unchanged": 143,
+    "local_preview_widths": [
+      320,
+      1440
+    ],
+    "local_candidate_filter": [
+      "color-field",
+      "drawn-into-reality",
+      "gouache",
+      "visual-inventory"
+    ],
+    "local_images_loaded": 2,
+    "local_alias_search": [
+      "Parole in riserva",
+      "Distanza fra le parole"
+    ],
+    "local_full_gallery_previews": 361,
+    "installed_files_matching_release_manifest": 280,
+    "packaged_files_matching_release_manifest": 280,
+    "public_catalog_unchanged": true,
+    "public_catalog_version": 17,
+    "public_catalog_access_policy_revision": 2
+  }
+}

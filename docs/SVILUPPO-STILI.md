@@ -1,5 +1,11 @@
 # Libreria condivisa fra portatile e iMac
 
+## Color Field candidato · 8 dicembre 2026
+
+[Color Field](../references/styles/color-field/PROVENIENZA.md) entra in Disegno e lettering come unico candidato. Parole in riserva apre la scheda. Distanza fra le parole è la seconda composizione. Le immagini sono le originali C e D del primo confronto alla cieca.
+
+La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#color-field) alla versione 82 contiene 144 stili e 355 anteprime. I quattro candidati sono Color Field, Drawn Into Reality, Gouache e Visual Inventory. Altri 28 stili restano sperimentali. La build locale completa conta 361 immagini. Conservare le varianti online di Optical e Dynamic Gradient. Skill 0.5.16 e catalogo pubblico Sites 17 invariati a 112 stili. [Verifiche](../gallery/pubblicazione-v82.json).
+
 ## Drawn Into Reality candidato · 6 dicembre 2026
 
 [Drawn Into Reality](../references/styles/drawn-into-reality/PROVENIENZA.md) entra in Fotografia e atmosfere. Il nome di lavoro Second World resta fra gli alias. Una figura a matita blu o nera interagisce con un elemento della fotografia. La stessa matita scrive la frase. La veneziana blu apre la scheda, seguita da sveglia, chiavi e riunione.

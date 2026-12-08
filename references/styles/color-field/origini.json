@@ -1,0 +1,20 @@
+{
+  "riserva": {
+    "prova": "C",
+    "composizione": "Parole in riserva",
+    "originale": "exec-422821b1-e760-4eaf-9eb8-58f9684e2e94.png",
+    "png_sha256": "93078b125a34ddbbdf3a5bb7379a859a459c02bc748bf5769c05634940d61fe5",
+    "prompt_sha256": "7e0e1aee9c86faf5b3f87262f87b89c290063a9715b048aa7cf31f6b991e3014",
+    "generatore": "ImageGen",
+    "tentativi": 1
+  },
+  "distanza": {
+    "prova": "D",
+    "composizione": "Distanza fra le parole",
+    "originale": "exec-f12c5edc-46a2-4386-98cf-4e94cab7ad73.png",
+    "png_sha256": "f2ac6bad231b9691783b23fc99c1fb4c2b824e405af4c6f3aab4dea36b1340eb",
+    "prompt_sha256": "01f728ce14439cbaecae78ebb7e50d6d4ae7bbcab7ab7d8ef69d9327ea5c705e",
+    "generatore": "ImageGen",
+    "tentativi": 1
+  }
+}

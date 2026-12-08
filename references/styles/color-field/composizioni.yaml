@@ -1,0 +1,41 @@
+Composition Library:
+  Style Name: Color Field
+  Selection:
+    Basis: >
+      Parole in riserva dà corpo a una frase da leggere tutta d’un fiato.
+      Distanza fra le parole fa sentire una pausa, una svolta o il tempo che
+      separa due pensieri. In caso di dubbio preferire la prima.
+  Families:
+    - id: parole-in-riserva
+      Name: Parole in riserva
+      Use When: La frase acquista forza in un blocco compatto, anche con un tono ironico.
+      Structure: >
+        Stendere ampi bagni di pigmento su tela chiara, con sovrapposizioni e
+        bordi assorbiti. Lasciare scoperta la tela nella forma delle lettere.
+        La trama prosegue dentro i segni. Il pigmento può sfrangiarne appena
+        i contorni. Lasciare una superficie di colore libero accanto al blocco.
+      Text Adaptation: >
+        Usare lettere larghe, piene, leggermente irregolari. Costruire righe
+        salde secondo la sintassi. Tenere aperti occhielli e spazi fra parole.
+        Evitare contorni, rilievi, ombre e rettangoli chiari dietro le righe.
+      Format Adaptation: >
+        In verticale lasciare respiro sopra o sotto il blocco. In quadrato
+        riequilibrare le righe. In orizzontale allargare la stesura e conservare
+        un margine di colore laterale.
+    - id: distanza-fra-le-parole
+      Name: Distanza fra le parole
+      Use When: Una pausa porta alla conclusione, contrappone due idee o prepara una sorpresa.
+      Structure: >
+        Aprire un grande campo con leggere variazioni di densità. Da un bordo
+        entra una seconda massa asimmetrica. Usare il suo profilo per disporre
+        due o tre gruppi di testo. La pausa più significativa riceve più spazio.
+        La pittura rimane visibile nell’intervallo.
+      Text Adaptation: >
+        Comporre i gruppi in una sans umanista di peso deciso, dai contorni
+        netti e di tinta uniforme. Tenere insieme le unità di senso. Spostare
+        l’asse fra gruppi solo se il percorso resta immediato. Evitare parole
+        disseminate e interruzioni arbitrarie. Con più testo ridurre le pause.
+      Format Adaptation: >
+        In verticale guidare lo sguardo dall’alto al basso. In quadrato sfalsare
+        due gruppi lungo un margine dipinto. In orizzontale far scorrere la
+        lettura da sinistra a destra con un intervallo evidente.

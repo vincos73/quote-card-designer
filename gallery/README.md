@@ -1,5 +1,13 @@
 # Galleria degli stili
 
+## Color Field · 8 dicembre 2026
+
+La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#color-field) alla versione 82 mostra **144 stili e 355 immagini**. Il filtro Candidates comprende Color Field, Drawn Into Reality, Gouache e Visual Inventory. La ricerca trova Color Field anche con i nomi delle due composizioni, Parole in riserva e Distanza fra le parole.
+
+Le 143 schede precedenti e gli accessi restano invariati. Conservare le varianti online di Optical e Dynamic Gradient. La build locale completa conta 361 immagini. La skill 0.5.16 e il catalogo pubblico Sites 17 conservano 112 stili.
+
+[Ricevuta e verifiche](pubblicazione-v82.json) · [Provenienza degli esempi](../references/styles/color-field/PROVENIENZA.md)
+
 ## Drawn Into Reality · 6 dicembre 2026
 
 La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#drawn-into-reality) alla versione 81 contiene **143 stili e 353 immagini**. Il filtro Candidates mostra Drawn Into Reality, Gouache e Visual Inventory. Anche la ricerca di Second World trova la nuova scheda. Le 142 schede precedenti restano invariate. Negli aggiornamenti conservare le varianti online di Optical e Dynamic Gradient. La build locale completa conta 359 immagini. La skill 0.5.16 e il catalogo pubblico Sites 17 conservano 112 stili.
