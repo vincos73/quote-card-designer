@@ -1,0 +1,61 @@
+{
+  "project_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2",
+  "version_number": 18,
+  "version_id": "appgprj_6ada2fd721f48191a060f7d475f6c5f2~appgver_7fcad98177408191b947e903b5b6d4c7",
+  "commit_sha": "bdf837c8c1b1185c28c96937b4dc6e88a3c67a93",
+  "deployment_id": "appgdep_6b19907936208191948948bcf8dac273",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-catalogo-v1.vincos.chatgpt.site",
+  "published_at": "2026-12-09T17:31:50.165853+00:00",
+  "access_mode": "public",
+  "access_policy_revision": 2,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.17",
+  "styles": 120,
+  "previews": 120,
+  "categories": 11,
+  "release_styles": 120,
+  "development_only": 0,
+  "candidates": [],
+  "archive_sha256": "sha256:8f291249ba338da8b42ff048ed9b7f94551261fbaee92b80b0a5bcde62f54569",
+  "archive_file_count": 132,
+  "previous_version": 17,
+  "removed_from_release": [],
+  "verified": {
+    "live_catalog_data_matches_build": true,
+    "live_previews_identical": 120,
+    "browser_tests_local_and_live": [
+      "browser.cjs",
+      "release-0.5.17.cjs"
+    ]
+  },
+  "local_archive_sha256": "sha256:bd3173bc78905bfbf6411b0eae7d24823c96c4bc612f444a6f007a52ee57a03e",
+  "promoted": [
+    "gouache",
+    "drawn-into-reality",
+    "fracture",
+    "tape-type",
+    "copy-drag",
+    "raster-chorus",
+    "color-field",
+    "visual-inventory"
+  ],
+  "added_styles": [
+    "gouache",
+    "drawn-into-reality",
+    "fracture",
+    "tape-type",
+    "copy-drag",
+    "raster-chorus",
+    "color-field",
+    "visual-inventory"
+  ],
+  "long_text": [
+    "marker-editorial",
+    "filament-collage",
+    "grottesco-editoriale-doppia-lettura",
+    "editorial-matrix",
+    "racconto-sul-margine",
+    "literary-editorial"
+  ]
+}

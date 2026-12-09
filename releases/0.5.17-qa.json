@@ -61,7 +61,9 @@
       390,
       320
     ],
-    "last_sites_receipt": "../gallery/pubblicazione-v83.json"
+    "last_sites_receipt": "../gallery/pubblicazione-v84.json",
+    "online_previews": 363,
+    "online_selection_verified": true
   },
   "v1_catalog": {
     "styles": 120,
@@ -84,11 +86,21 @@
       "Raster Chorus",
       "Second World"
     ],
-    "public_catalog_observed": {
+    "public_catalog_at_packaging": {
       "version": "0.5.16",
       "styles": 112,
       "receipt": "../gallery/catalogo-v1/pubblicazione-v17.json"
+    },
+    "public_catalog_observed": {
+      "version": "0.5.17",
+      "styles": 120,
+      "receipt": "../gallery/catalogo-v1/pubblicazione-v18.json",
+      "verified_previews": 120,
+      "browser_tests_live": [
+        "browser.cjs",
+        "release-0.5.17.cjs"
+      ]
     }
   },
-  "sites_published_for_this_release": false
+  "sites_published_for_this_release": true
 }

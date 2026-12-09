@@ -1,0 +1,58 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 84,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_c4113657f91c8191b94049641b52e653",
+  "commit_sha": "f290a3f56fab58b1ac1d604c5642ea61847e8fec",
+  "deployment_id": "appgdep_6b1990bef5a8819181f62bd178724473",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-09T17:33:03.961546+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.17",
+  "styles": 147,
+  "previews": 363,
+  "categories": 11,
+  "release_styles": 120,
+  "development_only": 27,
+  "candidates": [],
+  "archive_sha256": "sha256:792e07f1b2475e2ac1c89266c512c9bc86e018c1a877626280ac81e9e814b2d3",
+  "archive_file_count": 654,
+  "previous_version": 83,
+  "removed_from_release": [],
+  "verified": {
+    "previous_cards_unchanged": 139,
+    "preserved_online": [
+      "optical-motion",
+      "dynamic-gradient"
+    ],
+    "local_full_gallery_previews": 369,
+    "browser_tests_local": [
+      "long_text.cjs",
+      "candidates.cjs"
+    ],
+    "live_filter_counts_verified": true,
+    "live_promoted_badges_verified": 8
+  },
+  "local_archive_sha256": "sha256:ebd09ef81782aa97f8d71cbc1c5ec03d22fecc8ecb8e2abefc9d75817b95fdb3",
+  "promoted": [
+    "gouache",
+    "drawn-into-reality",
+    "fracture",
+    "tape-type",
+    "copy-drag",
+    "raster-chorus",
+    "color-field",
+    "visual-inventory"
+  ],
+  "added_styles": [],
+  "long_text": [
+    "marker-editorial",
+    "filament-collage",
+    "grottesco-editoriale-doppia-lettura",
+    "editorial-matrix",
+    "racconto-sul-margine",
+    "literary-editorial"
+  ]
+}

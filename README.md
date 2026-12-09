@@ -8,7 +8,7 @@ Trasforma una frase, un brano o una citazione tratta da un articolo in una **quo
 
 «La curiosità cambia il colore delle cose» può diventare un tuffo tra i coralli o uno sguardo attraverso una veneziana. Per provare una delle due interpretazioni, indica il nome dello stile insieme alla tua frase.
 
-Il catalogo online raccoglie i 112 stili della 0.5.16. Qui trovi le otto anteprime che completano la nuova versione.
+Nel catalogo puoi confrontare anche gli otto nuovi stili. [Confronta Gouache, Drawn Into Reality e Color Field](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=gouache,drawn-into-reality,color-field)
 
 | Gouache | Drawn Into Reality |
 | :---: | :---: |
@@ -65,7 +65,7 @@ Se il tuo workspace consente di aggiungere skill personalizzate agli agenti, apr
 ## Come si usa
 
 1. **Parti dal testo.** Incolla una frase o un testo più lungo, oppure invia il link a un articolo. Da un articolo la skill propone un passaggio verificato nella fonte e l’attribuzione, quando può verificarla.
-2. **Confronta tre stili.** La skill spiega perché li ha proposti e ti mostra dove vedere gli esempi. Se il confronto include uno degli otto nuovi stili, puoi aprire le singole anteprime su GitHub. Rispondi con il nome dello stile o con «scegli tu». Se dai una frase e chiedi direttamente una card in stile collage, la skill sceglie una tecnica adatta e procede con la creazione. [Esempio di confronto](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=neo-swiss,cyanotype,linocut)
+2. **Confronta tre stili.** La skill spiega perché li ha proposti e ti dà un link per vedere gli esempi nello stesso ordine. Rispondi con il nome dello stile o con «scegli tu». Se dai una frase e chiedi direttamente una card in stile collage, la skill sceglie una tecnica adatta e procede con la creazione. [Esempio di confronto](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=neo-swiss,cyanotype,linocut)
 3. **Genera e rifinisci.** ImageGen crea l’intera composizione. Il formato di partenza è verticale 4:5. Puoi indicare un altro formato, colori o una firma. La skill controlla testo, accenti, punteggiatura e leggibilità. L’attribuzione, se presente, è allineata a destra. Le virgolette esterne si aggiungono su richiesta.
 
 Per chiedere una revisione, indica la card da modificare e il dettaglio su cui intervenire. Per aggiungere un logo a una card approvata, allega il PNG originale. Lo script incluso lo posiziona vicino a un bordo e salva una nuova copia. Questa operazione usa Python e Pillow. [Esempio e verifiche del logo](releases/0.5.5.md)
@@ -82,7 +82,7 @@ Per chiedere una revisione, indica la card da modificare e il dettaglio su cui i
 - **Optical, v0.5.10.** Con Hidden Typography, le lettere prendono forma dove le bande diventano più dense e si spostano leggermente. Le onde in bianco e nero sono il riferimento incluso nello ZIP. Puoi chiedere archi concentrici, diagonali o una variante in avorio. [Prove visive di Optical](references/styles/optical-motion/studi/2026-12-01-hidden-typography/prove.md)
 - **Dynamic Gradient, v0.5.9.** Lo sfondo riprende la luce rifratta fuori fuoco, con velature di colore, profondità fotografica e grana sottile. [Note su Dynamic Gradient](releases/0.5.9.md)
 
-[Indice dei 120 stili](https://github.com/vincos73/quote-card-designer/blob/v0.5.17/references/catalogo-v1.yaml) · [Catalogo online della 0.5.16](gallery/catalogo-v1/pubblicazione-v17.json) · [Verifiche della versione 0.5.17](releases/0.5.17-qa.json)
+[Indice dei 120 stili](https://github.com/vincos73/quote-card-designer/blob/v0.5.17/references/catalogo-v1.yaml) · [Catalogo online della 0.5.17](gallery/catalogo-v1/pubblicazione-v18.json) · [Verifiche della versione 0.5.17](releases/0.5.17-qa.json)
 
 ## Sorgenti e sviluppo
 
