@@ -1,39 +1,45 @@
 Composition Library:
-  Style Name: Raster Chorus
+  Style Name: Moiré
   Selection:
-    Basis: >
-      Scegliere il campo continuo quando l'eco aggiunge ritmo alla frase;
-      preferire il blocco unico quando la lettura richiede una sola entrata.
+    Basis: >-
+      Segui la scelta esplicita. Altrimenti individua una pausa o un margine
+      libero vicino a un tratto riconoscibile. Se quel tratto può proseguire
+      nello spazio senza interferire con la lettura, usa Scia selettiva.
+      Per un blocco fitto o una frase senza pause preferisci Interferenza interna.
   Families:
-    - id: campo-continuo
-      Name: Campo continuo
-      Use When: Una frase breve e ritmata regge la ripetizione di frammenti ai bordi.
-      Structure: >
-        Disporre una lettura completa in righe ravvicinate e lasciare che
-        frammenti facoltativi della stessa frase affiorino tagliati in alto
-        e in basso. La frase e i suoi echi condividono lo stesso inchiostro
-        anche nelle sovrapposizioni. Gli echi restano periferici e subordinati.
-      Text Adaptation: >
-        Conservare la frase centrale intera. Per liberare spazio accorciare
-        gli echi oppure ometterli. Collocare l'eventuale autore a destra e
-        l'eventuale link in uno spazio distinto, entrambi in corpo piccolo
-        e leggibile. Riservare a questi due elementi l'accento facoltativo.
-      Format Adaptation: >
-        In verticale sviluppare la sequenza in altezza. Su un formato più
-        largo ridisporre le parole e ridefinire i tagli sulle righe periferiche.
-    - id: blocco-fuori-registro
-      Name: Blocco fuori registro
-      Use When: Una frase autonoma richiede un solo blocco, anche in un formato compatto.
-      Structure: >
-        Comporre la citazione una volta. Sovrapporre ai suoi glifi una seconda
-        impronta dello stesso inchiostro, con microsegni orientati diversamente.
-        Lo scarto si legge nelle aste fitte e nelle brevi scie ai margini delle lettere.
-        Il fondo resta aperto intorno al blocco.
-      Text Adaptation: >
-        Spezzare la frase per gruppi di senso e preservare le righe come
-        unità di lettura. Tenere le impronte abbastanza vicine da lasciare
-        un solo profilo riconoscibile per ciascun glifo.
-      Format Adaptation: >
-        Nel quadrato bilanciare il blocco sul fondo mediante le diverse
-        lunghezze delle righe. Negli altri rapporti ripensare gli a capo,
-        preservando il passo dei microsegni e le distanze fra le parole.
+    - id: interferenza-interna
+      Name: Interferenza interna
+      Use When: Una frase continua, molte righe o un formato raccolto lasciano poco spazio intorno alle lettere.
+      Structure: >-
+        Fai scorrere le bande di densità attraverso le aste e le curve di
+        più lettere. Taglia i due retini sul profilo dei glifi. Conserva
+        uniforme il fondo fra le parole, nelle controforme e intorno al blocco.
+        Il movimento rimane interamente dentro la scrittura.
+      Text Adaptation: >-
+        Scegli gli a capo per senso. Puoi ingrandire una chiusa breve se rimane
+        spazio per il testo precedente. Mantieni ben distinti i margini fra
+        parole e il fondo sotto le discendenti. Riserva spazio alla firma.
+      Format Adaptation: >-
+        Nel quadrato alterna righe di lunghezza diversa. In verticale varia
+        la scala fra gruppi senza stirare i glifi. In orizzontale usa meno righe
+        e ricalibra il passo dei punti sulla nuova dimensione delle aste.
+    - id: scia-selettiva
+      Name: Scia selettiva
+      Use When: Una pausa fra due gruppi o il fianco di una riga breve lascia spazio per prolungare un tratto.
+      Structure: >-
+        Conserva il doppio retino e una sagoma integra. Scegli una zona da cui
+        prelevare sezioni sottili di un terminale, una curva o una fila di aste.
+        Ripeti queste sezioni a distanze crescenti. Spostale gradualmente di
+        lato e dirada i punti. La scia parte dalla forma effettiva del glifo.
+        Lascia una sola scia dominante. Eventuali altre riprese si spengono
+        presto. Evita copie complete, pioggia di pixel e onde indipendenti.
+      Text Adaptation: >-
+        Per una frase breve sfrutta una riga che finisce presto o una parola
+        isolata. In un periodo più lungo usa una sola pausa grammaticale e
+        interrompi la scia prima della riga successiva. Libera accenti, virgole,
+        discendenti e firma. Se manca spazio passa all’interferenza interna.
+      Format Adaptation: >-
+        Una fascia libera fra le righe permette una deriva verso il basso o
+        verso l’alto. Accanto a una riga corta puoi far divergere lateralmente
+        le sezioni fino al margine. Scegli verso e durata a partire dal vuoto
+        disponibile nel formato richiesto. Solo la parte diradata può uscire.

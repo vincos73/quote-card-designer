@@ -1,62 +1,77 @@
 Design Style:
-  Name: Raster Chorus
-  Concept: >
-    Da lontano si legge una frase in grandi lettere chiare. Da vicino ogni
-    asta si scompone in file di punti, losanghe e trattini. Due impronte del
-    carattere, retinate secondo angoli diversi e leggermente fuori registro,
-    si addensano in alcuni punti e vibrano lungo i bordi.
+  Name: Moiré
+  Concept: >-
+    Due retini di punti costruiscono la stessa frase. Una piccola differenza
+    di angolo fra le griglie genera onde di densità dentro le lettere. A distanza
+    si legge la sagoma piena di una grotesk. Da vicino si distinguono i singoli
+    punti e il fondo che affiora fra loro. Una scia facoltativa prolunga alcuni
+    tratti della scrittura nello spazio libero.
   Canvas:
     Ratio: '4:5'
-    Output: Manifesto tipografico a pieno formato.
-  Mood: [Ritmico, Ottico, Incisivo]
+    Output: Una card tipografica piatta, a vivo e vista di fronte. Adatta il rapporto alla richiesta.
+  Mood: [Ottico, Digitale, Ritmico]
   Color Palette:
-    Ground: '#201F1D'
-    Screens: '#F6F3E8'
-    Accent: '#FFE959'
-    Roles: >
-      Il carbone affiora fra i microsegni avorio. L'intera citazione usa un
-      unico inchiostro per parole, segni di punteggiatura, entrambe le impronte
-      ed eventuali echi. Il giallo è un accento facoltativo riservato all'autore
-      o al link. In loro assenza usare soltanto fondo e inchiostro della frase.
-    Adaptation: Con una palette personale conservare questi ruoli e il contrasto fra testo e fondo.
+    Fixed Colors: false
+    Selection: >-
+      Scegli un fondo uniforme, di norma nero profondo, e una tinta molto
+      contrastante. Il ciano, l’arancio vivo e l’avorio sono possibili alternative.
+      Usa lo stesso inchiostro per entrambi i retini, tutte le parole, i segni
+      di punteggiatura e ogni scia. Riserva un eventuale secondo inchiostro
+      alla firma o al link. Rispetta la palette richiesta e verifica il contrasto
+      dopo la riduzione, quando i punti si fondono visivamente con il fondo.
   Typography:
-    Quote: >
-      Grotesk massiccia e proporzionale, con ampie controforme. Costruire aste
-      e curve con microsegni netti a intervalli regolari. Conservare le forme
-      distintive di minuscole, accenti e punteggiatura, oltre agli spazi
-      naturali fra le parole. Gli a capo seguono il senso della frase.
-    Attribution: >
-      Facoltativa, solo se fornita o verificata. Sans piena, più piccola e
-      leggera della citazione, su fondo libero e allineata a destra.
-    Link: >
-      Solo se fornito o richiesto. Usare l'indirizzo esatto fornito o verificato,
-      composto in sans piena di corpo piccolo e leggibile, distinto da frase e autore.
+    Quote: >-
+      Grotesk proporzionale di peso forte, con controforme ampie. Conserva
+      il disegno naturale delle maiuscole e delle minuscole. Se una riga è
+      troppo lunga, cambia gli a capo o il corpo. Lascia uno spazio evidente
+      fra le parole e aria intorno ad accenti, puntini e discendenti.
+    Attribution: >-
+      Inserisci l’attribuzione solo se fornita o richiesta e verificata. Usa
+      una sans piena più piccola e leggera della frase, allineata a destra su
+      fondo libero. Mantieni la firma separata dal retino e dalla scia.
+    Link: Solo se fornito o richiesto. Riporta l’indirizzo esatto e verificato in sans piena, distinto dalla firma.
   Layout:
-    Hierarchy: >
-      Almeno una lettura integrale e continua occupa il primo piano. Conservare
-      spazi scuri fra parole e righe. Se sono presenti autore o link, ricavare
-      per ciascuno uno spazio libero e subordinato alla citazione.
-    Scale: >
-      Tarare insieme passo del retino e spessore delle aste. A grandezza
-      normale si devono distinguere i microsegni; nella miniatura i loro
-      addensamenti devono restituire le lettere. Per testi lunghi, ridurre
-      per primi gli echi e riallocare l'area alla lettura completa.
-  Elements:
-    Screens: >
-      Nella prima impronta i segni seguono file nette. Nella seconda impronta
-      lo stesso inchiostro forma file inclinate diversamente. Uno scarto di
-      poche celle produce incroci e brevi scie presso un'asta o un terminale.
-      La trama cambia con la
-      geometria del glifo; gli spazi fra le lettere conservano il carbone.
+    Selection: >-
+      Individua le unità di senso e le pause. Scegli una composizione per card.
+      Conserva una lettura completa nell’ordine naturale. Lascia margini
+      sufficienti anche intorno all’ultima discendente e al punto finale.
+    Variation: >-
+      Fai dipendere il ritmo dalle parole effettive. Puoi cambiare il rapporto
+      di scala fra gruppi, la posizione del vuoto e il tratto da cui nasce una
+      scia. Nelle serie varia almeno la disposizione delle masse tipografiche.
+      Isola una lettera solo se la frase e il disegno del glifo lo consentono.
+    Long Text: >-
+      Se la frase occupa molte righe, privilegia l’interferenza interna. Se c’è
+      una pausa forte puoi separare due blocchi e lasciare una scia breve.
+      Riduci prima la scia e i salti di corpo. Conserva spazi e margini.
+      Se la trama scompare in miniatura, aumenta il diametro dei punti e
+      rivedi gli a capo. Evita di comprimere tutta la frase per farla entrare.
   Effects:
-    Print: La variazione ottica dipende soltanto dalla densità e dall'angolo dei microsegni.
-    Surface: Stampa piatta con fondo uniforme, priva di bagliori, ombre e sfocatura.
+    Screens: >-
+      Costruisci ogni asta e curva esclusivamente con piccoli punti tondi
+      nitidi. Sovrapponi due matrici regolari a passo simile, ruotando la
+      seconda di pochi gradi mentre le lettere restano diritte. Allinea le
+      due sagome dei glifi. Dove i punti si avvicinano e si separano devono
+      apparire bande ampie che attraversano più aste. Lascia affiorare il
+      fondo anche nelle zone più fitte. Tara il passo sulle aste più sottili.
+    Surface: >-
+      La variazione di luminosità nasce dalla densità dei punti. Evita lettere
+      piene sotto la trama, retini uniformi su tutto il foglio, sfumature
+      digitali, sfocature, bagliori, estrusioni, disturbi casuali e ombre.
   Rules:
-    - Conservare parole, ordine, maiuscole, minuscole, accenti e punteggiatura della citazione.
-    - Tenere aperte le controforme e contenere lo slittamento per evitare lettere o parole apparenti in più.
-    - Riservare gli eventuali frammenti ripetuti ai bordi della composizione a campo continuo.
-    - Usare il testo fornito; evitare date, loghi, sigle, titoli e microtesti di contorno inventati.
+    - Trascrivi una sola volta la frase esatta. Conserva parole, ordine, maiuscole, minuscole, accenti e punteggiatura. Adatta solo gli a capo. Usa virgolette soltanto se presenti.
+    - Mantieni la scia subordinata. Nessuna replica deve sembrare una nuova lettera, una parola o un segno di punteggiatura.
+    - Ometti scritte accessorie, sigle, numeri, loghi, cornici, interfacce e onde decorative esterne alla scrittura.
   Production:
     Preferred Mode: generative
-    Method: Generare con ImageGen l'intera card, compresi i glifi retinati e l'eventuale registro pieno.
+    Method: >-
+      Genera la card completa con ImageGen. Descrivi una sola disposizione,
+      gli a capo, il disegno dei retini e i colori scelti. Se usi una scia,
+      precisa da quale tratto parte, in che direzione si propaga e dove termina.
+    Check: >-
+      A 320 px di larghezza rileggi testo, spazi, accenti ed eventuale firma.
+      Verifica che il ritmo resti comprensibile anche se le scie più fini
+      si attenuano. A piena risoluzione controlla che i punti siano separati,
+      che si veda l’interferenza e che ogni scia riprenda la forma del glifo.
+      Correggi con ImageGen se necessario.
 Composition Library: composizioni.yaml

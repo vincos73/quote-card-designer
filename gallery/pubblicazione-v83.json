@@ -1,0 +1,59 @@
+{
+  "project_id": "appgprj_6adb7b4f342881918cd48a4c247a3092",
+  "version_number": 83,
+  "version_id": "appgprj_6adb7b4f342881918cd48a4c247a3092~appgver_466409da90148191a99358ff8caaa766",
+  "commit_sha": "4f5130de9f9b406a896e38483c76bb15e43e5612",
+  "deployment_id": "appgdep_6b1986ff19cc81918e550e5fee6a99ca",
+  "status": "succeeded",
+  "url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site",
+  "published_at": "2026-12-09T16:51:27.315619+00:00",
+  "access_mode": "custom",
+  "access_policy_revision": 1,
+  "access_policy_unchanged": true,
+  "skill_version": "0.5.16",
+  "styles": 147,
+  "previews": 363,
+  "categories": 11,
+  "release_styles": 112,
+  "development_only": 35,
+  "candidates": [
+    "color-field",
+    "copy-drag",
+    "drawn-into-reality",
+    "fracture",
+    "gouache",
+    "raster-chorus",
+    "tape-type",
+    "visual-inventory"
+  ],
+  "candidates_url": "https://quote-card-designer-style-gallery.vincos.chatgpt.site/?candidates=1",
+  "archive_sha256": "sha256:55bcea512753ed270927c1e5bd7e820242ca13027de59c104f476f2e664576d5",
+  "archive_file_count": 654,
+  "previous_version": 82,
+  "added_styles": [
+    "fracture",
+    "copy-drag",
+    "tape-type"
+  ],
+  "renamed": {
+    "raster-chorus": "Moiré"
+  },
+  "promoted": [],
+  "removed_from_release": [],
+  "local_archive_sha256": "sha256:fa702a9e32c6bb5dd613c2926a295431eab36b6a28df9161515572c35777cc37",
+  "verified": {
+    "previous_cards_unchanged": 143,
+    "local_full_gallery_previews": 369,
+    "local_browser_checks": [
+      "Candidates (8)",
+      "12 anteprime nelle 4 schede aggiornate",
+      "Ricerca Raster Chorus",
+      "Combinazione con filtro testi lunghi e azzeramento"
+    ],
+    "preserved_online": [
+      "optical-motion",
+      "dynamic-gradient"
+    ],
+    "public_catalog_unchanged": true
+  }
+}

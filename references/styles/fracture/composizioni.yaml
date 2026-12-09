@@ -1,0 +1,54 @@
+Composition Library:
+  Style Name: Fracture
+  Selection:
+    Basis: >
+      Scorrimento laterale mette in risalto una parola. Dislivello attraversa
+      più righe e fa percepire una svolta comune. Tre frammenti dà alla frase
+      due battute distinte. Nel dubbio partire da un solo scorrimento.
+  Families:
+    - id: scorrimento-laterale
+      Name: Scorrimento laterale
+      Use When: Una parola breve o un verbo sostiene il senso dell’intera frase.
+      Structure: >
+        Aprire una fenditura irregolare trasversale dentro la parola scelta.
+        Far scorrere uno dei due pezzi verso destra o sinistra, fino a vedere
+        il salto di una o più aste. Conservare una parte ampia e tranquilla.
+      Text Adaptation: >
+        Lasciare intatto il resto della frase. Tenere riconoscibili entrambe
+        le metà dei caratteri. Evitare che la crepa attraversi soltanto lo
+        spazio fra le righe o cancelli i segni piccoli.
+      Format Adaptation: >
+        Nel quadrato alternare due righe di peso deciso. In verticale scegliere
+        la riga da interrompere fra più righe. In orizzontale si può spezzare
+        una riga sola con una fenditura che cambia pendenza.
+    - id: dislivello
+      Name: Dislivello
+      Use When: La frase si legge su più righe che possono cambiare quota insieme.
+      Structure: >
+        Far passare una spaccatura quasi verticale in una posizione decentrata.
+        Abbassare una delle due parti e, se serve, ruotarla appena. Tutte le
+        porzioni di riga su quel lato seguono lo stesso movimento rigido.
+      Text Adaptation: >
+        Variare la lunghezza delle righe secondo il senso. Intersecare almeno
+        una lettera ben riconoscibile. Lasciare interlinea sufficiente perché
+        il lettore ritrovi ogni riga sull’altro pezzo.
+      Format Adaptation: >
+        Nel verticale far serpeggiare la spaccatura lungo più righe. Nel
+        quadrato ridurre il numero di righe. In orizzontale ampliare la parte
+        ferma e lasciare spazio sotto la porzione che scende.
+    - id: tre-frammenti
+      Name: Tre frammenti
+      Use When: Due parole o due passaggi meritano accenti distinti.
+      Structure: >
+        Due fratture di inclinazione diversa delimitano un pezzo centrale
+        largo. Tenerlo fermo e muovere i due lembi esterni in direzioni diverse.
+        Rendere dominante uno dei due scarti. Piccole lacune sul bordo possono
+        mostrare il fondo senza sottrarre tratti indispensabili.
+      Text Adaptation: >
+        Scegliere in anticipo quali aste interrompere. Conservare abbastanza
+        lettere intere da guidare la lettura e lasciare spazio fra parole vicine.
+        Ridurre la seconda apertura se le due spaccature competono.
+      Format Adaptation: >
+        In verticale distribuire i tagli su due righe distanti. Nel quadrato
+        lasciare un centro asimmetrico. In orizzontale si possono separare
+        i frammenti lungo la larghezza della frase.

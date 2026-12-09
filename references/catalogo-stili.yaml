@@ -5132,41 +5132,34 @@ styles:
   example_count: 2
   featured_example: 1
 - id: raster-chorus
-  name: Raster Chorus
+  name: Moiré
   family: retini-stampa
   release_candidate: false
-  v1_shortlisted: false
+  v1_shortlisted: true
   production_mode: generative
-  aliases:
-  - lettere a retino
-  - tipografia fuori registro
-  summary: Punti, losanghe e trattini chiari costruiscono grandi lettere su fondo scuro.
-    La frase e i suoi echi usano un unico inchiostro. Un colore d’accento facoltativo
-    distingue l’autore o un link.
-  tags: [manifesto, lettering, retino, punti, fuori registro, ripetizione, tipografia]
+  aliases: [Moirè, Moire, Raster Chorus, interferenza, interferenza tipografica, lettere a retino, tipografia fuori registro]
+  summary: Due retini di punti leggermente ruotati formano onde di densità dentro le lettere.
+    L’interferenza può restare nei glifi o proseguire in una scia che riprende i terminali.
+    La frase e la scia hanno lo stesso colore sul fondo uniforme.
+  tags: [manifesto, lettering, retino, punti, moiré, interferenza, scia, tipografia digitale]
   profile: references/styles/raster-chorus/profilo.yaml
-  example: references/styles/raster-chorus/prova-suono-avorio.png
-  example_text: IL SUONO LASCIA UN SEGNO.
-  example_label: Il suono · campo continuo
-  example_prompt: references/styles/raster-chorus/prompt-suono-avorio.md
-  notes: references/styles/raster-chorus/PROVENIENZA.md
-  example_2: references/styles/raster-chorus/prova-suono-spaziatura-avorio.png
-  example_2_text: IL SUONO LASCIA UN SEGNO.
-  example_2_label: Il suono · echi sui margini
-  example_prompt_2: references/styles/raster-chorus/prompt-suono-spaziatura-avorio.md
-  notes_2: references/styles/raster-chorus/PROVENIENZA.md
-  example_3: references/styles/raster-chorus/prova-voce.png
-  example_3_text: OGNI VOCE SPOSTA L’ARIA.
-  example_3_label: Ogni voce · quadrato a due colori
-  example_prompt_3: references/styles/raster-chorus/prompt-voce.md
-  notes_3: references/styles/raster-chorus/PROVENIENZA.md
-  example_4: references/styles/raster-chorus/prova-dante.png
-  example_4_text: E quindi uscimmo a riveder le stelle.
-  example_4_label: Dante Alighieri · giallo sul nome
-  example_prompt_4: references/styles/raster-chorus/prompt-dante.md
-  notes_4: references/styles/raster-chorus/PROVENIENZA.md
-  example_count: 4
+  example_count: 3
   featured_example: 1
+  example: references/styles/raster-chorus/scia-laterale.png
+  example_text: IL FUTURO È APERTO.
+  example_label: Scia laterale
+  example_prompt: references/styles/raster-chorus/prompt-scia-laterale.md
+  notes: references/styles/raster-chorus/PROVENIENZA.md
+  example_2: references/styles/raster-chorus/scia-tra-le-righe.png
+  example_2_text: IL SUONO LASCIA UN SEGNO.
+  example_2_label: Scia tra le righe
+  example_prompt_2: references/styles/raster-chorus/prompt-scia-tra-le-righe.md
+  notes_2: references/styles/raster-chorus/PROVENIENZA.md
+  example_3: references/styles/raster-chorus/interferenza-interna.png
+  example_3_text: E quindi uscimmo a riveder le stelle.
+  example_3_label: Interferenza interna · Dante Alighieri
+  example_prompt_3: references/styles/raster-chorus/prompt-interferenza-interna.md
+  notes_3: references/styles/raster-chorus/PROVENIENZA.md
 - id: paper-fringe
   name: Paper Fringe
   family: tipografia-editoriale
@@ -5285,6 +5278,90 @@ styles:
   example_4_label: Riunione · matita blu
   example_prompt_4: references/styles/drawn-into-reality/prompt-riunione.md
   notes_4: references/styles/drawn-into-reality/PROVENIENZA.md
+- id: fracture
+  name: Fracture
+  family: luce-materiali
+  release_candidate: false
+  v1_shortlisted: true
+  production_mode: generative
+  aliases: [frattura, vetro rotto, ceramica spezzata, tipografia fratturata, scorrimento laterale, dislivello, tre frammenti]
+  summary: La frase è stampata su una lastra di vetro o ceramica che si spezza.
+    Ogni frammento trascina con sé parte delle lettere. Lo scarto può attraversare una parola o cambiare il livello di più righe.
+  tags: [vetro, ceramica, smalto, crepe, frammenti, frattura, slittamento, tipografia]
+  profile: references/styles/fracture/profilo.yaml
+  example_count: 3
+  featured_example: 1
+  example: references/styles/fracture/scorrimento.png
+  example_text: CAMBIA ROTTA.
+  example_label: Scorrimento laterale · vetro verde
+  example_prompt: references/styles/fracture/prompt-scorrimento.md
+  notes: references/styles/fracture/PROVENIENZA.md
+  example_2: references/styles/fracture/dislivello.png
+  example_2_text: A VOLTE BASTA UNA DOMANDA PER CAMBIARE PUNTO DI VISTA.
+  example_2_label: Dislivello · ceramica smaltata
+  example_prompt_2: references/styles/fracture/prompt-dislivello.md
+  notes_2: references/styles/fracture/PROVENIENZA.md
+  example_3: references/styles/fracture/frammenti.png
+  example_3_text: OGNI GESTO LASCIA UNA TRACCIA.
+  example_3_label: Tre frammenti · vetro blu
+  example_prompt_3: references/styles/fracture/prompt-frammenti.md
+  notes_3: references/styles/fracture/PROVENIENZA.md
+- id: copy-drag
+  name: Copy Drag
+  family: retini-stampa
+  release_candidate: false
+  v1_shortlisted: true
+  production_mode: generative
+  aliases: [fotocopia trascinata, trascinamento del toner, xerox drag, curva tra le righe, scatto laterale, risalita]
+  summary: Lo spostamento del foglio sul vetro della fotocopiatrice prolunga le lettere
+    in scie di toner. Le bande curvano fra le righe, scattano di lato o risalgono dalla parola finale.
+  tags: [fotocopia, xerografia, toner, scansione, stampa, movimento, tipografia, trascinamento]
+  profile: references/styles/copy-drag/profilo.yaml
+  example_count: 3
+  featured_example: 1
+  example: references/styles/copy-drag/curva.png
+  example_text: A volte basta una domanda per cambiare punto di vista.
+  example_label: Curva tra le righe
+  example_prompt: references/styles/copy-drag/prompt-curva.md
+  notes: references/styles/copy-drag/PROVENIENZA.md
+  example_2: references/styles/copy-drag/scatto.png
+  example_2_text: CAMBIA ROTTA.
+  example_2_label: Scatto laterale
+  example_prompt_2: references/styles/copy-drag/prompt-scatto.md
+  notes_2: references/styles/copy-drag/PROVENIENZA.md
+  example_3: references/styles/copy-drag/risalita.png
+  example_3_text: OGNI GESTO LASCIA UNA TRACCIA.
+  example_3_label: Risalita
+  example_prompt_3: references/styles/copy-drag/prompt-risalita.md
+  notes_3: references/styles/copy-drag/PROVENIENZA.md
+- id: tape-type
+  name: Tape Type
+  family: disegno-lettering
+  release_candidate: false
+  v1_shortlisted: true
+  production_mode: generative
+  aliases: [tape lettering, lettere di nastro, nastro adesivo, duct tape, masking tape, cambio di direzione, righe aperte, parola dominante]
+  summary: Ogni lettera nasce da strisce di nastro adesivo. Pieghe e giunture disegnano le curve.
+    Una riga può cambiare inclinazione e due lettere possono condividere la stessa striscia.
+  tags: [lettering, nastro isolante, nastro di carta, nastro telato, adesivo, pieghe, strappi, frasi brevi]
+  profile: references/styles/tape-type/profilo.yaml
+  example_count: 3
+  featured_example: 1
+  example: references/styles/tape-type/isolante.png
+  example_text: CAMBIA ROTTA.
+  example_label: Cambio di direzione · nastro isolante
+  example_prompt: references/styles/tape-type/prompt-isolante.md
+  notes: references/styles/tape-type/PROVENIENZA.md
+  example_2: references/styles/tape-type/carta.png
+  example_2_text: A VOLTE BASTA UNA DOMANDA PER CAMBIARE PUNTO DI VISTA.
+  example_2_label: Righe aperte · nastro di carta
+  example_prompt_2: references/styles/tape-type/prompt-carta.md
+  notes_2: references/styles/tape-type/PROVENIENZA.md
+  example_3: references/styles/tape-type/telato.png
+  example_3_text: OGNI GESTO LASCIA UNA TRACCIA.
+  example_3_label: Parola dominante · nastro telato
+  example_prompt_3: references/styles/tape-type/prompt-telato.md
+  notes_3: references/styles/tape-type/PROVENIENZA.md
 - id: color-field
   name: Color Field
   family: disegno-lettering

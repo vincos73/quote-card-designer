@@ -1,0 +1,26 @@
+{
+  "isolante": {
+    "prova": "N1",
+    "composizione": "Cambio di direzione",
+    "originale": "exec-435d0584-8c6d-4aa2-bab2-1c715d97f102.png",
+    "png_sha256": "21ac6c817302e6d095d58dae9972e0332c4cc80cde5ed383bc9fd66332679a5e",
+    "prompt_sha256": "e1512cd94d4bcc68c33760fe6940ae97553fecee966c033039cc8b789d12b103",
+    "generatore": "ImageGen"
+  },
+  "carta": {
+    "prova": "N2",
+    "composizione": "Righe aperte",
+    "originale": "exec-afe4e2fa-775d-4971-aad2-09c27c6cc6ab.png",
+    "png_sha256": "19c52ac23c1c8cf90048d603df9004354d829201c7a66ff26a96abca870e133d",
+    "prompt_sha256": "5f68d41541eb0f035974a010d5ffe371bbbb8bfc36fe16417eb607c8f9a61ded",
+    "generatore": "ImageGen"
+  },
+  "telato": {
+    "prova": "T2",
+    "composizione": "Parola dominante",
+    "originale": "exec-965a462e-19c0-49f4-b139-382c4ef5da9f.png",
+    "png_sha256": "43c16a6c8f0a87d9cc28c4e3a3f3cf149bd4040a697ccf7bf9ec9d2b78b2d582",
+    "prompt_sha256": "6a68de2c6913654594a4465ca1e9fef53a3e0d460cba7c704139eaa15841f20d",
+    "generatore": "ImageGen"
+  }
+}

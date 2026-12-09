@@ -1,0 +1,36 @@
+- id: raster-chorus
+  name: Raster Chorus
+  family: retini-stampa
+  release_candidate: false
+  v1_shortlisted: false
+  production_mode: generative
+  aliases:
+  - lettere a retino
+  - tipografia fuori registro
+  summary: Punti, losanghe e trattini chiari costruiscono grandi lettere su fondo scuro.
+    La frase e i suoi echi usano un unico inchiostro. Un colore d’accento facoltativo
+    distingue l’autore o un link.
+  tags: [manifesto, lettering, retino, punti, fuori registro, ripetizione, tipografia]
+  profile: references/styles/raster-chorus/profilo.yaml
+  example: references/styles/raster-chorus/prova-suono-avorio.png
+  example_text: IL SUONO LASCIA UN SEGNO.
+  example_label: Il suono · campo continuo
+  example_prompt: references/styles/raster-chorus/prompt-suono-avorio.md
+  notes: references/styles/raster-chorus/PROVENIENZA.md
+  example_2: references/styles/raster-chorus/prova-suono-spaziatura-avorio.png
+  example_2_text: IL SUONO LASCIA UN SEGNO.
+  example_2_label: Il suono · echi sui margini
+  example_prompt_2: references/styles/raster-chorus/prompt-suono-spaziatura-avorio.md
+  notes_2: references/styles/raster-chorus/PROVENIENZA.md
+  example_3: references/styles/raster-chorus/prova-voce.png
+  example_3_text: OGNI VOCE SPOSTA L’ARIA.
+  example_3_label: Ogni voce · quadrato a due colori
+  example_prompt_3: references/styles/raster-chorus/prompt-voce.md
+  notes_3: references/styles/raster-chorus/PROVENIENZA.md
+  example_4: references/styles/raster-chorus/prova-dante.png
+  example_4_text: E quindi uscimmo a riveder le stelle.
+  example_4_label: Dante Alighieri · giallo sul nome
+  example_prompt_4: references/styles/raster-chorus/prompt-dante.md
+  notes_4: references/styles/raster-chorus/PROVENIENZA.md
+  example_count: 4
+  featured_example: 1

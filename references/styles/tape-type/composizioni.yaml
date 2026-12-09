@@ -1,0 +1,52 @@
+Composition Library:
+  Style Name: Tape Type
+  Selection:
+    Basis: >
+      Per una svolta breve usare Cambio di direzione. Per una frase articolata
+      scegliere Righe aperte. Se una parola merita più peso scegliere Parola
+      dominante. La frase determina quale riga inclinare o ingrandire.
+  Families:
+    - id: cambio-di-direzione
+      Name: Cambio di direzione
+      Use When: Una frase breve contiene un passaggio deciso fra due gruppi di parole.
+      Structure: >
+        Tenere saldo un gruppo e ruotare l’altro come un blocco. Lo spazio
+        a cuneo fra le righe segna la svolta. Scegliere il verso e il punto
+        di rotazione secondo la lunghezza dei gruppi.
+      Text Adaptation: >
+        Usare aste decise. Quando due lettere vicine lo permettono, condividere
+        una traversa di nastro mantenendo entrambe riconoscibili. Lasciare
+        libero lo spazio fra parole e dopo l’ultimo segno.
+      Format Adaptation: >
+        Nel quadrato sovrapporre due righe. In verticale lasciare più spazio
+        alla rotazione. In orizzontale affiancare i gruppi e raccordarne gli assi.
+    - id: righe-aperte
+      Name: Righe aperte
+      Use When: La frase comprende più unità di senso e richiede un ritmo di lettura regolare.
+      Structure: >
+        Distribuire la frase su righe distinte. Segnare la pausa principale
+        con uno spazio maggiore o un rientro. Conservare un margine comune
+        nelle righe che si leggono insieme.
+      Text Adaptation: >
+        Scegliere strisce sottili, occhielli aperti e giunti compatti.
+        Ammettere piccole irregolarità nelle altezze. Dare più spazio alle
+        parole corte se le pieghe le fanno confondere con le vicine.
+      Format Adaptation: >
+        In verticale aumentare il numero di righe rispettando la sintassi.
+        Nel quadrato bilanciare i gruppi. In orizzontale allungare le righe
+        preservando la pausa principale.
+    - id: parola-dominante
+      Name: Parola dominante
+      Use When: Una parola o un gruppo breve concentra il significato della frase.
+      Structure: >
+        Riservare alla parola decisiva una riga ampia. Disporre le altre
+        attorno a quella riga, con estremità libere. Variare la posizione
+        dell’enfasi senza cambiare l’ordine della frase.
+      Text Adaptation: >
+        Aumentare insieme altezza delle lettere e larghezza del nastro per
+        la parola scelta. Usare strisce più strette per le righe lunghe.
+        Evitare di ingrandire articoli o connettivi solo per riempire il foglio.
+      Format Adaptation: >
+        In verticale impilare i gruppi. Nel quadrato lasciare vuota la coda
+        delle righe corte. In orizzontale espandere la parola dominante lungo
+        un asse comune con il resto del testo.

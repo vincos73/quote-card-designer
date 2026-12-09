@@ -1,0 +1,26 @@
+{
+  "curva": {
+    "prova": "C2",
+    "composizione": "Curva tra le righe",
+    "originale": "exec-9ca6a525-36ed-4077-8d05-80432fed59f6.png",
+    "png_sha256": "94b545b1f100120666d7762e8abe1ac83667845c5ba92299a6c758b912365083",
+    "prompt_sha256": "99b7c3cc0c67635623148d1a384dcdbe9c44e36e4aa3efba5a83ca1239563afb",
+    "generatore": "ImageGen"
+  },
+  "scatto": {
+    "prova": "C1",
+    "composizione": "Scatto laterale",
+    "originale": "exec-a22e19b9-2bb4-4daf-a911-340ebcbfd50a.png",
+    "png_sha256": "88a9d1e20a6be292c9c7a7fabfe99085e05fa71d3dcb963141423326ae7165e8",
+    "prompt_sha256": "6dc611c0be91449fd78e280497a71d028cd2418aed8b6aa47e04767270073e1f",
+    "generatore": "ImageGen"
+  },
+  "risalita": {
+    "prova": "T1",
+    "composizione": "Risalita",
+    "originale": "exec-46bbf889-0a82-4593-8ad5-5f171a5d16b1.png",
+    "png_sha256": "efb9e421ca33cc527850fed4fa0091a49f03240fd336542a52a82c30f7d552df",
+    "prompt_sha256": "f12733af9ea4f1aedb0fc4a804b96ef733083cfb74b34957d922212bb68f7db0",
+    "generatore": "ImageGen"
+  }
+}

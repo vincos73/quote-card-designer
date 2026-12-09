@@ -1,0 +1,54 @@
+Design Style:
+  Name: Tape Type
+  Concept: >
+    Costruire la frase a mano con nastro adesivo applicato su un foglio.
+    Ogni tratto, accento e segno di punteggiatura nasce da un pezzo di nastro
+    o da una piega. Le giunture spiegano come si forma ciascuna lettera.
+  Canvas:
+    Ratio: '4:5'
+    Output: Una sola card vista di fronte come una scansione. Il supporto arriva ai bordi.
+  Mood: [Manuale, Diretto, Tattile, Grafico]
+  Color Palette:
+    Fixed Colors: false
+    Selection: >
+      Scegliere una tinta per il supporto opaco e una per il nastro.
+      Verificare che il contrasto regga anche nei riflessi e nei tratti
+      traslucidi. Cambiare la coppia di colori in base alla frase.
+  Imagery:
+    Surface: >
+      Scegliere un tipo di nastro per card. L’isolante si piega agli angoli
+      e riflette la luce lungo le grinze. La carta crespata lascia fibre agli
+      strappi e diventa più coprente agli incroci. Nel telato si distingue
+      la trama sotto il rivestimento. Usare luce radente e ombre molto corte.
+    Construction: >
+      Mantenere costante la larghezza di ciascuna striscia anche quando cambia
+      direzione. Costruire le curve piegando il nastro o accostando segmenti
+      obliqui. Rendere leggibile quale lembo passa sopra l’altro. Variare
+      piccoli dettagli di taglio fra lettere ripetute.
+    Exclusions: >
+      Evitare caratteri stampati sulle strisce, lettere impresse o ritagliate
+      da un unico foglio adesivo, finti rilievi metallici, scarti decorativi,
+      mani, attrezzi, cornici e ambientazioni.
+  Typography:
+    Style: >
+      Preferire frasi brevi. Mantenere ampi gli occhielli e lasciare fra parole
+      una distanza chiaramente superiore a quella fra lettere. Distinguere O
+      da D, G da C e U da V con giunti diversi. Con le minuscole mantenere
+      ascendenti e discendenti riconoscibili. Riservare spazio agli accenti.
+    Content: >
+      Comporre una sola volta il testo fornito, rispettando ordine, maiuscole,
+      accenti e punteggiatura. Usare ritagli minuti per punti e apostrofi.
+      Se richiesta, costruire l’attribuzione con nastro più stretto, in corpo
+      minore e allineata a destra sotto la frase.
+  Layout:
+    Selection: >
+      Seguire la composizione richiesta oppure scegliere in base a ritmo e
+      lunghezza. Variare l’asse di una riga, le pause o la scala delle parole
+      fra una card e l’altra. Ciascuna composizione ammette tutti e tre i nastri.
+  Production:
+    Method: Generare con ImageGen la card completa, testo e supporto insieme.
+    Check: >
+      A 320 px verificare trascrizione, spazi, margini e gerarchia. Se le
+      parole si fondono, assottigliare il nastro e ridistribuire le righe.
+      A grandezza piena controllare pieghe, sovrapposizioni e direzione della luce.
+Composition Library: composizioni.yaml

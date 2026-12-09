@@ -1,0 +1,56 @@
+Composition Library:
+  Style Name: Copy Drag
+  Selection:
+    Basis: >
+      Seguire la variante richiesta. Altrimenti usare Curva tra le righe per
+      due gruppi di senso, Scatto laterale per un accento breve e Risalita
+      per una chiusa forte. Se la frase è lunga, riservare più carta alle
+      righe ferme e limitare il movimento a poche lettere.
+  Families:
+    - id: curva-tra-le-righe
+      Name: Curva tra le righe
+      Use When: Una domanda, una pausa o una svolta dividono la frase in due parti.
+      Structure: >
+        Aprire un intervallo fra i due gruppi. Far partire le bande dal piede
+        di una riga del primo gruppo. Ruotare idealmente il foglio attorno a
+        un perno laterale, così le bande interne percorrono archi più stretti.
+        Far uscire la curva da un bordo o interromperla prima della ripresa.
+        Lasciare carta visibile sul lato opposto. Variare perno e ampiezza.
+      Text Adaptation: >
+        Dare peso alla riga d'origine. Disporre la ripresa dove lo sguardo
+        ritrova facilmente il testo, lasciando intatte le prime lettere.
+      Format Adaptation: >
+        In verticale sfruttare la distanza fra i gruppi. In quadrato accorciare
+        l'arco. In orizzontale sfalsare i gruppi lungo la diagonale di lettura.
+    - id: scatto-laterale
+      Name: Scatto laterale
+      Use When: Un verbo o una parola breve suggeriscono un impulso improvviso.
+      Structure: >
+        Affiancare alla parola un tratto di carta libera. Trascinare una
+        sezione delle lettere verso quel bordo. Una breve esitazione può
+        spostare insieme tutte le strisce o interromperle di colpo. Scegliere
+        il verso in funzione dello spazio disponibile. La scia può uscire dal
+        foglio mentre la parola rimane intera.
+      Text Adaptation: >
+        Usare una riga corta per lo scatto e dare stabilità alle eventuali
+        altre righe. Lasciare intatto il punto finale, anche spostando la
+        fascia di trascinamento nella metà superiore delle lettere.
+      Format Adaptation: >
+        In quadrato alternare una riga larga e una più corta. In verticale
+        collocare lo scatto su una riga interna o finale. In orizzontale
+        sfruttare il margine laterale per una corsa lunga o due scatti ravvicinati.
+    - id: risalita
+      Name: Risalita
+      Use When: Il peso della frase cade sull'ultima parola o su una breve conclusione.
+      Structure: >
+        Ancorare la chiusa in basso. Dalle sommità delle lettere far risalire
+        il toner nello spazio lasciato sopra. Alternare bande larghe e sottili
+        secondo i caratteri di partenza. Piegare il fascio intero di lato o
+        fermarlo con una battuta secca. Lasciare uno stacco prima dell'attacco.
+      Text Adaptation: >
+        Comporre l'inizio in righe compatte. Mantenere la chiusa leggibile
+        per intero. Se è lunga, far partire la scia da un solo gruppo di aste.
+      Format Adaptation: >
+        In verticale dare altezza alla risalita. In quadrato spostarla di lato
+        e accorciarla. In orizzontale posare la chiusa in basso a destra e
+        lasciare libera la diagonale verso l'attacco in alto a sinistra.

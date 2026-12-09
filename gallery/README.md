@@ -1,5 +1,13 @@
 # Galleria degli stili
 
+## Fracture, Copy Drag, Tape Type e Moiré · 9 dicembre 2026
+
+La [galleria riservata, versione 83](https://quote-card-designer-style-gallery.vincos.chatgpt.site/?candidates=1) apre direttamente gli otto candidati. Fracture, Copy Drag e Tape Type hanno tre esempi ciascuno. Le copertine mostrano il vetro verde, la curva di toner in bianco e nero e il nastro isolante. Moiré sostituisce Raster Chorus e mantiene il vecchio nome nella ricerca e l’identificativo nei collegamenti. Marbling resta in sperimentazione.
+
+La galleria online contiene 147 stili e 363 anteprime. Le altre 143 schede e gli accessi restano invariati. La build locale completa genera 369 anteprime. Conservare le varianti online di Optical e Dynamic Gradient. La release 0.5.16 e il catalogo pubblico restano a 112 stili.
+
+[Ricevuta e verifiche](pubblicazione-v83.json)
+
 ## Color Field · 8 dicembre 2026
 
 La [gallery riservata](https://quote-card-designer-style-gallery.vincos.chatgpt.site/#color-field) alla versione 82 mostra **144 stili e 355 immagini**. Il filtro Candidates comprende Color Field, Drawn Into Reality, Gouache e Visual Inventory. La ricerca trova Color Field anche con i nomi delle due composizioni, Parole in riserva e Distanza fra le parole.

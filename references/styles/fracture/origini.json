@@ -1,0 +1,26 @@
+{
+  "scorrimento": {
+    "prova": "F1",
+    "composizione": "Scorrimento laterale",
+    "originale": "exec-41960d78-7602-46d7-8415-ba0a5ff17e01.png",
+    "png_sha256": "b8bbc2a979b92af78fe73e28b407e980f4933a8a937618954776d2ded8ed5885",
+    "prompt_sha256": "fc72d56b3282dfe1fc05f0cd9894ce49482b09b4e9cbce4bb6f884665773847e",
+    "generatore": "ImageGen"
+  },
+  "dislivello": {
+    "prova": "F2",
+    "composizione": "Dislivello",
+    "originale": "exec-fd0daf76-4e5b-47b2-8247-d9658d3316ab.png",
+    "png_sha256": "9fe770dff0f39596af9d981846291d37db1f344f864c65f7902f3262a8e04891",
+    "prompt_sha256": "ad3ee9dc3e186bac4c3d3d26d99fed8eddbdb50738a74fac38b34ab9aaa94a13",
+    "generatore": "ImageGen"
+  },
+  "frammenti": {
+    "prova": "T4b",
+    "composizione": "Tre frammenti",
+    "originale": "exec-e91c115d-0bf0-4bb7-b6a5-80d7a466a846.png",
+    "png_sha256": "715c101f0957c1e223924b0564caf1f05abd0b54d377420b40e48d8ad2da8275",
+    "prompt_sha256": "8cab4131f1986451867141deebeaf68dad97422192305fb53a9d1e5b6782d52a",
+    "generatore": "ImageGen"
+  }
+}

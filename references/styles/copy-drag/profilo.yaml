@@ -1,0 +1,57 @@
+Design Style:
+  Name: Copy Drag
+  Concept: >
+    Immaginare di spostare il foglio sul vetro di una fotocopiatrice durante
+    la scansione. Per un tratto la macchina legge la stessa porzione delle
+    lettere e la prolunga in strisce di toner. Ogni striscia nasce da un'asta
+    o da una curva visibile. Insieme descrivono il gesto compiuto sul vetro.
+  Canvas:
+    Ratio: '4:5'
+    Output: Una sola stampa frontale a piena pagina, fino ai bordi del formato richiesto.
+  Mood: [Diretto, Analogico, Grafico, Dinamico]
+  Color Palette:
+    Fixed Colors: false
+    Selection: >
+      Scegliere il colore del foglio e un solo toner molto contrastato.
+      Il nero su carta chiara mette in risalto le interruzioni della scia.
+      Per una frase secca provare carta tinta in massa, anche molto satura.
+      Lasciare affiorare nelle lacune del toner lo stesso colore del foglio.
+  Imagery:
+    Motion: >
+      Scegliere una riga o una parola e il tratto di lettere da trascinare.
+      Conservare all'origine la larghezza di ciascun segno e i vuoti fra
+      i segni. Tutte le bande seguono lo stesso movimento del foglio.
+      Una sosta può produrre un accumulo, uno scatto un gradino comune.
+      Lasciare una zona di carta libera che dia rilievo alla traiettoria.
+    Surface: >
+      Rendere la polvere secca del toner, piccole lacune nelle masse piene,
+      qualche granello isolato e margini interrotti soprattutto dove cambia
+      il movimento. Mantenere netta la forma complessiva a distanza.
+    Exclusions: >
+      Evitare pennellate indipendenti, colature, sfocatura di movimento,
+      sdoppiamenti RGB, frecce, righe decorative e copie fantasma del testo.
+      Escludere la macchina, le mani e l'ambiente dalla stampa.
+  Typography:
+    Style: >
+      Usare una sans robusta, con occhielli aperti e spazi naturali. Adattare
+      larghezza e corpo al testo. Lasciare leggibile la parola anche nel punto
+      del trascinamento. Le altre righe restano ferme. Proteggere accenti,
+      apostrofi e punteggiatura tenendoli fuori dalla fascia più densa.
+    Content: >
+      Trascrivere la citazione una sola volta, nell'ordine e con le maiuscole
+      e la punteggiatura fornite. Usare le virgolette esterne su richiesta.
+      Se presente, comporre l'attribuzione più piccola, ferma e allineata
+      a destra, con carta libera intorno.
+  Layout:
+    Selection: >
+      Scegliere una sola famiglia secondo la posizione della parola chiave
+      e le pause della frase. Fra prove successive variare anche il punto di
+      origine, l'asse di lettura, la superficie libera e il modo in cui la
+      scia termina. Evitare di replicare sempre la curva della copertina.
+  Production:
+    Method: Generare con ImageGen l'intera stampa, testo e trascinamento insieme.
+    Check: >
+      A 320 px verificare ogni parola, i segni finali, la sequenza di lettura e
+      i margini. Seguire alcune bande a ritroso fino alle lettere. Se la scia
+      si confonde con il testo, spostarne l'origine o ridurne la durata.
+Composition Library: composizioni.yaml

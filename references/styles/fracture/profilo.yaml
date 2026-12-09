@@ -1,0 +1,58 @@
+Design Style:
+  Name: Fracture
+  Concept: >
+    Immaginare una frase stampata su una lastra ancora intera. La lastra si
+    spezza e i pezzi scorrono o ruotano sul piano. Ogni frammento porta con sé
+    le porzioni di lettere che gli appartengono. La rottura cambia il ritmo
+    della lettura anche quando la card è piccola.
+  Canvas:
+    Ratio: '4:5'
+    Output: Una sola superficie vista di fronte, estesa fino ai bordi nel formato richiesto.
+  Mood: [Fisico, Essenziale, Incisivo]
+  Color Palette:
+    Fixed Colors: false
+    Selection: >
+      Scegliere due tinte ben distinte per lastra e testo. Far emergere nella
+      fenditura il colore del fondo o della materia esposta. Riservare i riflessi
+      più luminosi a poche schegge. Variare colori, trasparenza e finitura.
+  Imagery:
+    Surface: >
+      Usare un supporto rigido e fragile. Sul vetro rendere lo spessore con
+      fili di luce e piccoli bordi scheggiati. Nella ceramica mostrare la pasta
+      porosa sotto lo smalto. Scegliere la materia indipendentemente dal taglio.
+      Conservare ampie zone integre e una luce coerente fra tutti i pezzi.
+    Displacement: >
+      Prima di separare i frammenti, disporre la frase e riservare spazio
+      nella direzione dello spostamento. Muovere insieme testo, superficie
+      e riflessi di ogni pezzo. Gli orli devono combaciare idealmente se si
+      ricompone la lastra. Almeno un’asta si interrompe e riprende chiaramente
+      sfalsata. Regolare lo scarto sulla larghezza delle aste e sui vuoti interni.
+    Exclusions: >
+      Evitare crepe sovrapposte a lettere intatte, separazioni digitali dei
+      colori, caratteri duplicati o in rilievo, ragnatele di crepe, frammenti
+      sospesi, giunture dorate, cornici e ambientazioni.
+  Typography:
+    Style: >
+      Preferire caratteri senza grazie, robusti, con aperture ampie e spazi
+      naturali. Stampare l’inchiostro a filo della lastra. Adattare corpo,
+      allineamento e larghezza delle righe alla sintassi. Tenere un margine
+      anche dopo il movimento, soprattutto intorno al punto finale.
+    Content: >
+      Scrivere una sola volta la frase fornita. Rispettare grafia, maiuscole,
+      accenti, apostrofi, punteggiatura e ordine. Aggiungere le virgolette
+      soltanto se richieste. Se presente, comporre l’attribuzione più piccola,
+      allineata a destra sotto il testo su un frammento integro.
+  Layout:
+    Selection: >
+      Scegliere una composizione in base alla frase o seguire quella richiesta.
+      Variare il numero e la posizione delle fratture, la parte che rimane
+      ferma, la direzione dello scorrimento e l’eventuale rotazione.
+  Production:
+    Method: Generare con ImageGen la card completa, testo e frattura insieme.
+    Check: >
+      Verificare a 320 px il salto delle aste, la distanza fra parole e la
+      lettura completa. Se lo scarto è debole, spostare un intero frammento.
+      Se la lettura si interrompe, ridurre la rotazione o scegliere un tratto
+      più riconoscibile da spezzare. Controllare da vicino segni, margini e
+      corrispondenza delle lettere sui due lati della spaccatura.
+Composition Library: composizioni.yaml

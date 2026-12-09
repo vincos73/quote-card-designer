@@ -57,6 +57,8 @@ const resetFilters = document.getElementById('reset-filters');
 const longText = document.getElementById('long-text-filter');
 longText.checked = new URL(location.href).searchParams.get('testi-lunghi') === '1';
 const releaseFilters = [...document.querySelectorAll('input[name="release-status"]')];
+const candidates = releaseFilters.find(input => input.value === 'shortlisted');
+if (new URL(location.href).searchParams.get('candidates') === '1') candidates.checked = true;
 const familyOptions = [...document.querySelectorAll('.family-option')];
 const familyTags = [...document.querySelectorAll('.family-tag')];
 const familyDescription = document.getElementById('family-description');
@@ -94,19 +96,20 @@ function applyFilters(){
   resetFilters.disabled = !selectedFamily && !search.value && releaseStatus === 'all' && !longText.checked;
   updateExpand();
 }
-function syncLengthLink() {
+function syncFilterLink() {
   if (location.protocol === 'file:') return;
   const url = new URL(location.href);
   if (longText.checked) url.searchParams.set('testi-lunghi', '1');
   else url.searchParams.delete('testi-lunghi');
+  if (candidates.checked) url.searchParams.set('candidates', '1');
+  else url.searchParams.delete('candidates');
   history.replaceState(history.state, '', url);
 }
-longText.addEventListener('change', () => {
-  syncLengthLink();
+for (const input of [longText, ...releaseFilters]) input.addEventListener('change', () => {
+  syncFilterLink();
   applyFilters();
 });
 search.addEventListener('input',applyFilters);
-releaseFilters.forEach(input => input.addEventListener('change',applyFilters));
 document.querySelectorAll('[data-family-filter]').forEach(button => button.addEventListener('click',()=>{
   selectedFamily = button.dataset.familyFilter;
   applyFilters();
@@ -116,7 +119,7 @@ function clearFilters(){
   selectedFamily = '';
   releaseFilters[0].checked = true;
   longText.checked = false;
-  syncLengthLink();
+  syncFilterLink();
   applyFilters();
   search.focus();
 }

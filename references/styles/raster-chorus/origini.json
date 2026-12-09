@@ -1,0 +1,35 @@
+{
+  "scia-laterale": {
+    "prova": "R6",
+    "composizione": "Scia selettiva",
+    "originale": "exec-b2732f47-6fce-4d51-be26-09d6039ad974.png",
+    "larghezza": 1122,
+    "altezza": 1402,
+    "png_sha256": "a755c43a4e1ec51597159ce483650bc970a5f124115b76188b40affe1b494c0b",
+    "prompt_sha256": "13110d7eb93cac38638f09dd50c0e885ca0481b6bf0a4b33f215758d1f56b308",
+    "generatore": "ImageGen",
+    "input_visivo": false
+  },
+  "scia-tra-le-righe": {
+    "prova": "R4",
+    "composizione": "Scia selettiva",
+    "originale": "exec-ac0199ad-f6d4-48b2-b34d-7a85bb8d5fe5.png",
+    "larghezza": 1122,
+    "altezza": 1402,
+    "png_sha256": "b460c953a3129e2777f3efb7c948aaa1f0434b743b7eba79f16d106599b6db26",
+    "prompt_sha256": "9f5d8b8056634504fd618da6a6d61a8dc1da6420ed9be1a9f40886f7208fc65a",
+    "generatore": "ImageGen",
+    "input_visivo": false
+  },
+  "interferenza-interna": {
+    "prova": "R7",
+    "composizione": "Interferenza interna",
+    "originale": "exec-e8236c27-3f7a-47ce-9098-ca0c8fc7d19d.png",
+    "larghezza": 1254,
+    "altezza": 1254,
+    "png_sha256": "ccdb0a337c02322dd468692829fd7d486b337b252fe9bb4bfeebb611a8f90a06",
+    "prompt_sha256": "cf292b0cf59816e53684057a353fc4b4f5ad2830e9d6ac0641f3956be4b6b5b4",
+    "generatore": "ImageGen",
+    "input_visivo": false
+  }
+}

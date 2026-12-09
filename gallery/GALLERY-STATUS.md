@@ -1,5 +1,13 @@
 # Gallery di sviluppo
 
+## Fracture, Copy Drag, Tape Type e Moiré · 9 dicembre 2026
+
+La [galleria riservata, versione 83](https://quote-card-designer-style-gallery.vincos.chatgpt.site/?candidates=1) apre direttamente gli otto candidati. Fracture, Copy Drag e Tape Type hanno tre esempi ciascuno. Le copertine mostrano il vetro verde, la curva di toner in bianco e nero e il nastro isolante. Moiré sostituisce Raster Chorus e mantiene il vecchio nome nella ricerca e l’identificativo nei collegamenti. Marbling resta in sperimentazione.
+
+La galleria online contiene 147 stili e 363 anteprime. Le altre 143 schede e gli accessi restano invariati. La build locale completa genera 369 anteprime. Conservare le varianti online di Optical e Dynamic Gradient. La release 0.5.16 e il catalogo pubblico restano a 112 stili.
+
+[Ricevuta e verifiche](pubblicazione-v83.json)
+
 ## Sei stili per i testi lunghi · 6 dicembre 2026
 
 La skill 0.5.16 sceglie tre proposte per i brani lunghi fra gli stessi sei stili del filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1). A Story in the Margin e Literary Editorial si aggiungono Editorial Matrix, Modern Minimalism, Filament Collage e Marker Editorial. La richiesta esplicita di uno stile ha precedenza. La [guida alla scelta](../references/scelta-stile.md) spiega come adattare le proposte al brano.

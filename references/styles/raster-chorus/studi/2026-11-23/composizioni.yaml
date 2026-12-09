@@ -1,0 +1,39 @@
+Composition Library:
+  Style Name: Raster Chorus
+  Selection:
+    Basis: >
+      Scegliere il campo continuo quando l'eco aggiunge ritmo alla frase;
+      preferire il blocco unico quando la lettura richiede una sola entrata.
+  Families:
+    - id: campo-continuo
+      Name: Campo continuo
+      Use When: Una frase breve e ritmata regge la ripetizione di frammenti ai bordi.
+      Structure: >
+        Disporre una lettura completa in righe ravvicinate e lasciare che
+        frammenti facoltativi della stessa frase affiorino tagliati in alto
+        e in basso. La frase e i suoi echi condividono lo stesso inchiostro
+        anche nelle sovrapposizioni. Gli echi restano periferici e subordinati.
+      Text Adaptation: >
+        Conservare la frase centrale intera. Per liberare spazio accorciare
+        gli echi oppure ometterli. Collocare l'eventuale autore a destra e
+        l'eventuale link in uno spazio distinto, entrambi in corpo piccolo
+        e leggibile. Riservare a questi due elementi l'accento facoltativo.
+      Format Adaptation: >
+        In verticale sviluppare la sequenza in altezza. Su un formato più
+        largo ridisporre le parole e ridefinire i tagli sulle righe periferiche.
+    - id: blocco-fuori-registro
+      Name: Blocco fuori registro
+      Use When: Una frase autonoma richiede un solo blocco, anche in un formato compatto.
+      Structure: >
+        Comporre la citazione una volta. Sovrapporre ai suoi glifi una seconda
+        impronta dello stesso inchiostro, con microsegni orientati diversamente.
+        Lo scarto si legge nelle aste fitte e nelle brevi scie ai margini delle lettere.
+        Il fondo resta aperto intorno al blocco.
+      Text Adaptation: >
+        Spezzare la frase per gruppi di senso e preservare le righe come
+        unità di lettura. Tenere le impronte abbastanza vicine da lasciare
+        un solo profilo riconoscibile per ciascun glifo.
+      Format Adaptation: >
+        Nel quadrato bilanciare il blocco sul fondo mediante le diverse
+        lunghezze delle righe. Negli altri rapporti ripensare gli a capo,
+        preservando il passo dei microsegni e le distanze fra le parole.
