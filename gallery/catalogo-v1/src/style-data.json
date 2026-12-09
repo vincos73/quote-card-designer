@@ -1,5 +1,5 @@
 {
-  "version": "0.5.16",
+  "version": "0.5.17",
   "families": [
     {
       "id": "tipografia-editoriale",
@@ -2181,6 +2181,244 @@
         "tipografia"
       ],
       "long_text": true
+    },
+    {
+      "id": "gouache",
+      "index": 113,
+      "name": "Gouache",
+      "aliases": [
+        "guazzo",
+        "gouache immersiva",
+        "guazzo immersivo"
+      ],
+      "summary": "La frase è dipinta a guazzo dentro una scena a tutta pagina. L’acqua, la neve, un’ombra o il tessuto offrono spazio alle parole e suggeriscono il ritmo delle righe.",
+      "family": "disegno-lettering",
+      "familyName": "Disegno e lettering",
+      "exampleLabel": "1 · Mare · tra i coralli",
+      "availability": "included",
+      "asset": "assets/gouache.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "pittura",
+        "tempera",
+        "illustrazione immersiva",
+        "lettering dipinto",
+        "pigmento opaco",
+        "scena"
+      ]
+    },
+    {
+      "id": "drawn-into-reality",
+      "index": 114,
+      "name": "Drawn Into Reality",
+      "aliases": [
+        "Second World",
+        "matita sulla fotografia",
+        "disegno nella foto"
+      ],
+      "summary": "Una figura disegnata a matita usa un dettaglio della fotografia per raccontare la frase. Una lancetta diventa un letto, una serratura un posto dove mettersi in ascolto. La stessa matita, blu o nera, scrive le parole sulla scena.",
+      "family": "fotografia-atmosfere",
+      "familyName": "Fotografia e atmosfere",
+      "exampleLabel": "1 · Veneziana · matita blu",
+      "availability": "included",
+      "asset": "assets/drawn-into-reality.jpg",
+      "width": 750,
+      "height": 1000,
+      "tags": [
+        "fotografia",
+        "matita blu",
+        "matita nera",
+        "grafite",
+        "disegno a mano",
+        "interazione",
+        "cambio di scala"
+      ]
+    },
+    {
+      "id": "fracture",
+      "index": 115,
+      "name": "Fracture",
+      "aliases": [
+        "frattura",
+        "vetro rotto",
+        "ceramica spezzata",
+        "tipografia fratturata",
+        "scorrimento laterale",
+        "dislivello",
+        "tre frammenti"
+      ],
+      "summary": "La frase è stampata su una lastra di vetro o ceramica che si spezza. Ogni frammento trascina con sé parte delle lettere. Lo scarto può attraversare una parola o cambiare il livello di più righe.",
+      "family": "luce-materiali",
+      "familyName": "Luce e materiali",
+      "exampleLabel": "1 · Scorrimento laterale · vetro verde",
+      "availability": "included",
+      "asset": "assets/fracture.jpg",
+      "width": 1000,
+      "height": 1000,
+      "tags": [
+        "vetro",
+        "ceramica",
+        "smalto",
+        "crepe",
+        "frammenti",
+        "frattura",
+        "slittamento",
+        "tipografia"
+      ]
+    },
+    {
+      "id": "tape-type",
+      "index": 116,
+      "name": "Tape Type",
+      "aliases": [
+        "tape lettering",
+        "lettere di nastro",
+        "nastro adesivo",
+        "duct tape",
+        "masking tape",
+        "cambio di direzione",
+        "righe aperte",
+        "parola dominante"
+      ],
+      "summary": "Ogni lettera nasce da strisce di nastro adesivo. Pieghe e giunture disegnano le curve. Una riga può cambiare inclinazione e due lettere possono condividere la stessa striscia.",
+      "family": "disegno-lettering",
+      "familyName": "Disegno e lettering",
+      "exampleLabel": "1 · Cambio di direzione · nastro isolante",
+      "availability": "included",
+      "asset": "assets/tape-type.jpg",
+      "width": 1000,
+      "height": 1000,
+      "tags": [
+        "lettering",
+        "nastro isolante",
+        "nastro di carta",
+        "nastro telato",
+        "adesivo",
+        "pieghe",
+        "strappi",
+        "frasi brevi"
+      ]
+    },
+    {
+      "id": "copy-drag",
+      "index": 117,
+      "name": "Copy Drag",
+      "aliases": [
+        "fotocopia trascinata",
+        "trascinamento del toner",
+        "xerox drag",
+        "curva tra le righe",
+        "scatto laterale",
+        "risalita"
+      ],
+      "summary": "Lo spostamento del foglio sul vetro della fotocopiatrice prolunga le lettere in scie di toner. Le bande curvano fra le righe, scattano di lato o risalgono dalla parola finale.",
+      "family": "retini-stampa",
+      "familyName": "Retini e stampa",
+      "exampleLabel": "1 · Curva tra le righe",
+      "availability": "included",
+      "asset": "assets/copy-drag.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "fotocopia",
+        "xerografia",
+        "toner",
+        "scansione",
+        "stampa",
+        "movimento",
+        "tipografia",
+        "trascinamento"
+      ]
+    },
+    {
+      "id": "raster-chorus",
+      "index": 118,
+      "name": "Moiré",
+      "aliases": [
+        "Moirè",
+        "Moire",
+        "Raster Chorus",
+        "interferenza",
+        "interferenza tipografica",
+        "lettere a retino",
+        "tipografia fuori registro"
+      ],
+      "summary": "Due retini di punti leggermente ruotati formano onde di densità dentro le lettere. L’interferenza può restare nei glifi o proseguire in una scia che riprende i terminali. La frase e la scia hanno lo stesso colore sul fondo uniforme.",
+      "family": "retini-stampa",
+      "familyName": "Retini e stampa",
+      "exampleLabel": "1 · Scia laterale",
+      "availability": "included",
+      "asset": "assets/raster-chorus.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "manifesto",
+        "lettering",
+        "retino",
+        "punti",
+        "moiré",
+        "interferenza",
+        "scia",
+        "tipografia digitale"
+      ]
+    },
+    {
+      "id": "color-field",
+      "index": 119,
+      "name": "Color Field",
+      "aliases": [
+        "color field painting",
+        "colour field",
+        "campi di colore",
+        "parole in riserva",
+        "distanza fra le parole"
+      ],
+      "summary": "Grandi campi di pigmento attraversano la tela. Le lettere emergono dalla tela lasciata scoperta in Parole in riserva. In Distanza fra le parole lo spazio dipinto fra i gruppi dà ritmo alla frase.",
+      "family": "disegno-lettering",
+      "familyName": "Disegno e lettering",
+      "exampleLabel": "1 · Parole in riserva",
+      "availability": "included",
+      "asset": "assets/color-field.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "pittura astratta",
+        "campiture",
+        "tela",
+        "pigmento",
+        "velature",
+        "riserva",
+        "pause",
+        "lettering"
+      ]
+    },
+    {
+      "id": "visual-inventory",
+      "index": 120,
+      "name": "Visual Inventory",
+      "aliases": [
+        "inventario visivo",
+        "inventario aperto",
+        "inventario a scomparti"
+      ],
+      "summary": "Una raccolta di oggetti fotografati dall’alto racconta la frase. Le parole trovano spazio sul piano aperto oppure nel vano più grande di un cassetto da collezionista.",
+      "family": "fotografia-atmosfere",
+      "familyName": "Fotografia e atmosfere",
+      "exampleLabel": "1 · Progetto · aperto",
+      "availability": "included",
+      "asset": "assets/visual-inventory.jpg",
+      "width": 800,
+      "height": 1000,
+      "tags": [
+        "fotografia zenitale",
+        "oggetti",
+        "collezione",
+        "natura morta",
+        "flat lay",
+        "cassetto",
+        "scomparti"
+      ]
     }
   ]
 }

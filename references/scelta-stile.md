@@ -43,7 +43,7 @@ Per le tre proposte parti dalle voci `long_text: true` del catalogo attivo.
 Scegli di volta in volta le tre più pertinenti e ordinale per utilità
 per quel brano. Metti in relazione ogni consiglio con un passaggio del
 testo, quando disponibile. Offri il confronto fra le tre, il catalogo
-completo e il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1).
+visivo e il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1).
 Se l’utente chiede l’elenco completo, mostragli tutte le voci del filtro.
 Se ha scelto uno stile, usalo anche fuori dalla selezione. Rispetta
 tecnica, tono ed esclusioni richieste anche quando questo richiede di
@@ -145,15 +145,25 @@ tono. In assenza di testo, presentale come direzioni iniziali. Per
 un'estrazione, affiancale alla citazione anche se l'utente non ha ancora
 chiesto la card.
 
-Sotto le tre proposte, aggiungi «Confronta questi tre stili» e «Catalogo completo».
+Sotto le tre proposte, aggiungi il confronto e il link «Catalogo visivo».
 Per un brano lungo includi anche «Adatti ai testi lunghi», come indicato sopra.
+La versione 0.5.17 aggiunge otto stili rispetto al catalogo online 0.5.16.
+Se proponi anche solo uno fra `gouache`, `drawn-into-reality`, `fracture`,
+`tape-type`, `copy-drag`, `raster-chorus` (Moiré), `color-field` e
+`visual-inventory`, finché il sito non comprende tutti e tre gli stili
+collega direttamente ciascun nome alla sua anteprima. Usa
+`https://github.com/vincos73/quote-card-designer/blob/v0.5.17/gallery/catalogo-v1/assets/<id>.jpg`
+con l'identificativo esatto di ciascuna proposta. In questo caso i tre link
+sostituiscono il confronto sul sito.
+
+Quando tutti e tre gli stili sono online, usa «Confronta questi tre stili».
 Per il confronto, prendi `visual_catalog_url` dal [catalogo V1](catalogo-v1.yaml)
 e aggiungi `?confronta=` seguito dai tre valori `id`, separati da virgole
 senza spazi, nell'ordine dei nomi presentati. Anche se l'utente usa un alias,
-ricava l'ID dalla voce corrispondente. Per «Catalogo completo» usa lo stesso
+ricava l'ID dalla voce corrispondente. Per «Catalogo visivo» usa lo stesso
 indirizzo di base. Per esempio, se proponi Neo Swiss, Cyanotype e Linocut,
 i due link sono [Confronta questi tre stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=neo-swiss,cyanotype,linocut)
-e [Catalogo completo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
+e [Catalogo visivo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
 Il confronto pubblico richiede tre stili presenti nel catalogo V1. Per una
 terna della libreria di sviluppo che include uno stile sperimentale, indica
 dove sono disponibili gli esempi nella gallery di sviluppo.

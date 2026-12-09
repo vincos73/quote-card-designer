@@ -1,0 +1,94 @@
+{
+  "version": "0.5.17",
+  "date": "2026-12-09",
+  "selection": {
+    "included": 120,
+    "candidates": 0,
+    "excluded": 27,
+    "categories": 11,
+    "added": [
+      "gouache",
+      "drawn-into-reality",
+      "fracture",
+      "tape-type",
+      "copy-drag",
+      "raster-chorus",
+      "color-field",
+      "visual-inventory"
+    ],
+    "updated": [],
+    "development_only_since_this_release": [],
+    "long_text": [
+      "marker-editorial",
+      "filament-collage",
+      "grottesco-editoriale-doppia-lettura",
+      "editorial-matrix",
+      "racconto-sul-margine",
+      "literary-editorial"
+    ]
+  },
+  "package": {
+    "tests_passed": 23,
+    "file_count": 296,
+    "composition_libraries": 88,
+    "sha256": "e2c8d0a6958845544264f268066f699bc1bc91db4153addb3a23e8aea324bae1",
+    "rebuilt_from_git_index": true,
+    "extracted_trees_identical": true,
+    "previous_package_sha256_verified": true,
+    "local_install_matches_extracted_zip": true,
+    "previous_install_backed_up": true,
+    "previous_install_matches_previous_manifest": true,
+    "files_changed_since_previous_release": [
+      "SKILL.md",
+      "references/catalogo-v1.yaml",
+      "references/processo-editoriale.md",
+      "references/scelta-stile.md"
+    ],
+    "files_added": 16,
+    "files_removed": 0
+  },
+  "development_gallery": {
+    "styles": 147,
+    "previews": 369,
+    "validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "candidates.cjs",
+      "long_text.cjs"
+    ],
+    "local_browser_widths": [
+      1440,
+      390,
+      320
+    ],
+    "last_sites_receipt": "../gallery/pubblicazione-v83.json"
+  },
+  "v1_catalog": {
+    "styles": 120,
+    "categories": 11,
+    "unchanged_previews": 112,
+    "added_previews": 8,
+    "build_validated": true,
+    "rebuilt_from_git_index": true,
+    "browser_tests_local": [
+      "browser.cjs",
+      "release-0.5.17.cjs"
+    ],
+    "local_browser_widths": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "verified_aliases": [
+      "Raster Chorus",
+      "Second World"
+    ],
+    "public_catalog_observed": {
+      "version": "0.5.16",
+      "styles": 112,
+      "receipt": "../gallery/catalogo-v1/pubblicazione-v17.json"
+    }
+  },
+  "sites_published_for_this_release": false
+}

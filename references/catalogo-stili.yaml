@@ -40,7 +40,7 @@ families:
 release_selection:
   status: selected
   selected_by: user
-  date: '2026-12-06'
+  date: '2026-12-09'
   styles:
   - neon-collage
   - blueprint
@@ -154,7 +154,15 @@ release_selection:
   - spec-sheet
   - racconto-sul-margine
   - literary-editorial
-  catalog_version: 0.5.16
+  - gouache
+  - drawn-into-reality
+  - fracture
+  - tape-type
+  - copy-drag
+  - raster-chorus
+  - color-field
+  - visual-inventory
+  catalog_version: 0.5.17
 styles:
 - id: dada-black
   release_candidate: true
@@ -4322,8 +4330,7 @@ styles:
   example_count: 1
   featured_example: 1
 - id: gouache
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   family: disegno-lettering
   name: Gouache
@@ -5134,8 +5141,7 @@ styles:
 - id: raster-chorus
   name: Moiré
   family: retini-stampa
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   aliases: [Moirè, Moire, Raster Chorus, interferenza, interferenza tipografica, lettere a retino, tipografia fuori registro]
   summary: Due retini di punti leggermente ruotati formano onde di densità dentro le lettere.
@@ -5247,8 +5253,7 @@ styles:
 - id: drawn-into-reality
   name: Drawn Into Reality
   family: fotografia-atmosfere
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   aliases: [Second World, matita sulla fotografia, disegno nella foto]
   summary: Una figura disegnata a matita usa un dettaglio della fotografia per raccontare
@@ -5281,8 +5286,7 @@ styles:
 - id: fracture
   name: Fracture
   family: luce-materiali
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   aliases: [frattura, vetro rotto, ceramica spezzata, tipografia fratturata, scorrimento laterale, dislivello, tre frammenti]
   summary: La frase è stampata su una lastra di vetro o ceramica che si spezza.
@@ -5309,8 +5313,7 @@ styles:
 - id: copy-drag
   name: Copy Drag
   family: retini-stampa
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   aliases: [fotocopia trascinata, trascinamento del toner, xerox drag, curva tra le righe, scatto laterale, risalita]
   summary: Lo spostamento del foglio sul vetro della fotocopiatrice prolunga le lettere
@@ -5337,8 +5340,7 @@ styles:
 - id: tape-type
   name: Tape Type
   family: disegno-lettering
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   aliases: [tape lettering, lettere di nastro, nastro adesivo, duct tape, masking tape, cambio di direzione, righe aperte, parola dominante]
   summary: Ogni lettera nasce da strisce di nastro adesivo. Pieghe e giunture disegnano le curve.
@@ -5365,8 +5367,7 @@ styles:
 - id: color-field
   name: Color Field
   family: disegno-lettering
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   aliases: [color field painting, colour field, campi di colore, parole in riserva, distanza fra le parole]
   summary: Grandi campi di pigmento attraversano la tela. Le lettere emergono dalla tela lasciata
@@ -5388,8 +5389,7 @@ styles:
 - id: visual-inventory
   name: Visual Inventory
   family: fotografia-atmosfere
-  release_candidate: false
-  v1_shortlisted: true
+  release_candidate: true
   production_mode: generative
   aliases: [inventario visivo, inventario aperto, inventario a scomparti]
   summary: Una raccolta di oggetti fotografati dall’alto racconta la frase. Le parole

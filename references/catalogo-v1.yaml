@@ -1,5 +1,5 @@
 schema_version: '1.0'
-catalog_version: 0.5.16
+catalog_version: 0.5.17
 visual_catalog_url: https://quote-card-designer-catalogo-v1.vincos.chatgpt.site
 defaults:
   ratio: '4:5'
@@ -2062,3 +2062,171 @@ styles:
   - tipografia
   long_text: true
   profile: references/styles/literary-editorial/profilo.yaml
+- id: gouache
+  family: disegno-lettering
+  name: Gouache
+  aliases:
+  - guazzo
+  - gouache immersiva
+  - guazzo immersivo
+  summary: La frase è dipinta a guazzo dentro una scena a tutta pagina. L’acqua, la neve, un’ombra o il
+    tessuto offrono spazio alle parole e suggeriscono il ritmo delle righe.
+  tags:
+  - pittura
+  - tempera
+  - illustrazione immersiva
+  - lettering dipinto
+  - pigmento opaco
+  - scena
+  profile: references/styles/gouache/profilo.yaml
+- id: drawn-into-reality
+  family: fotografia-atmosfere
+  name: Drawn Into Reality
+  aliases:
+  - Second World
+  - matita sulla fotografia
+  - disegno nella foto
+  summary: Una figura disegnata a matita usa un dettaglio della fotografia per raccontare la frase. Una
+    lancetta diventa un letto, una serratura un posto dove mettersi in ascolto. La stessa matita, blu
+    o nera, scrive le parole sulla scena.
+  tags:
+  - fotografia
+  - matita blu
+  - matita nera
+  - grafite
+  - disegno a mano
+  - interazione
+  - cambio di scala
+  profile: references/styles/drawn-into-reality/profilo.yaml
+- id: fracture
+  family: luce-materiali
+  name: Fracture
+  aliases:
+  - frattura
+  - vetro rotto
+  - ceramica spezzata
+  - tipografia fratturata
+  - scorrimento laterale
+  - dislivello
+  - tre frammenti
+  summary: La frase è stampata su una lastra di vetro o ceramica che si spezza. Ogni frammento trascina
+    con sé parte delle lettere. Lo scarto può attraversare una parola o cambiare il livello di più righe.
+  tags:
+  - vetro
+  - ceramica
+  - smalto
+  - crepe
+  - frammenti
+  - frattura
+  - slittamento
+  - tipografia
+  profile: references/styles/fracture/profilo.yaml
+- id: tape-type
+  family: disegno-lettering
+  name: Tape Type
+  aliases:
+  - tape lettering
+  - lettere di nastro
+  - nastro adesivo
+  - duct tape
+  - masking tape
+  - cambio di direzione
+  - righe aperte
+  - parola dominante
+  summary: Ogni lettera nasce da strisce di nastro adesivo. Pieghe e giunture disegnano le curve. Una
+    riga può cambiare inclinazione e due lettere possono condividere la stessa striscia.
+  tags:
+  - lettering
+  - nastro isolante
+  - nastro di carta
+  - nastro telato
+  - adesivo
+  - pieghe
+  - strappi
+  - frasi brevi
+  profile: references/styles/tape-type/profilo.yaml
+- id: copy-drag
+  family: retini-stampa
+  name: Copy Drag
+  aliases:
+  - fotocopia trascinata
+  - trascinamento del toner
+  - xerox drag
+  - curva tra le righe
+  - scatto laterale
+  - risalita
+  summary: Lo spostamento del foglio sul vetro della fotocopiatrice prolunga le lettere in scie di toner.
+    Le bande curvano fra le righe, scattano di lato o risalgono dalla parola finale.
+  tags:
+  - fotocopia
+  - xerografia
+  - toner
+  - scansione
+  - stampa
+  - movimento
+  - tipografia
+  - trascinamento
+  profile: references/styles/copy-drag/profilo.yaml
+- id: raster-chorus
+  family: retini-stampa
+  name: Moiré
+  aliases:
+  - Moirè
+  - Moire
+  - Raster Chorus
+  - interferenza
+  - interferenza tipografica
+  - lettere a retino
+  - tipografia fuori registro
+  summary: Due retini di punti leggermente ruotati formano onde di densità dentro le lettere. L’interferenza
+    può restare nei glifi o proseguire in una scia che riprende i terminali. La frase e la scia hanno
+    lo stesso colore sul fondo uniforme.
+  tags:
+  - manifesto
+  - lettering
+  - retino
+  - punti
+  - moiré
+  - interferenza
+  - scia
+  - tipografia digitale
+  profile: references/styles/raster-chorus/profilo.yaml
+- id: color-field
+  family: disegno-lettering
+  name: Color Field
+  aliases:
+  - color field painting
+  - colour field
+  - campi di colore
+  - parole in riserva
+  - distanza fra le parole
+  summary: Grandi campi di pigmento attraversano la tela. Le lettere emergono dalla tela lasciata scoperta
+    in Parole in riserva. In Distanza fra le parole lo spazio dipinto fra i gruppi dà ritmo alla frase.
+  tags:
+  - pittura astratta
+  - campiture
+  - tela
+  - pigmento
+  - velature
+  - riserva
+  - pause
+  - lettering
+  profile: references/styles/color-field/profilo.yaml
+- id: visual-inventory
+  family: fotografia-atmosfere
+  name: Visual Inventory
+  aliases:
+  - inventario visivo
+  - inventario aperto
+  - inventario a scomparti
+  summary: Una raccolta di oggetti fotografati dall’alto racconta la frase. Le parole trovano spazio sul
+    piano aperto oppure nel vano più grande di un cassetto da collezionista.
+  tags:
+  - fotografia zenitale
+  - oggetti
+  - collezione
+  - natura morta
+  - flat lay
+  - cassetto
+  - scomparti
+  profile: references/styles/visual-inventory/profilo.yaml

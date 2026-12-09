@@ -2,7 +2,7 @@
 name: quote-card-designer
 description: "Crea o modifica quote card artistiche da frasi, testi o articoli, preservando la citazione. Consiglia gli stili in base al testo da mostrare, anche per brani lunghi."
 metadata:
-  version: "0.5.16"
+  version: "0.5.17"
 ---
 
 # Quote Card Designer
@@ -43,10 +43,10 @@ Nella prima risposta utile per una nuova card, un'estrazione di citazione o
 un'esplorazione di stili, scegli **tre stili distinti** da confrontare e
 motiva ciascuna proposta. Se l’utente chiede tutti gli stili adatti ai testi
 lunghi, elenca anche le altre voci del filtro dopo i tre consigli iniziali.
-Sotto le proposte aggiungi i link **Confronta questi tre stili**
-e [Catalogo completo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
-Il primo apre gli esempi nello stesso ordine della risposta. Costruiscilo con
-gli ID delle tre proposte come indicato in [come scegliere lo stile](references/scelta-stile.md).
+Sotto le proposte aggiungi il confronto e il [catalogo visivo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
+Per gli stili in attesa di pubblicazione nel catalogo visivo, collega le tre
+anteprime su GitHub nello stesso ordine. Segui le indicazioni in
+[come scegliere lo stile](references/scelta-stile.md).
 Se manca il testo o la fonte non è accessibile,
 proponi tre punti di partenza con le informazioni disponibili, nello stesso
 messaggio in cui chiedi ciò che manca. Vale anche per un'invocazione senza
@@ -95,7 +95,7 @@ conversazione continua.
   Se invece chiede di ricavare una citazione da una fonte, applica il processo
   editoriale e proponi un passaggio letterale, salvo delega esplicita.
 - Risolvi nomi e alias nel [catalogo V1 incluso](references/catalogo-v1.yaml),
-  che fa fede per i 112 stili disponibili. Leggi il profilo YAML completo di
+  che fa fede per i 120 stili disponibili. Leggi il profilo YAML completo di
   ciascuno stile proposto e usa quello scelto per la generazione. Conserva le
   personalizzazioni esplicite. Se lo stile richiesto non è disponibile,
   spiega il limite e presenta le tre proposte dal catalogo attivo.

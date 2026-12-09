@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-I sorgenti del [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) raccolgono **112 stili in 11 categorie** della skill **0.5.16**. L’interfaccia è Indice svizzero.
+I sorgenti della **0.5.17** raccolgono **120 stili in 11 categorie**. Le [otto nuove anteprime](../../README.md#otto-nuovi-stili-nella-0517) derivano dagli esempi principali della libreria di sviluppo e conservano le proporzioni originali. Il [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) alla [versione Sites 17](pubblicazione-v17.json) mostra i 112 stili della 0.5.16.
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 

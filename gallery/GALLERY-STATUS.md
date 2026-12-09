@@ -1,5 +1,11 @@
 # Gallery di sviluppo
 
+## Otto stili nella 0.5.17 · 9 dicembre 2026
+
+La [release 0.5.17](../releases/0.5.17.md) include Gouache, Drawn Into Reality, Fracture, Tape Type, Copy Drag, Moiré, Color Field e Visual Inventory. La libreria di sviluppo conta 147 stili e 369 anteprime. La selezione comprende 120 stili in 11 categorie, con 27 sperimentali e zero candidati. Per aggiornare un altro computer usa lo ZIP della release.
+
+I sorgenti del catalogo visivo comprendono le otto nuove anteprime. Il [catalogo pubblico Sites 17](catalogo-v1/pubblicazione-v17.json) mostra i 112 stili precedenti. La [galleria riservata Sites 83](pubblicazione-v83.json) indica ancora gli otto come candidati. Al prossimo aggiornamento conserva le varianti online di Optical e Dynamic Gradient e verifica i collegamenti di confronto nella guida alla scelta.
+
 ## Fracture, Copy Drag, Tape Type e Moiré · 9 dicembre 2026
 
 La [galleria riservata, versione 83](https://quote-card-designer-style-gallery.vincos.chatgpt.site/?candidates=1) apre direttamente gli otto candidati. Fracture, Copy Drag e Tape Type hanno tre esempi ciascuno. Le copertine mostrano il vetro verde, la curva di toner in bianco e nero e il nastro isolante. Moiré sostituisce Raster Chorus e mantiene il vecchio nome nella ricerca e l’identificativo nei collegamenti. Marbling resta in sperimentazione.
