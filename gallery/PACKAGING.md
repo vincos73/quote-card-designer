@@ -1,4 +1,4 @@
-# Un solo ZIP per Claude, ChatGPT e Codex
+# Un solo ZIP per Claude, ChatGPT, Codex e Gemini
 
 Esegui i comandi dalla radice di un clone Git con la cronologia completa.
 Usa una copia pulita per verificare esattamente i file che pubblicherai.
@@ -30,16 +30,20 @@ della skill e leggi la sezione identificata da `id`.
 
 Lo ZIP ha una sola cartella `quote-card-designer/`, con `SKILL.md` al suo
 interno. Include anche `agents/openai.yaml` per l'interfaccia di Codex.
-La preparazione si interrompe oltre i 200 file accettati da Claude.
+In Gemini carica la cartella estratta, così il file di istruzioni si trova
+al primo livello. Il pacchetto contiene solo Markdown, YAML e immagini.
+Lo strumento facoltativo per il logo resta in `scripts/apply_logo.py` nel
+repository. La preparazione si interrompe oltre i 100 file accettati da
+Gemini, una soglia che rispetta anche il limite di 200 file di Claude.
 I test estraggono lo ZIP e confrontano selezione, alias, profili, composizioni
-e risorse con i sorgenti. Verificano anche il limite a 200 e 201 file.
+e risorse con i sorgenti. Verificano anche il limite a 100 e 101 file.
 L'importazione negli account va provata separatamente.
 
 ## Risorse e note di studio
 
 In `package-resources.yaml` assegna un ruolo alle risorse.
 
-- `runtime_assets` comprende lo script per il logo, le immagini approvate e
+- `runtime_assets` comprende le immagini approvate e
   le altre risorse necessarie. I file richiamati sono inclusi nello ZIP.
   I percorsi di `Approved Image Inputs` nello ZIP partono dalla cartella
   della skill.

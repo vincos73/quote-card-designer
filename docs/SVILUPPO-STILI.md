@@ -1,5 +1,13 @@
 # Libreria condivisa fra portatile e iMac
 
+## Compatibilità con Gemini · 10 dicembre 2026
+
+La [skill 0.6.1](../releases/0.6.1.md) mantiene il catalogo 0.5.17.
+Lo ZIP comune contiene solo documenti e immagini. In Gemini carica la
+cartella estratta. Lo strumento per applicare il logo resta disponibile
+separatamente nei sorgenti. Per i controlli consulta la
+[guida al pacchetto](../gallery/PACKAGING.md).
+
 ## Un solo ZIP per Claude, ChatGPT e Codex · 10 dicembre 2026
 
 La [skill 0.6.0](../releases/0.6.0.md) usa la selezione del catalogo 0.5.17.

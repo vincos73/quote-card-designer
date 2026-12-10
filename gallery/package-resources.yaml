@@ -6,7 +6,6 @@ archive_revision: a2e0444310b92cd55a8eb9263b5d37cd90c242c1
 study_revision: 480c05981e1d50353eee38e6bc844648b122ca89
 runtime_assets:
 - references/styles/optical-motion/riferimento-hidden-typography.jpg
-- scripts/apply_logo.py
 - references/styles/symbol-loom/reference-1.png
 - references/styles/symbol-loom/reference-2.png
 archive_assets:

@@ -1,6 +1,8 @@
 """Build the single installable skill from the validated development resources."""
 from collections import defaultdict
+from pathlib import PurePosixPath
 import posixpath
+import re
 import unicodedata
 from urllib.parse import unquote, urlsplit
 
@@ -10,7 +12,13 @@ from package_resources import INLINE_NOTE, map_markdown_links
 
 INDEX = 'references/catalogo-v1.yaml'
 GROUP_SIZE = 4
-MAX_FILES = 200
+MAX_FILES = 100
+DOCUMENTS = {'.md', '.yaml'}
+IMAGES = {'.png', '.jpg', '.jpeg'}
+SCRIPT_REFERENCE = re.compile(
+    rb'apply_logo\.py|scripts/|^\s*(?:```|~~~)\s*(?:sh|bash|python\d*|javascript|js)\b',
+    re.IGNORECASE | re.MULTILINE,
+)
 
 
 def dump(value):
@@ -86,13 +94,20 @@ def label(value):
 
 def validate(files):
     if len(files) > MAX_FILES:
-        raise ValueError(f'Claude accepts at most {MAX_FILES} files, got {len(files)}')
+        raise ValueError(f'Gemini accepts at most {MAX_FILES} files, got {len(files)}')
+    if sum(map(len, files.values())) > 100_000_000 or len(files['SKILL.md']) > 10_000_000:
+        raise ValueError('Gemini upload size exceeded')
     meta = yaml.safe_load(files['SKILL.md'].decode().split('---', 2)[1])
     if meta['name'] != 'quote-card-designer' or not 0 < len(meta['description'].strip()) <= 200:
         raise ValueError('Invalid skill name or description for the shared archive')
     for name, raw in files.items():
         if '\\' in name or any(not part or part.startswith('.') for part in name.split('/')):
             raise ValueError(f'Unsafe archive path: {name}')
+        suffix = PurePosixPath(name).suffix.lower()
+        if suffix not in DOCUMENTS | IMAGES:
+            raise ValueError(f'Only reference documents and images can be packaged: {name}')
+        if suffix in DOCUMENTS and (raw.startswith(b'#!') or SCRIPT_REFERENCE.search(raw)):
+            raise ValueError(f'Unexpected script or reference to executable code: {name}')
         if name.endswith('.md'):
             def check(target):
                 url = urlsplit(target)

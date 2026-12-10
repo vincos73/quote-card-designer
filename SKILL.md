@@ -2,7 +2,7 @@
 name: quote-card-designer
 description: "Crea o modifica quote card da frasi, brani e articoli. Consiglia gli stili, conserva la citazione e prepara un prompt completo se manca un generatore di immagini."
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Quote Card Designer
@@ -24,6 +24,19 @@ Parti dalla richiesta corrente e dalle informazioni già disponibili:
 - Per sola analisi, un prompt o manutenzione della libreria, non avviare la
   generazione. Per modificare la libreria lavora sui profili originali
   del repository di sviluppo e rigenera il pacchetto.
+
+## Consultazione in Gemini
+
+La skill contiene solo documenti e immagini. Leggi catalogo e profili come
+materiali allegati, cercando il nome del file e la voce anche se non vedi
+le cartelle. Per una verifica di versione o contenuto rispondi solo ai dati
+richiesti. Se una risorsa è inaccessibile, indica cosa hai potuto leggere e
+cosa manca. Evita di inventare regole dello stile o cause del problema.
+
+Per creare una card usa il generatore di immagini di Gemini se disponibile,
+salvo diversa preferenza dell'utente. Applica le regole del profilo scelto
+all'intera composizione. Per i link al catalogo segui il formato in chiaro
+indicato nella guida alla scelta dello stile.
 
 ## Leggi lo stile scelto
 
@@ -48,7 +61,8 @@ Queste indicazioni valgono per tutti gli stili e prevalgono sulle istruzioni
 dei singoli profili riguardo agli strumenti. Per confrontare stili, estrarre
 una frase o preparare un prompt puoi procedere anche senza generatore.
 
-- Per creare la card usa ImageGen di OpenAI quando disponibile. Se manca,
+- In ChatGPT e Codex usa ImageGen di OpenAI quando disponibile. Negli altri
+  ambienti privilegia il generatore integrato. Se manca o è inadatto,
   usa un generatore adatto disponibile nella conversazione, anche tramite
   uno strumento già collegato. Rispetta le preferenze esplicite dell'utente.
   Nei profili applica al generatore scelto le istruzioni visive rivolte a
@@ -207,7 +221,7 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
   profilo dichiara `Production`. Genera l’intera composizione della
   card con lo strumento scelto sopra, anche se il profilo
   suggerisce `typeset` o `hybrid`. Un'immagine generata come solo elemento da
-  inserire in una card progettata interamente con uno script non basta. Puoi
+  inserire in un impaginato precostituito non basta. Puoi
   rifinire il risultato con font reali o altri strumenti per correggere testo e
   geometrie, conservando la direzione visiva generata. Non consegnare una card
   realizzata soltanto con impaginazione deterministica. Usa solo strumenti e

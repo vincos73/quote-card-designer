@@ -28,6 +28,7 @@ class PackagedSkillTests(unittest.TestCase):
             if source.testzip() is not None:
                 raise AssertionError('Corrupt archive')
             cls.entries = source.namelist()
+            cls.executable = [i.filename for i in source.infolist() if (i.external_attr >> 16) & 0o111]
             cls.files = {name.removeprefix('quote-card-designer/'): source.read(name)
                          for name in cls.entries}
             source.extractall(output / 'extracted')
@@ -40,7 +41,8 @@ class PackagedSkillTests(unittest.TestCase):
                       for name in {s['profile'] for s in cls.index['styles']}}
 
     def test_single_skill_folder_and_metadata(self):
-        self.assertLessEqual(len(self.entries), 200)
+        self.assertLessEqual(len(self.entries), 100)
+        self.assertEqual(self.executable, [])
         self.assertEqual(len(self.entries), len(set(self.entries)))
         for name in self.entries:
             self.assertTrue(name.startswith('quote-card-designer/'), name)
@@ -54,11 +56,29 @@ class PackagedSkillTests(unittest.TestCase):
 
     def test_file_limit_includes_every_entry(self):
         files = dict(self.files)
-        for i in range(200 - len(files)):
+        for i in range(100 - len(files)):
             files[f'references/extra-{i}.md'] = b'Extra guide'
         validate(files)
         with self.assertRaises(ValueError):
             validate({**files, 'references/one-too-many.md': b'Extra guide'})
+
+    def test_gemini_folder_is_self_contained_and_has_no_scripts(self):
+        self.assertTrue((self.extracted / 'SKILL.md').is_file())
+        self.assertFalse((self.extracted / 'scripts').exists())
+        self.assertTrue(all(Path(name).suffix in {'.md', '.yaml', '.png', '.jpg', '.jpeg'}
+                            for name in self.files))
+        for path, content in [('scripts/apply_logo.py', b'pass'), ('test.js', b''),
+                              ('extra.zip', b''), ('example.md', b'```sh\ncommand\n```'),
+                              ('guide.md', b'scripts/apply_logo.py')]:
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                validate({**self.files, path: content})
+
+    def test_gemini_size_limits(self):
+        with self.assertRaisesRegex(ValueError, 'size'):
+            validate({**self.files, 'SKILL.md': self.files['SKILL.md'] + b' ' * 10_000_001})
+        chunk = b' ' * 5_000_000
+        with self.assertRaisesRegex(ValueError, 'size'):
+            validate({**self.files, **{f'extra-{i}.md': chunk for i in range(20)}})
 
     def test_catalog_keeps_exact_selection_order_and_metadata(self):
         self.assertEqual(self.index['schema_version'], '2.0')

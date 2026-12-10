@@ -194,21 +194,12 @@ una zona periferica libera e una dimensione leggibile anche sul telefono.
 Componi il file originale con la sua trasparenza, mantenendo le proporzioni.
 Conserva la base, il marchio e la posizione e larghezza usate per le revisioni.
 
-Con Python e Pillow, usa lo [script di applicazione del logo](../scripts/apply_logo.py)
-dalla cartella della skill. Sostituisci percorsi e misure con quelli della card.
-Le coordinate in pixel indicano l’angolo superiore sinistro del logo sulla base
-nell’orientamento di lettura. Ometti `--width` per usare la dimensione nativa.
-
-```sh
-python3 scripts/apply_logo.py base.png logo.png card-con-logo.png --x 52 --y 48 --width 250
-```
-
-Lo script accetta basi statiche PNG o JPEG e loghi PNG fino a 8 bit per canale.
-Esporta in un nuovo PNG, conserva il profilo ICC RGB della base e converte il
-solo logo nel suo spazio colore quando serve. Per un file vettoriale o uno
-spazio colore non supportato, usa un editor a livelli con gestione colore o
-chiedi una variante RGB adatta. Se manca lo strumento per un inserimento
-fedele, comunica il limite prima di proporre una modifica generativa.
+Usa un editor a livelli o uno strumento di composizione disponibile e
+autorizzato. Applica il marchio originale e salva una nuova copia PNG.
+Conserva lo spazio colore della base e la trasparenza del marchio. Se manca
+uno strumento adatto, indica posizione, margini e larghezza per inserire
+il logo manualmente. Evita di rigenerare la card per il solo logo.
+Segnala quali controlli di fedeltà non hai potuto eseguire.
 
 Confronta l’esportazione con la base decodificata alla stessa dimensione e
 nello stesso orientamento: dove l’alfa del livello posizionato è zero, ogni

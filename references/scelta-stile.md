@@ -155,6 +155,13 @@ ricava l'ID dalla voce corrispondente. Per «Catalogo visivo» usa lo stesso
 indirizzo di base. Per esempio, se proponi Neo Swiss, Cyanotype e Linocut,
 i due link sono [Confronta questi tre stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?confronta=neo-swiss,cyanotype,linocut)
 e [Catalogo visivo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
+In Gemini mostra ogni indirizzo per esteso, su una riga separata sotto la
+sua etichetta, anche per il filtro dei testi lunghi. Ricava gli URL dalla
+skill e mantieni letterali i segni di punteggiatura della query. Se il clic
+apre una ricerca o l'utente vuole copiare i link, restituisci ciascun URL
+diretto in un blocco di testo separato, con l'etichetta fuori dal blocco.
+Tieni distinto il link alla fonte di un'eventuale citazione.
+
 Il confronto pubblico richiede tre stili presenti nel catalogo V1. Per una
 terna della libreria di sviluppo che include uno stile sperimentale, indica
 dove sono disponibili gli esempi nella gallery di sviluppo.

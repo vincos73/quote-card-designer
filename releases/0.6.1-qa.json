@@ -1,0 +1,49 @@
+{
+  "version": "0.6.1",
+  "date": "2026-12-10",
+  "catalog_version": "0.5.17",
+  "package": {
+    "tests_passed": 26,
+    "file_count": 45,
+    "max_files": 100,
+    "limit_tested_at": [
+      100,
+      101
+    ],
+    "sha256": "b767fa06c7cefa1d5f026b1fd1b375abe63089398bd138a19da339b08a4f87b3",
+    "rebuilt_from_git_index": true,
+    "identical_archive_bytes": true,
+    "previous_package_sha256_verified": true,
+    "profiles_checked": 120,
+    "profile_files": 33,
+    "composition_libraries": 88,
+    "identical_profiles_catalog_and_images_to": "0.6.0",
+    "verified_study_links": 66,
+    "verified_archive_resources": 50,
+    "executable_files": 0,
+    "uncompressed_bytes": 3587070,
+    "extensions": [
+      ".jpg",
+      ".md",
+      ".png",
+      ".yaml"
+    ]
+  },
+  "platform_checks": {
+    "skill_metadata_validation": true,
+    "extracted_folder_matches_archive": true,
+    "gemini_lookup_fixture": "Spec Sheet, all three composition IDs resolved locally",
+    "platform_imports": "not tested for 0.6.1",
+    "image_generation": "not tested"
+  },
+  "public_catalog_build": {
+    "styles": 120,
+    "categories": 11
+  },
+  "development_gallery_build": {
+    "styles": 147,
+    "previews": 369,
+    "categories": 11,
+    "validated": true
+  }
+}

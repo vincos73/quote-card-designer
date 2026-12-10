@@ -2,11 +2,11 @@
 
 Una *quote card* è un’immagine che mette in risalto una frase o un brano. Puoi condividerla sui social, inserirla in una newsletter o usarla in una presentazione.
 
-**Quote Card Designer** è una skill per Claude, ChatGPT e Codex. Dopo averla installata, incolla in chat una frase, un testo più lungo o il link a un articolo. La skill ti aiuta a scegliere lo stile e a disporre le parole nell’immagine.
+**Quote Card Designer** è una skill per Claude, ChatGPT, Gemini e Codex. Dopo averla installata, incolla in chat una frase, un testo più lungo o il link a un articolo. La skill ti aiuta a scegliere lo stile e a disporre le parole nell’immagine.
 
 Se la chat ha accesso a un generatore di immagini, puoi creare la card direttamente lì. Altrimenti la skill prepara un *prompt*, cioè le istruzioni complete da copiare nel generatore che preferisci.
 
-**[Scarica lo ZIP per Claude, ChatGPT e Codex](https://github.com/vincos73/quote-card-designer/releases/download/v0.6.0/quote-card-designer-0.6.0.zip)** · [Come installare la skill](#installa-la-skill) · [Sfoglia il catalogo degli stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/)
+**[Scarica lo ZIP per Claude, ChatGPT, Gemini e Codex](https://github.com/vincos73/quote-card-designer/releases/download/v0.6.1/quote-card-designer-0.6.1.zip)** · [Come installare la skill](#installa-la-skill) · [Sfoglia il catalogo degli stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/)
 
 ## Una frase, due immagini
 
@@ -38,11 +38,13 @@ Il formato di partenza è verticale 4:5. La skill conserva le parole e la punteg
 - **Hai già scelto lo stile.** «Crea una card quadrata in stile Tape Type con la frase “Cambia rotta.” Usa nastro nero su carta chiara».
 - **Parti da un articolo.** Incolla il link e chiedi «Trova una citazione che riassuma il punto di vista dell’autore. Prima di creare la card, mostrami il passaggio esatto e a chi attribuirlo». Se la pagina è inaccessibile, puoi incollare il testo.
 - **Vuoi riportare un brano per intero.** Incollalo e specifica «Mantieni tutto il testo e proponimi stili leggibili sul telefono». Puoi anche consultare gli [stili adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1).
-- **Vuoi aggiungere un logo.** Quando la card ti soddisfa, allega il logo originale in PNG e indica dove posizionarlo. Per questa operazione la skill usa uno script incluso che richiede Python e Pillow. [Esempio di applicazione del logo](releases/0.5.5.md)
+- **Vuoi aggiungere un logo.** Quando la card ti soddisfa, allega il logo originale in PNG e indica dove posizionarlo. Se la chat dispone di un editor adatto, può sovrapporre il logo alla card. Altrimenti la skill ti spiega come farlo a mano. [Esempio di applicazione del logo](releases/0.5.5.md)
 
 ## Installa la skill
 
-**Usa lo stesso ZIP per tutte e tre le piattaforme.** Scaricalo dal link in cima alla pagina oppure scegli `quote-card-designer-<versione>.zip` nella sezione **Assets** dell’[ultima versione](https://github.com/vincos73/quote-card-designer/releases/latest). Gli archivi **Source code** e il comando **Code → Download ZIP** includono l’intero progetto e superano il limite di file di Claude.
+**Usa lo stesso ZIP su tutte le piattaforme.** Claude e ChatGPT ricevono lo ZIP intero. Per Gemini e Codex devi prima estrarre la cartella.
+
+Scarica il pacchetto dal link in cima alla pagina oppure scegli `quote-card-designer-<versione>.zip` nella sezione **Assets** dell’[ultima versione](https://github.com/vincos73/quote-card-designer/releases/latest). Gli archivi **Source code** e il comando **Code → Download ZIP** includono l’intero progetto e superano il limite di file di Claude.
 
 ### Claude
 
@@ -60,6 +62,15 @@ Il formato di partenza è verticale 4:5. La skill conserva le parole e la punteg
 
 [Guida alle skill di ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
+### Gemini
+
+1. **Estrai lo ZIP** sul computer. Apri la cartella `quote-card-designer` e verifica che al suo interno siano subito visibili `SKILL.md` e la cartella `references`.
+2. Nella pagina **Skill** di Gemini seleziona **Crea → Carica**. Scegli **l’intera cartella `quote-card-designer`** per includere tutti gli stili.
+3. Conferma con **Carica**, controlla le istruzioni e seleziona **Crea**. Se avevi già importato la versione 0.6.0, usa questa nuova skill al suo posto.
+4. Apri una nuova chat e prova il [primo esempio](#crea-la-tua-prima-card).
+
+[Guida all’importazione delle skill in Gemini](https://support.google.com/gemini/answer/18977944?hl=it)
+
 ### Codex
 
 1. Estrai lo ZIP. All’interno trovi la cartella `quote-card-designer`, che contiene `SKILL.md` e le risorse della skill.
@@ -71,6 +82,8 @@ Il formato di partenza è verticale 4:5. La skill conserva le parole e la punteg
 ## Versioni e sviluppo
 
 Le [note delle versioni](https://github.com/vincos73/quote-card-designer/releases) raccolgono gli aggiornamenti e i pacchetti da scaricare. Accanto allo ZIP trovi il file `.sha256` per verificarne l’integrità.
+
+Per facilitare l’importazione in Gemini, lo ZIP è privo di script. Se usi Python e Pillow, puoi scaricare separatamente lo [strumento facoltativo per applicare il logo](scripts/apply_logo.py).
 
 Per esplorare il progetto puoi leggere le [istruzioni della skill](SKILL.md), consultare gli [stili inclusi](references/catalogo-v1.yaml) o seguire la [guida allo sviluppo degli stili](docs/SVILUPPO-STILI.md).
 
