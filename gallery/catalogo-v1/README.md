@@ -1,6 +1,6 @@
 # Catalogo visivo V1
 
-Il [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) mostra i **120 stili in 11 categorie** della **0.5.17**. Le [otto nuove anteprime](../../README.md#otto-nuovi-stili-nella-0517) conservano le proporzioni degli esempi principali della libreria di sviluppo. [Pubblicazione Sites 18 e verifiche](pubblicazione-v18.json)
+Il [catalogo pubblico](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/) mostra i **120 stili in 11 categorie** della **0.5.17**. Le [otto anteprime della 0.5.17](../../releases/0.5.17.md) conservano le proporzioni degli esempi principali della libreria di sviluppo. [Pubblicazione Sites 18 e verifiche](pubblicazione-v18.json)
 
 Installa le dipendenze con `python3 -m pip install -r gallery/requirements.txt` nel tuo ambiente virtuale. Esegui `python3 gallery/catalogo-v1/build.py` dalla radice del repository. La build predefinita va in `build/catalogo-v1-dist/`; con `--output <percorso>` si può scegliere un'altra directory. Le immagini sono verificate rispetto a `asset-manifest.json` prima di essere copiate.
 
