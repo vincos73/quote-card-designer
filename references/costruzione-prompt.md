@@ -110,7 +110,7 @@ visive da trasferire da colori, testo, soggetti e impaginato da reinventare.
 
 ## Costruisci il prompt di generazione
 
-Chiedi a ImageGen la composizione della card completa, non soltanto un'immagine
+Chiedi al generatore la composizione della card completa, non soltanto un'immagine
 da inserire successivamente in un layout progettato separatamente.
 Su una base già generata e approvata, se l'utente richiede il lavoro ibrido,
 segui il [riuso di sfondo e testo](metodi-produzione.md): le revisioni solo
@@ -143,7 +143,7 @@ Usa una struttura leggibile, in italiano o inglese secondo l'ambiente:
    lettering, proporzioni e colori del file, senza effetti stilistici o fondini
    non richiesti. Non trasformare il nome nel logo in un'attribuzione o in una
    seconda firma scritta.
-   Se occorre riprodurre fedelmente il marchio, chiedi a ImageGen la card completa con
+   Se occorre riprodurre fedelmente il marchio, chiedi al generatore la card completa con
    la frase e una zona periferica libera. Applica poi il logo originale come livello.
 6. Vincoli di leggibilità. Limita le scritte agli elementi definiti sopra.
 
@@ -164,7 +164,7 @@ Niente scritte fittizie per simulare etichette, giornali, dashboard o apparati t
 ## Usa e controlla il risultato
 
 Applica il [metodo di produzione](metodi-produzione.md) del profilo con gli
-strumenti disponibili. Usa il generatore integrato per le fasi generative.
+strumenti disponibili. Segui le istruzioni della skill per scegliere il generatore.
 Per modificare un'immagine fornita,
 ispezionala e usa il flusso di editing supportato mantenendo gli elementi che
 l'utente vuole conservare. Segui gli argomenti e i limiti del tool effettivo:

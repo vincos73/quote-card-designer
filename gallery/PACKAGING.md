@@ -1,48 +1,56 @@
-# Risorse della skill distribuita
+# Un solo ZIP per Claude, ChatGPT e Codex
 
-`package_skill.py` costruisce un nuovo ZIP senza modificare i sorgenti,
-l'installazione globale, una release esistente o un sito.
-
-Il catalogo selezionato determina i profili e le librerie compositive. I
-riferimenti Markdown del nucleo, le note nominate dai profili e i documenti
-collegati vengono inclusi. Le altre risorse hanno un ruolo esplicito in
-`package-resources.yaml`:
-
-- `runtime_assets`: lo script di applicazione del logo, immagini operative approvate, eventuali font e licenze,
-  o altre risorse necessarie al funzionamento. Sono incluse quando un documento
-  le richiama. Gli `Approved Image Inputs` devono appartenere a questo gruppo.
-- `archive_assets`: studi, esempi di calibrazione non necessari come input,
-  proposte e backup storici. Restano nel repository; nello ZIP i percorsi
-  dichiarati nei profili e i collegamenti Markdown diventano URL dell'archivio.
-
-I link d'archivio usano il commit completo `archive_revision`, non `main`.
-Prima di creare ciascun link, il generatore confronta i byte locali con
-`git show <commit>:<percorso>`. Se non coincidono, si ferma: non può descrivere
-una nuova risorsa locale come già disponibile a quella revisione. Quando si
-aggiorna il riferimento d'archivio, verificare che il commit sia disponibile
-nel repository indicato e raggiungibile dal remoto. Il solo confronto locale
-non prova l'accessibilità via rete.
-
-Il confezionamento richiede quindi il clone Git e il commit indicato, oltre
-alle dipendenze Python. L'uso ordinario della skill estratta non richiede Git
-né la consultazione online degli studi per generare una card.
-
-I documenti esportati spiegano quando una risorsa è esterna; i sorgenti e gli
-originali non vengono riscritti, compressi o eliminati. La trasformazione dei
-profili riguarda soltanto i percorsi d'archivio dichiarati, non le regole visive.
-Un nuovo asset non classificato o un collegamento locale mancante blocca la
-build. I link Markdown inline, alle immagini e con definizione separata sono
-controllati anche rispetto all'elenco effettivo dei file confezionati. I nomi
-storici citati nel testo libero non sono automaticamente dipendenze operative.
-
-Verifica con una destinazione ZIP temporanea nuova:
+Esegui i comandi dalla radice di un clone Git con la cronologia completa.
+Usa una copia pulita per verificare esattamente i file che pubblicherai.
 
 ```sh
+python3 -m pip install -r gallery/requirements.txt
 python3 -m unittest discover -s gallery/tests -v
-python3 gallery/package_skill.py --output /percorso/temporaneo/nuovo.zip
+python3 gallery/package_skill.py
 ```
 
-L'archivio di verifica può mantenere la versione dei sorgenti in sviluppo:
-non costituisce da solo una nuova release pubblicata. Prima di distribuire
-una futura release, aggiornare e verificare la versione nell'ambito di quella
-specifica operazione.
+Il comando crea `build/quote-card-designer-<versione>.zip` e si ferma se il
+file esiste già. Per una prova puoi scegliere una nuova destinazione con
+`--output`. Pubblica lo ZIP e il suo SHA-256 negli allegati della release.
+L'installazione locale e l'aggiornamento dei siti restano operazioni separate.
+
+## Versioni e selezione
+
+La versione dello ZIP viene da `metadata.version` in `SKILL.md`. Il campo
+`catalog_version` identifica la selezione visiva. Deve coincidere fra
+`references/catalogo-v1.yaml` e `release_selection` in
+`references/catalogo-stili.yaml`. Può rimanere invariato quando cambia
+soltanto la distribuzione o il modo di usare la skill.
+
+Continua a modificare i profili indicati dal catalogo di sviluppo. Durante
+la preparazione dello ZIP il programma raggruppa fino a quattro profili
+della stessa categoria per file e incorpora le raccolte di composizioni.
+Nel catalogo incluso, in formato 2.0, apri il percorso `profile` dalla radice
+della skill e leggi la sezione identificata da `id`.
+
+Lo ZIP ha una sola cartella `quote-card-designer/`, con `SKILL.md` al suo
+interno. Include anche `agents/openai.yaml` per l'interfaccia di Codex.
+La preparazione si interrompe oltre i 200 file accettati da Claude.
+I test estraggono lo ZIP e confrontano selezione, alias, profili, composizioni
+e risorse con i sorgenti. Verificano anche il limite a 200 e 201 file.
+L'importazione negli account va provata separatamente.
+
+## Risorse e note di studio
+
+In `package-resources.yaml` assegna un ruolo alle risorse.
+
+- `runtime_assets` comprende lo script per il logo, le immagini approvate e
+  le altre risorse necessarie. I file richiamati sono inclusi nello ZIP.
+  I percorsi di `Approved Image Inputs` nello ZIP partono dalla cartella
+  della skill.
+- `archive_assets` comprende studi visivi, esempi e materiali storici.
+  I relativi collegamenti puntano al commit indicato da `archive_revision`.
+- `study_revision` indica il commit delle note di studio Markdown citate
+  nei profili. Queste note si possono consultare su GitHub. Tutte le regole
+  visive e le composizioni necessarie alla creazione restano nello ZIP.
+
+Prima di creare ogni collegamento all'archivio, il programma confronta i byte
+locali con quelli del file nel commit indicato. Se aggiorni una risorsa di
+studio, pubblica il commit che la contiene, verifica che sia raggiungibile su
+GitHub e aggiorna il relativo riferimento. Chi installa la skill può usarla
+senza Git e senza scaricare queste note.

@@ -2,6 +2,8 @@
 schema_version: 1
 archive_repository: https://github.com/vincos73/quote-card-designer
 archive_revision: a2e0444310b92cd55a8eb9263b5d37cd90c242c1
+# Study notes are linked only after checking their bytes at this published commit.
+study_revision: 480c05981e1d50353eee38e6bc844648b122ca89
 runtime_assets:
 - references/styles/optical-motion/riferimento-hidden-typography.jpg
 - scripts/apply_logo.py

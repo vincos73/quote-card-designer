@@ -14,18 +14,13 @@ prevista dal profilo resta un vincolo anche cambiando impaginato.
 
 ## Carica soltanto la libreria dello stile scelto
 
-Il documento YAML mantiene la radice `Design Style`. Può avere una seconda
-chiave alla radice:
+Nello ZIP cerca `Composition Library` nella sezione dello stile scelto,
+accanto a `Design Style`. Leggi direttamente `Style Name`, `Selection` e
+`Families`. Ignora le composizioni degli altri stili presenti nel file.
 
-```yaml
-Composition Library: composizioni.yaml
-```
-
-Il percorso è relativo alla directory del profilo. Leggi il documento collegato,
-la cui radice `Composition Library` contiene `Style Name`, `Selection` e
-`Families`. Il catalogo può esportare la stessa libreria incorporata come
-mappa sotto `Composition Library`: in quel caso è già disponibile nel testo
-copiato. Non cercare un altro file.
+Nei sorgenti la libreria può anche essere indicata da un percorso, per esempio
+`composizioni.yaml`. Solo in quel caso apri il file dalla cartella del profilo
+e leggi la sua sezione `Composition Library`.
 
 Le famiglie descrivono strutture possibili, condizioni d'uso, adattamento della
 frase e del formato. Sono un repertorio aperto; non sono modelli a coordinate

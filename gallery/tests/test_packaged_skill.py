@@ -5,13 +5,15 @@ import re
 import sys
 import tempfile
 import unittest
-from urllib.parse import unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 import zipfile
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from package_resources import INLINE_NOTE
 from package_skill import ROOT, package
+from skill_archive import validate
 from style_resources import load_style_document
 
 
@@ -25,56 +27,122 @@ class PackagedSkillTests(unittest.TestCase):
         with zipfile.ZipFile(archive) as source:
             if source.testzip() is not None:
                 raise AssertionError('Corrupt archive')
+            cls.entries = source.namelist()
+            cls.files = {name.removeprefix('quote-card-designer/'): source.read(name)
+                         for name in cls.entries}
             source.extractall(output / 'extracted')
         cls.extracted = output / 'extracted/quote-card-designer'
         cls.catalog = yaml.safe_load((ROOT / 'references/catalogo-v1.yaml').read_text())
         cls.policy = yaml.safe_load((ROOT / 'gallery/package-resources.yaml').read_text())
+        cls.index = yaml.safe_load(cls.files['references/catalogo-v1.yaml'])
+        cls.styles = {s['id']: s for s in cls.index['styles']}
+        cls.blocks = {name: yaml.safe_load(cls.files[name])
+                      for name in {s['profile'] for s in cls.index['styles']}}
 
-    def test_every_selected_style_and_composition_loads_offline(self):
+    def test_single_skill_folder_and_metadata(self):
+        self.assertLessEqual(len(self.entries), 200)
+        self.assertEqual(len(self.entries), len(set(self.entries)))
+        for name in self.entries:
+            self.assertTrue(name.startswith('quote-card-designer/'), name)
+            self.assertFalse(any(part.startswith('.') for part in Path(name).parts), name)
+        meta = yaml.safe_load(self.files['SKILL.md'].decode().split('---', 2)[1])
+        source = yaml.safe_load((ROOT / 'SKILL.md').read_text().split('---', 2)[1])
+        self.assertEqual(meta['name'], 'quote-card-designer')
+        self.assertEqual(meta['metadata']['version'], source['metadata']['version'])
+        self.assertTrue(0 < len(meta['description'].strip()) <= 200)
+        self.assertEqual(self.files['agents/openai.yaml'], (ROOT / 'agents/openai.yaml').read_bytes())
+
+    def test_file_limit_includes_every_entry(self):
+        files = dict(self.files)
+        for i in range(200 - len(files)):
+            files[f'references/extra-{i}.md'] = b'Extra guide'
+        validate(files)
+        with self.assertRaises(ValueError):
+            validate({**files, 'references/one-too-many.md': b'Extra guide'})
+
+    def test_catalog_keeps_exact_selection_order_and_metadata(self):
+        self.assertEqual(self.index['schema_version'], '2.0')
+        for key in self.catalog.keys() - {'schema_version', 'styles'}:
+            self.assertEqual(self.index[key], self.catalog[key])
+        self.assertEqual(len(self.styles), len(self.index['styles']))
+        self.assertEqual(list(self.styles), [s['id'] for s in self.catalog['styles']])
+        for original in self.catalog['styles']:
+            style = self.styles[original['id']]
+            self.assertEqual(style, {**original, 'profile': style['profile']})
+            self.assertRegex(style['profile'], rf"^references/{style['family']}-[0-9]{{2}}\.yaml$")
+        for path, block in self.blocks.items():
+            expected = [s['id'] for s in self.index['styles'] if s['profile'] == path]
+            self.assertEqual(list(block), expected)
+            self.assertLessEqual(len(block), 4)
+        self.assertEqual({p for p in self.files if p.endswith(('.yaml', '.yml'))},
+                         {*self.blocks, 'references/catalogo-v1.yaml', 'agents/openai.yaml'})
+
+    def test_every_profile_and_composition_preserves_all_fields(self):
+        # The only differences allowed are relocated resources and pinned study links.
+        base = self.policy['archive_repository'] + '/blob/'
+        archived = set(self.policy['archive_assets'])
+
+        def relocated_profile(profile, directory):
+            def relative(path):
+                return path if path.startswith('references/') else posixpath.normpath(
+                    posixpath.join(directory, path))
+
+            def note(match):
+                path = relative(match.group())
+                self.assertTrue((ROOT / path).is_file(), path)
+                return base + self.policy['study_revision'] + '/' + quote(path)
+
+            def relocate(value):
+                if isinstance(value, dict):
+                    return {k: ([relative(p) for p in v] if k == 'Approved Image Inputs'
+                                else relocate(v)) for k, v in value.items()}
+                if isinstance(value, list):
+                    return [relocate(item) for item in value]
+                if isinstance(value, str) and not value.startswith(('https://', 'http://')):
+                    path = relative(value)
+                    if path in archived:
+                        return base + self.policy['archive_revision'] + '/' + quote(path)
+                    return INLINE_NOTE.sub(note, value)
+                return value
+
+            return relocate(profile)
+
         for style in self.catalog['styles']:
             with self.subTest(style=style['id']):
-                actual, _ = load_style_document(self.extracted / style['profile'])
-                expected, _ = load_style_document(ROOT / style['profile'])
-                self.assertEqual(actual.get('Composition Library'), expected.get('Composition Library'))
-                self.assertEqual(actual['Design Style']['Name'], expected['Design Style']['Name'])
-
-    def test_archive_contains_only_selected_profiles(self):
-        expected = {style['profile'] for style in self.catalog['styles']}
-        library = yaml.safe_load((ROOT / 'references/catalogo-stili.yaml').read_text())
-        actual = {style['profile'] for style in library['styles']
-                  if (self.extracted / style['profile']).is_file()}
-        self.assertEqual(actual, expected)
-        directories = {p.name for p in (self.extracted / 'references/styles').iterdir() if p.is_dir()}
-        self.assertEqual(directories, {Path(profile).parts[2] for profile in expected})
+                original, companions = load_style_document(ROOT / style['profile'])
+                if companions:
+                    library = original.pop('Composition Library')
+                expected = relocated_profile(original, posixpath.dirname(style['profile']))
+                if companions:
+                    directory = companions[0].relative_to(ROOT).parent.as_posix()
+                    expected['Composition Library'] = relocated_profile(library, directory)
+                location = self.styles[style['id']]['profile']
+                actual = self.blocks[location][style['id']]
+                self.assertEqual(actual, expected)
 
     def test_long_text_selection_matches_the_distributed_portion_of_the_library(self):
         library = yaml.safe_load((ROOT / 'references/catalogo-stili.yaml').read_text())
-        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
         expected = {s['id'] for s in library['styles']
                     if s.get('release_candidate') and s.get('long_text') is True}
-        actual = {s['id'] for s in catalog['styles'] if s.get('long_text') is True}
+        actual = {s['id'] for s in self.index['styles'] if s.get('long_text') is True}
         self.assertEqual(actual, expected)
         self.assertEqual(actual, {
             'editorial-matrix', 'filament-collage', 'grottesco-editoriale-doppia-lettura',
             'literary-editorial', 'marker-editorial', 'racconto-sul-margine',
         })
 
-    def test_story_in_the_margin_preserves_the_original_name_and_path(self):
-        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
-        entry = next(s for s in catalog['styles'] if s['id'] == 'racconto-sul-margine')
+    def test_story_in_the_margin_preserves_the_original_name_and_alias(self):
+        entry = self.styles['racconto-sul-margine']
         self.assertEqual(entry['name'], 'Story in the Margin')
         self.assertIn('racconto sul margine', entry['aliases'])
-        self.assertEqual(entry['profile'], 'references/styles/racconto-sul-margine/profilo.yaml')
-        profile, _ = load_style_document(self.extracted / entry['profile'])
+        profile = self.blocks[entry['profile']][entry['id']]
         self.assertEqual(profile['Design Style']['Name'], entry['name'])
 
     def test_spec_sheet_aliases_load_the_three_development_compositions(self):
-        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
-        styles = {s['id']: s for s in catalog['styles']}
-        entry = styles['spec-sheet']
+        entry = self.styles['spec-sheet']
         self.assertEqual(entry['family'], 'disegno-tecnico')
         self.assertTrue({'scheda tecnica editoriale', 'tavola di dettaglio'} <= set(entry['aliases']))
-        profile, _ = load_style_document(self.extracted / entry['profile'])
+        profile = self.blocks[entry['profile']][entry['id']]
         self.assertEqual(profile['Design Style']['Name'], 'Spec Sheet')
         families = profile['Composition Library']['Families']
         self.assertEqual({f['id'] for f in families}, {
@@ -82,35 +150,14 @@ class PackagedSkillTests(unittest.TestCase):
         })
 
     def test_blueprint_names_resolve_to_distinct_profiles(self):
-        catalog = yaml.safe_load((self.extracted / 'references/catalogo-v1.yaml').read_text())
         names = {}
-        for style in catalog['styles']:
+        for style in self.index['styles']:
             for name in (style['id'], style['name'], *style['aliases']):
                 names.setdefault(name.strip().casefold(), set()).add(style['id'])
         self.assertEqual(names['blueprint'], {'blueprint'})
         self.assertEqual(names['cianografia'], {'blueprint'})
         self.assertEqual(names['digital blueprint'], {'digital-blueprint'})
         self.assertEqual(names['blueprint digitale'], {'digital-blueprint'})
-
-    def test_export_changes_only_declared_archive_paths_in_yaml(self):
-        base = f"{self.policy['archive_repository']}/blob/{self.policy['archive_revision']}/"
-
-        def export_expected(value, directory):
-            if isinstance(value, dict):
-                return {key: export_expected(item, directory) for key, item in value.items()}
-            if isinstance(value, list):
-                return [export_expected(item, directory) for item in value]
-            if isinstance(value, str):
-                for path in self.policy['archive_assets']:
-                    if value in (path, posixpath.relpath(path, directory)):
-                        return base + path
-            return value
-
-        for path in self.extracted.rglob('*.yaml'):
-            relative = path.relative_to(self.extracted)
-            with self.subTest(file=str(relative)):
-                expected = export_expected(yaml.safe_load((ROOT / relative).read_text()), relative.parent.as_posix())
-                self.assertEqual(yaml.safe_load(path.read_text()), expected)
 
     def test_markdown_links_resolve_with_no_access_to_the_source_tree(self):
         for path in self.extracted.rglob('*.md'):

@@ -1,0 +1,41 @@
+{
+  "version": "0.6.0",
+  "date": "2026-12-10",
+  "catalog_version": "0.5.17",
+  "package": {
+    "tests_passed": 24,
+    "file_count": 46,
+    "max_files": 200,
+    "limit_tested_at": [
+      200,
+      201
+    ],
+    "sha256": "035a41c9f61a70415fbdb90fb72aee51e602b616705eec7f3682e39dc28a211b",
+    "rebuilt_from_git_index": true,
+    "identical_archive_bytes": true,
+    "previous_package_sha256_verified": true,
+    "profiles_checked": 120,
+    "profile_files": 33,
+    "composition_libraries": 88,
+    "verified_study_links": 66,
+    "verified_archive_resources": 50
+  },
+  "platform_checks": {
+    "codex_skill_validation": true,
+    "codex_cli_version": "0.174.0-alpha.17",
+    "codex_discovery": "Extracted into an isolated project. skills/list reported the exact SKILL.md path, enabled, with display name and default prompt.",
+    "claude_upload": "not tested",
+    "chatgpt_upload": "not tested",
+    "image_generation": "not tested"
+  },
+  "public_catalog_build": {
+    "styles": 120,
+    "categories": 11
+  },
+  "development_gallery_build": {
+    "styles": 147,
+    "previews": 369,
+    "categories": 11,
+    "validated": true
+  }
+}

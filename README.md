@@ -2,9 +2,11 @@
 
 Una *quote card* è un’immagine che mette in risalto una frase o un brano. Puoi condividerla sui social, inserirla in una newsletter o usarla in una presentazione.
 
-**Quote Card Designer** è una skill che puoi installare in Codex o ChatGPT per creare queste immagini direttamente in chat. Incolla una frase, un testo più lungo o il link a un articolo. La skill ti aiuta a scegliere lo stile, compone il testo e genera l’immagine.
+**Quote Card Designer** è una skill per Claude, ChatGPT e Codex. Dopo averla installata, incolla in chat una frase, un testo più lungo o il link a un articolo. La skill ti aiuta a scegliere lo stile e a disporre le parole nell’immagine.
 
-**[Scarica la skill in formato ZIP](https://github.com/vincos73/quote-card-designer/releases/download/v0.5.17/quote-card-designer-0.5.17.zip)** · [Come installarla](#installa-la-skill) · [Sfoglia il catalogo degli stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/)
+Se la chat ha accesso a un generatore di immagini, puoi creare la card direttamente lì. Altrimenti la skill prepara un *prompt*, cioè le istruzioni complete da copiare nel generatore che preferisci.
+
+**[Scarica lo ZIP per Claude, ChatGPT e Codex](https://github.com/vincos73/quote-card-designer/releases/download/v0.6.0/quote-card-designer-0.6.0.zip)** · [Come installare la skill](#installa-la-skill) · [Sfoglia il catalogo degli stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/)
 
 ## Una frase, due immagini
 
@@ -40,9 +42,23 @@ Il formato di partenza è verticale 4:5. La skill conserva le parole e la punteg
 
 ## Installa la skill
 
-Per creare e modificare le immagini serve un ambiente con la generazione di immagini di OpenAI (ImageGen) e il supporto alle skill personalizzate.
+**Usa lo stesso ZIP per tutte e tre le piattaforme.** Scaricalo dal link in cima alla pagina oppure scegli `quote-card-designer-<versione>.zip` nella sezione **Assets** dell’[ultima versione](https://github.com/vincos73/quote-card-designer/releases/latest). Gli archivi **Source code** e il comando **Code → Download ZIP** includono l’intero progetto e superano il limite di file di Claude.
 
-Scarica lo ZIP dal link in cima alla pagina. Lo trovi anche nella sezione **Assets** dell’[ultima versione](https://github.com/vincos73/quote-card-designer/releases/latest), con il nome `quote-card-designer-<versione>.zip`.
+### Claude
+
+1. Apri **Plugins → Add → Upload plugin**. Se nella barra laterale vedi **Customize**, segui **Customize → Skills → + → Create skill → Upload a skill**.
+2. Seleziona lo ZIP **senza estrarlo**.
+3. Verifica che la skill sia attiva e prova il [primo esempio](#crea-la-tua-prima-card) in una nuova chat.
+
+[Guida alle skill di Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+### ChatGPT
+
+1. Apri **Plugins → Skills → Add → Upload from your computer**. L’opzione è disponibile solo negli spazi di lavoro che consentono di caricare skill personalizzate.
+2. Seleziona lo ZIP **senza estrarlo** e attendi il controllo di ChatGPT.
+3. Quando la skill è disponibile, chiedi in chat di usare Quote Card Designer. Puoi anche aggiungerla a un agente con **Add skill** nelle sue impostazioni.
+
+[Guida alle skill di ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
 ### Codex
 
@@ -51,12 +67,6 @@ Scarica lo ZIP dal link in cima alla pagina. Lo trovi anche nella sezione **Asse
 3. Apri una nuova chat e digita `$quote-card-designer` seguito dalla tua richiesta. Se la skill non compare, riavvia Codex.
 
 [Guida alle skill di Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
-
-### ChatGPT
-
-Se il tuo spazio di lavoro consente di caricare skill personalizzate, apri **Plugin → Skills → Add → Upload from your computer** e seleziona lo ZIP. Una volta completata l’installazione, chiedi in chat di usare Quote Card Designer. Se configuri un agente, puoi aggiungere la skill dalle sue impostazioni con **Add skill**.
-
-[Guida alle skill di ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
 ## Versioni e sviluppo
 

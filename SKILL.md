@@ -1,8 +1,8 @@
 ---
 name: quote-card-designer
-description: "Crea o modifica quote card artistiche da frasi, testi o articoli, preservando la citazione. Consiglia gli stili in base al testo da mostrare, anche per brani lunghi."
+description: "Crea o modifica quote card da frasi, brani e articoli. Consiglia gli stili, conserva la citazione e prepara un prompt completo se manca un generatore di immagini."
 metadata:
-  version: "0.5.17"
+  version: "0.6.0"
 ---
 
 # Quote Card Designer
@@ -22,8 +22,50 @@ Parti dalla richiesta corrente e dalle informazioni già disponibili:
   fonte solo se il contenuto manca anche nella conversazione. Fai questa
   richiesta nello stesso messaggio delle tre proposte iniziali.
 - Per sola analisi, un prompt o manutenzione della libreria, non avviare la
-  generazione. Per aggiungere o modificare uno stile leggi
-  [lo schema stile](references/schema-stile.md).
+  generazione. Per modificare la libreria lavora sui profili originali
+  del repository di sviluppo e rigenera il pacchetto.
+
+## Leggi lo stile scelto
+
+Cerca il nome o un alias nel [catalogo incluso](references/catalogo-v1.yaml).
+Apri il percorso `profile` dalla cartella della skill. Nello ZIP ogni file
+raccoglie più profili. Leggi per intero la sezione con la chiave `id` esatta
+della voce, fino alla chiave successiva dello stesso livello. Se la lettura
+si interrompe, recupera il resto. Tieni separate le regole dei diversi stili.
+La sezione contiene `Design Style` e, quando prevista, `Composition Library`.
+I percorsi in `Approved Image Inputs` partono dalla cartella della skill.
+Le note di studio su GitHub documentano gli esperimenti e sono facoltative.
+In `Validation Status` possono comparire nomi di vecchi file assenti dallo
+ZIP. Per creare la card bastano le istruzioni e le risorse incluse.
+
+Nei sorgenti di sviluppo ogni file contiene direttamente `Design Style`.
+In quel caso risolvi le immagini e le eventuali composizioni esterne a
+partire dalla cartella del profilo.
+
+## Scegli come realizzare la card
+
+Queste indicazioni valgono per tutti gli stili e prevalgono sulle istruzioni
+dei singoli profili riguardo agli strumenti. Per confrontare stili, estrarre
+una frase o preparare un prompt puoi procedere anche senza generatore.
+
+- Per creare la card usa ImageGen di OpenAI quando disponibile. Se manca,
+  usa un generatore adatto disponibile nella conversazione, anche tramite
+  uno strumento già collegato. Rispetta le preferenze esplicite dell'utente.
+  Nei profili applica al generatore scelto le istruzioni visive rivolte a
+  ImageGen. Le osservazioni sulle prove precedenti valgono per lo strumento
+  usato in quelle prove.
+- Controlla che lo strumento supporti l'operazione richiesta, compresi
+  eventuali ritocchi e allegati. Per una modifica usa davvero la base
+  indicata. Per il solo logo segui la guida al logo anche senza generatore.
+  Prima di usare un servizio esterno o sostenere costi verifica di avere
+  l'autorizzazione per questo lavoro. Invia solo il materiale necessario.
+- Se nessun generatore utilizzabile può completare il lavoro, spiega il limite.
+  Appena testo e stile sono definiti consegna un **prompt pronto da copiare**.
+  Includi il testo letterale, l'eventuale attribuzione, formato, composizione,
+  colori, materiali, lettering ed esclusioni. Descrivi lo stile per esteso
+  perché il destinatario potrebbe non avere la skill. Per un ritocco indica
+  quale immagine allegare, cosa modificare e cosa conservare. Distingui sempre
+  il prompt da un'immagine effettivamente generata.
 
 ## Mostra subito tre stili e il confronto visivo
 
@@ -44,9 +86,8 @@ un'esplorazione di stili, scegli **tre stili distinti** da confrontare e
 motiva ciascuna proposta. Se l’utente chiede tutti gli stili adatti ai testi
 lunghi, elenca anche le altre voci del filtro dopo i tre consigli iniziali.
 Sotto le proposte aggiungi il confronto e il [catalogo visivo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
-Per gli stili in attesa di pubblicazione nel catalogo visivo, collega le tre
-anteprime su GitHub nello stesso ordine. Segui le indicazioni in
-[come scegliere lo stile](references/scelta-stile.md).
+Per il confronto usa gli identificativi delle tre proposte nello stesso
+ordine, come indicato in [come scegliere lo stile](references/scelta-stile.md).
 Se manca il testo o la fonte non è accessibile,
 proponi tre punti di partenza con le informazioni disponibili, nello stesso
 messaggio in cui chiedi ciò che manca. Vale anche per un'invocazione senza
@@ -95,7 +136,7 @@ conversazione continua.
   Se invece chiede di ricavare una citazione da una fonte, applica il processo
   editoriale e proponi un passaggio letterale, salvo delega esplicita.
 - Risolvi nomi e alias nel [catalogo V1 incluso](references/catalogo-v1.yaml),
-  che fa fede per i 120 stili disponibili. Leggi il profilo YAML completo di
+  che elenca gli stili disponibili. Leggi il profilo YAML completo di
   ciascuno stile proposto e usa quello scelto per la generazione. Conserva le
   personalizzazioni esplicite. Se lo stile richiesto non è disponibile,
   spiega il limite e presenta le tre proposte dal catalogo attivo.
@@ -163,8 +204,8 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
   varianti differenzia la relazione fra testo e visual; per revisioni mirate
   conserva invece la composizione accettata.
 - Leggi [i metodi di produzione](references/metodi-produzione.md) quando il
-  profilo dichiara `Production`. Per ogni nuova composizione usa
-  ImageGen per generare la composizione visiva della card, anche se il profilo
+  profilo dichiara `Production`. Genera l’intera composizione della
+  card con lo strumento scelto sopra, anche se il profilo
   suggerisce `typeset` o `hybrid`. Un'immagine generata come solo elemento da
   inserire in una card progettata interamente con uno script non basta. Puoi
   rifinire il risultato con font reali o altri strumenti per correggere testo e
@@ -175,7 +216,7 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
   Su una base generata e approvata, una richiesta esplicita di lavoro ibrido
   permette di separare sfondo e testo e riutilizzare lo stesso sfondo per le
   revisioni tipografiche. Conserva originale, asset pulito e scena del testo;
-  una nuova direzione visiva richiede nuovamente ImageGen.
+  una nuova direzione visiva richiede una nuova generazione.
 - Leggi [costruzione del prompt](references/costruzione-prompt.md) e
   [fondamenti tipografici e compositivi](references/fondamenti-quote-card.md).
   Porta nel prompt le relazioni e i materiali pertinenti del profilo e scegli
@@ -186,11 +227,7 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
   le indicazioni. Mantieni proporzioni
   naturali dei glifi, kerning e spazi fra parole; risolvi la capienza con corpo,
   a capo e composizione, senza tracking arbitrario per riempire le righe.
-- Usa ImageGen integrato per la generazione. Non attivare servizi esterni a
-  pagamento o percorsi API senza richiesta. Se ImageGen non è disponibile,
-  segnala il limite per le nuove composizioni e per gli editing generativi; non sostituirlo
-  silenziosamente con un renderer. Un prompt scritto non è un'immagine generata.
-  Non aggiungere testi di riempimento.
+- Evita testi di riempimento.
 - Per revisioni successive, usa la base individuata e intervieni sul difetto o
   sulla modifica richiesta, conservando le altre scelte già definite. Verifica
   il risultato prima di dichiararle preservate; l'editing generativo non
@@ -208,7 +245,8 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
   risultato; correggi in modo mirato se serve e ricontrolla. Se il difetto
   permane, indica il limite senza ripetere tentativi indefiniti.
 
-Consegna l'immagine e, quando disponibile, il file. Per una citazione estratta,
-accompagna il risultato con il collegamento alla fonte consultata.
-Non sovrascrivere risultati precedenti e non mostrare prompt o resoconti tecnici
-se non richiesti.
+Se hai generato la card, consegna l'immagine e, quando disponibile, il file.
+Per una citazione estratta, accompagna il risultato con il collegamento alla
+fonte consultata. Conserva le versioni precedenti. Mostra il prompt quando
+l'utente lo chiede o quando non puoi produrre l'immagine. Aggiungi dettagli
+tecnici solo su richiesta.

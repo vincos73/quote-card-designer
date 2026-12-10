@@ -147,16 +147,7 @@ chiesto la card.
 
 Sotto le tre proposte, aggiungi il confronto e il link «Catalogo visivo».
 Per un brano lungo includi anche «Adatti ai testi lunghi», come indicato sopra.
-La versione 0.5.17 aggiunge otto stili rispetto al catalogo online 0.5.16.
-Se proponi anche solo uno fra `gouache`, `drawn-into-reality`, `fracture`,
-`tape-type`, `copy-drag`, `raster-chorus` (Moiré), `color-field` e
-`visual-inventory`, finché il sito non comprende tutti e tre gli stili
-collega direttamente ciascun nome alla sua anteprima. Usa
-`https://github.com/vincos73/quote-card-designer/blob/v0.5.17/gallery/catalogo-v1/assets/<id>.jpg`
-con l'identificativo esatto di ciascuna proposta. In questo caso i tre link
-sostituiscono il confronto sul sito.
-
-Quando tutti e tre gli stili sono online, usa «Confronta questi tre stili».
+Usa «Confronta questi tre stili» come testo del collegamento.
 Per il confronto, prendi `visual_catalog_url` dal [catalogo V1](catalogo-v1.yaml)
 e aggiungi `?confronta=` seguito dai tre valori `id`, separati da virgole
 senza spazi, nell'ordine dei nomi presentati. Anche se l'utente usa un alias,

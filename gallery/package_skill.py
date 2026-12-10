@@ -5,6 +5,7 @@ import zipfile
 
 import yaml
 
+from skill_archive import compact
 from style_resources import load_style_document
 from package_resources import INLINE_NOTE, ResourceBundle
 
@@ -27,8 +28,8 @@ def package(destination=None):
         raise ValueError('V1 index and library selection differ')
     if any(s.get('v1_shortlisted') for s in selected):
         raise ValueError('Selected styles must not also be candidates')
-    if version != catalog['catalog_version'] or version != selection['catalog_version']:
-        raise ValueError('Skill and catalog versions differ')
+    if catalog['catalog_version'] != selection['catalog_version']:
+        raise ValueError('Catalog and release selection versions differ')
     if catalog['families'] != library['families']:
         raise ValueError('V1 and library categories differ')
 
@@ -63,7 +64,8 @@ def package(destination=None):
     bundle = ResourceBundle(ROOT, policy)
     for path in files:
         bundle.add(path)
-    contents = bundle.prepare()
+    studies = ResourceBundle(ROOT, {**policy, 'archive_revision': policy['study_revision']})
+    contents = compact(bundle.prepare(), studies)
 
     destination = Path(destination) if destination else ROOT / f'build/quote-card-designer-{version}.zip'
     if destination.exists():
@@ -71,13 +73,17 @@ def package(destination=None):
     destination.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(destination, 'x', zipfile.ZIP_DEFLATED) as archive:
         for relative, raw in sorted(contents.items()):
-            archive.writestr(f"{metadata['name']}/{relative}", raw)
+            # Keep bytes reproducible across machines and build dates.
+            entry = zipfile.ZipInfo(f"{metadata['name']}/{relative}")
+            entry.create_system = 3
+            entry.external_attr = 0o100644 << 16
+            archive.writestr(entry, raw, compress_type=zipfile.ZIP_DEFLATED)
     with zipfile.ZipFile(destination) as archive:
         if archive.testzip():
             raise ValueError('Corrupt archive')
     print(f'{destination}: {len(identifiers)} styles, {composition_count} composition libraries, '
           f'{len(contents)} files, {destination.stat().st_size / 1024 / 1024:.2f} MiB, '
-          f'{len(bundle.externalized)} verified archive resources')
+          f'{len(bundle.externalized)} verified archive resources, {len(studies.externalized)} linked notes')
     return destination
 
 

@@ -1,5 +1,13 @@
 # Libreria condivisa fra portatile e iMac
 
+## Un solo ZIP per Claude, ChatGPT e Codex · 10 dicembre 2026
+
+La [skill 0.6.0](../releases/0.6.0.md) usa la selezione del catalogo 0.5.17.
+I profili di sviluppo restano separati. La distribuzione li raggruppa per
+categoria e incorpora le composizioni. Per preparare una release segui
+[la guida al pacchetto](../gallery/PACKAGING.md). La versione della skill
+può avanzare anche quando il catalogo e i siti restano invariati.
+
 ## Otto stili nella 0.5.17 · 9 dicembre 2026
 
 La [release 0.5.17](../releases/0.5.17.md) include Gouache, Drawn Into Reality, Fracture, Tape Type, Copy Drag, Moiré, Color Field e Visual Inventory. La libreria di sviluppo conta 147 stili e 369 anteprime. La selezione comprende 120 stili in 11 categorie, con 27 sperimentali e zero candidati. Per aggiornare un altro computer usa lo ZIP della release.
