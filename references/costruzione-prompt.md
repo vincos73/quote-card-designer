@@ -49,7 +49,7 @@ citazione al firmatario. Mantieni l'autore se presente; una firma aggiuntiva
 esplicitamente richiesta resta distinta. Non inventare un nome personale.
 
 Per un logo richiesto, ispeziona i file disponibili e applica la scelta di
-variante e posizione periferica definita in `SKILL.md`. La disponibilità di un
+variante e posizione della [guida al logo](#applica-il-logo). La disponibilità di un
 logo fornito dall'utente prevale sulle esclusioni di marchi inventati dei
 profili. Non trattarlo come una reference da cui ricavare lo stile o la palette
 dell'intera card. Se il file manca anche nella conversazione, chiedilo senza
@@ -136,15 +136,12 @@ Usa una struttura leggibile, in italiano o inglese secondo l'ambiente:
    nota che arricchisce la lettura, scrivila per esteso in un campo separato.
    Distingui il commento dal brano e dall’attribuzione anche sulla pagina.
    Se la nota è superflua, restituisci lo spazio al testo.
-5. Per un logo generato insieme alla nuova card, passa il file della variante selezionata come
-   input immagine, distinguendolo dalla base da modificare e dalle reference di
-   stile. Specifica una sola posizione periferica, il rapporto di scala con la
-   frase, il respiro dai bordi e gli elementi da conservare. Richiedi simbolo,
-   lettering, proporzioni e colori del file, senza effetti stilistici o fondini
-   non richiesti. Non trasformare il nome nel logo in un'attribuzione o in una
-   seconda firma scritta.
-   Se occorre riprodurre fedelmente il marchio, chiedi al generatore la card completa con
-   la frase e una zona periferica libera. Applica poi il logo originale come livello.
+5. Se va aggiunto un logo, indica nel prompt la zona periferica da lasciare
+   libera e le proporzioni dello spazio necessario. Mantieni il fondo continuo,
+   senza scritte provvisorie, riquadri o segnaposto. Non passare il logo al
+   generatore per farlo riprodurre. Dopo la generazione applica il file originale
+   come descritto sotto. Per un prompt da copiare separa il passaggio del logo
+   dalle istruzioni da dare al generatore.
 6. Vincoli di leggibilità. Limita le scritte agli elementi definiti sopra.
 
 Mantieni i dati visivi concreti. Non ridurre una scheda a «bello, artistico,
@@ -173,6 +170,10 @@ non simulare selettori di modello, file inviati o dimensioni non disponibili.
 Controlla il risultato visibile rispetto al brief. Correggi il difetto osservato
 con un intervento mirato che mantenga gli altri vincoli. Di norma fermati dopo
 una correzione se il problema persiste e dichiaralo, salvo diversa richiesta.
+Per un errore nella citazione, nell’attribuzione o nella firma, se possibile
+correggi con caratteri reali preservando la composizione e verifica di nuovo
+tutto il testo. Segui i criteri di [verifica e consegna](../SKILL.md#verifica-e-consegna)
+anche se hai modificato una sola parola.
 Controlla anche che le righe vicine al visual non siano state compresse o
 ridisegnate per farle entrare nello spazio residuo.
 Usa la lista di controllo della guida comune anche per spazi, a capo, ancoraggi
@@ -180,25 +181,36 @@ e contrasto locale. Valuta la lettura alla scala d'uso quando puoi ispezionarla;
 un file ad alta risoluzione non prova da solo la leggibilità nel feed.
 
 Confronta il logo visibile con la variante fornita. Controlla simbolo, lettering,
-colori, proporzioni, posizione periferica e contrasto. Per i marchi disegnati
-dal generatore, descrivi le differenze osservate quando sono rilevanti.
+colori, proporzioni, posizione periferica e contrasto. Se la fedeltà è
+incerta, dillo e conserva anche la versione senza logo.
 
 L'immagine consegnata è l'output principale. Conserva il prompt effettivamente
 usato quando il progetto o l'ambiente lo permette, senza imporre all'utente
 finale una spiegazione tecnica a ogni richiesta.
 
-## Applica il logo su una card approvata
+## Applica il logo
 
-Per aggiungere il solo marchio, apri la base alla risoluzione originale. Scegli
-una zona periferica libera e una dimensione leggibile anche sul telefono.
+Per una nuova composizione usa la card appena generata come base. Per una
+modifica usa l’immagine approvata alla risoluzione originale. Mantieni
+separati marchio, firma e attribuzione. Rispetta la variante richiesta o
+scegli fra i file forniti quella più leggibile sul fondo locale. Conserva
+simbolo, lettering e colori senza aggiungere fondini.
+
+Scegli uno spazio libero lungo un bordo o in un angolo, con respiro dal
+margine. Tieni il marchio leggibile sul telefono e subordinato alla frase.
+Evita il centro, il testo, la firma e le parti essenziali del disegno.
+Se nessuna posizione periferica funziona, chiedi la variante o l’adattamento
+necessario. Rispetta la posizione indicata dall’utente quando compatibile.
 Componi il file originale con la sua trasparenza, mantenendo le proporzioni.
 Conserva la base, il marchio e la posizione e larghezza usate per le revisioni.
 
 Usa un editor a livelli o uno strumento di composizione disponibile e
 autorizzato. Applica il marchio originale e salva una nuova copia PNG.
 Conserva lo spazio colore della base e la trasparenza del marchio. Se manca
-uno strumento adatto, indica posizione, margini e larghezza per inserire
-il logo manualmente. Evita di rigenerare la card per il solo logo.
+uno strumento adatto, consegna la base senza marchio e specifica che resta
+da applicare. Indica angolo o bordo, margini e larghezza in percentuale
+o in pixel misurati per inserirlo manualmente.
+Evita di rigenerare la card per il solo logo.
 Segnala quali controlli di fedeltà non hai potuto eseguire.
 
 Confronta l’esportazione con la base decodificata alla stessa dimensione e

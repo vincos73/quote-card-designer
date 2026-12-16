@@ -1,29 +1,64 @@
 ---
 name: quote-card-designer
-description: "Crea o modifica quote card da frasi, brani e articoli. Consiglia gli stili, conserva la citazione e prepara un prompt completo se manca un generatore di immagini."
+description: "Crea o modifica quote card. Estrai citazioni da brani e articoli, confronta stili e trasforma la frase in un’immagine o in un prompt pronto da usare."
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
 # Quote Card Designer
 
-Trasforma una frase o una citazione verificata in una quote card. Segui le
-istruzioni dell'utente quando sono più specifiche di questo flusso o del profilo.
-Parti dalla richiesta corrente e dalle informazioni già disponibili:
+Parti dalla richiesta corrente e dalle scelte già fatte in chat. Le istruzioni
+specifiche dell’utente prevalgono sulle preferenze predefinite della skill.
 
-- Per esplorare o confrontare gli stili, usa la scelta iniziale descritta
-  sotto. La sola consultazione non richiede una citazione né la generazione.
-- Per modificare una card, individua il risultato indicato nella conversazione
-  o allegato, ispezionalo e passalo realmente al flusso di editing. Riusa testo
-  e scelte già definite; chiedi soltanto una base non disponibile o un dettaglio
-  necessario alla modifica. Non riaprire la scelta dello stile. Se ci sono più
-  risultati e non è chiaro quale modificare, chiedi quale usare.
-- Per creare una nuova card, chiedi una frase, un testo da cui estrarla o una
-  fonte solo se il contenuto manca anche nella conversazione. Fai questa
-  richiesta nello stesso messaggio delle tre proposte iniziali.
-- Per sola analisi, un prompt o manutenzione della libreria, non avviare la
-  generazione. Per modificare la libreria lavora sui profili originali
-  del repository di sviluppo e rigenera il pacchetto.
+## Cosa vuole ottenere l’utente?
+
+- **Solo una citazione.** Segui il [processo editoriale](references/processo-editoriale.md).
+  Restituisci il passaggio letterale, l’attribuzione sostenuta dalla fonte e
+  dove ritrovarlo. Fermati qui. Se la fonte è inaccessibile, chiedi il testo
+  o un allegato leggibile prima di suggerire qualsiasi soluzione.
+- **Idee o confronto.** Proponi gli stili come indicato sotto. Puoi farlo
+  anche senza frase. Non generare immagini se chiede solo consigli.
+- **Nuova card.** Se il contenuto manca, chiedilo. Se non è chiaro se riportare
+  tutto un brano o estrarne una frase, chiarisci solo questo. Per un estratto
+  da selezionare segui il [processo editoriale](references/processo-editoriale.md).
+  Rispetta le decisioni già prese o delegate su testo e stile separatamente.
+- **Modifica.** Individua e ispeziona la card indicata, allegata o già in chat.
+  Usa davvero quella base e conserva le scelte precedenti. Chiedi soltanto
+  il file mancante o quale versione usare se è ambiguo. Per il solo logo
+  vai direttamente alla [guida al logo](references/costruzione-prompt.md#applica-il-logo).
+- **Solo prompt.** Definisci testo e stile come per una card, poi consegna
+  le istruzioni complete senza generare. Per analisi, verifica o manutenzione
+  rispondi alla richiesta senza avviare la creazione. Per modificare la
+  libreria usa i profili originali del repository e rigenera il pacchetto.
+
+## Quando proporre gli stili
+
+- **Stile scelto.** Risolvi nome o alias e usa quel profilo. Se chiede una
+  tecnica, ad esempio «crea una card in stile collage», scegli la variante
+  più adatta entro quella tecnica. Evita alternative e link non richiesti.
+- **«Scegli tu».** Seleziona un solo stile, spiega in una frase come rende
+  l’idea e procedi con il risultato richiesto. Una delega sullo stile non
+  autorizza a inventare il testo o ad avviare una generazione non richiesta.
+- **Scelta aperta o confronto esplicito.** Segui la [guida alla scelta](references/scelta-stile.md).
+  Rispetta i nomi e il numero richiesti, anche per «due alternative».
+  Altrimenti proponi tre stili distinti, il consigliato per primo. Per
+  ciascuno descrivi in una frase cosa si vedrà e come una parola, una pausa
+  o una svolta del testo determinerà la composizione. Distingui le idee
+  dalle anteprime di esempio. Aggiungi il catalogo e, soltanto per tre
+  stili pubblici distinti, il link al confronto nell’ordine presentato.
+  Se l’utente vuole decidere, fermati alle proposte.
+- **Continuazione.** Per una card in attesa di scelta invita a rispondere in
+  chat con il nome o «scegli tu». Il catalogo non trasmette la selezione.
+  Riusa le proposte già mostrate. Un «ok» alla citazione conferma il testo.
+  Se lo stile resta aperto chiedi soltanto quello.
+
+Per consigliare o scegliere, cerca nel [catalogo incluso](references/catalogo-v1.yaml)
+e consulta le sole righe pertinenti delle [schede sintetiche](references/schede-stile.md)
+tramite gli identificativi. Per un brano con più passaggi di lettura privilegia
+le voci con `long_text: true`, come nella [guida ai brani lunghi](references/scelta-stile.md#brani-lunghi).
+Conta la lunghezza del testo effettivo sulla card. Mantieni uno stile già
+scelto anche fuori dal filtro. Se una scheda non basta a verificare un vincolo,
+controlla quel dettaglio nel profilo prima di proporre lo stile.
 
 ## Consultazione in Gemini
 
@@ -40,7 +75,12 @@ indicato nella guida alla scelta dello stile.
 
 ## Leggi lo stile scelto
 
-Cerca il nome o un alias nel [catalogo incluso](references/catalogo-v1.yaml).
+Prima di creare la card o scrivere il prompt, leggi il profilo completo
+dello stile scelto. Per una scelta esplicita puoi saltare le schede.
+Usa il nome o un alias del catalogo, poi copia l’ID esatto senza ricavarlo
+dal nome. «Embossed Paper» in rilievo ha ID `embossed-paper-raised`.
+«Debossed Paper» in incavo conserva l’ID storico `embossed-paper`.
+Se il nome è assente, dillo e proponi soluzioni vicine disponibili.
 Apri il percorso `profile` dalla cartella della skill. Nello ZIP ogni file
 raccoglie più profili. Leggi per intero la sezione con la chiave `id` esatta
 della voce, fino alla chiave successiva dello stesso livello. Se la lettura
@@ -73,61 +113,14 @@ una frase o preparare un prompt puoi procedere anche senza generatore.
   indicata. Per il solo logo segui la guida al logo anche senza generatore.
   Prima di usare un servizio esterno o sostenere costi verifica di avere
   l'autorizzazione per questo lavoro. Invia solo il materiale necessario.
-- Se nessun generatore utilizzabile può completare il lavoro, spiega il limite.
-  Appena testo e stile sono definiti consegna un **prompt pronto da copiare**.
+- Se nessun generatore può completare la card, spiega il limite. In questo
+  caso o su richiesta esplicita, appena testo e stile sono definiti consegna
+  un **prompt pronto da copiare**.
   Includi il testo letterale, l'eventuale attribuzione, formato, composizione,
   colori, materiali, lettering ed esclusioni. Descrivi lo stile per esteso
   perché il destinatario potrebbe non avere la skill. Per un ritocco indica
   quale immagine allegare, cosa modificare e cosa conservare. Distingui sempre
   il prompt da un'immagine effettivamente generata.
-
-## Mostra subito tre stili e il confronto visivo
-
-Prima di scegliere, valuta quanto testo dovrà comparire **sulla card**.
-Se l’utente cerca idee per testi lunghi o il brano richiede più passaggi
-di lettura, applica subito la [guida per i brani lunghi](references/scelta-stile.md#brani-lunghi),
-anche se l’utente ha semplicemente incollato il testo. Per le tre proposte
-privilegia i profili con `long_text: true` nel [catalogo](references/catalogo-v1.yaml).
-Sceglili in base alle pause, al tono e al ruolo delle immagini. Spiega in
-una frase per stile come aiuterebbe a leggere quel brano. Aggiungi il link
-[Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1)
-ai link abituali. Uno stile già richiesto resta la prima scelta anche
-fuori dal filtro. Se devi estrarre una frase, valuta la lunghezza
-dell’estratto effettivo. Per una citazione breve considera tutto il catalogo.
-
-Nella prima risposta utile per una nuova card, un'estrazione di citazione o
-un'esplorazione di stili, scegli **tre stili distinti** da confrontare e
-motiva ciascuna proposta. Se l’utente chiede tutti gli stili adatti ai testi
-lunghi, elenca anche le altre voci del filtro dopo i tre consigli iniziali.
-Sotto le proposte aggiungi il confronto e il [catalogo visivo](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site).
-Per il confronto usa gli identificativi delle tre proposte nello stesso
-ordine, come indicato in [come scegliere lo stile](references/scelta-stile.md).
-Se manca il testo o la fonte non è accessibile,
-proponi tre punti di partenza con le informazioni disponibili, nello stesso
-messaggio in cui chiedi ciò che manca. Vale anche per un'invocazione senza
-una richiesta riconoscibile, in cui inviti l'utente a indicare cosa vuole fare.
-
-Quando selezioni un estratto, mostra i tre stili e i link pertinenti nella stessa
-risposta che propone citazione e attribuzione. Vale anche per «estrai una
-frase». In quel caso presenta gli stili per un'eventuale card e fermati alla
-proposta. Se l'utente ha già scelto uno stile, mettilo per primo e presenta
-gli altri due come alternative facoltative. Su delega, indica quale dei tre
-usi e procedi quando anche il testo è definito o delegato.
-
-Con «crea una card in stile collage» l'utente ha già scelto il collage.
-Se indica solo la tecnica, scegli dal catalogo il tipo di collage più adatto
-alla frase, presentalo per primo con due alternative e i link pertinenti. Appena
-hai il testo e le eventuali personalizzazioni richieste, genera la card
-nello stesso turno. Se l'utente vuole confrontare i tipi di collage prima
-di decidere, fermati alle proposte e attendi la sua scelta.
-
-Invita a rispondere con il nome di uno stile oppure «scegli tu» quando la
-scelta è aperta. La pagina del catalogo non comunica la selezione alla chat.
-Prima di generare una nuova card, verifica che le tre proposte e i link pertinenti
-siano già comparsi per questa card. Se mancano, mostrali ora. Se l'utente
-dice solo «ok» alla citazione o «crea card» e la scelta dello stile è ancora
-aperta, chiedi solo lo stile. Riusa le opzioni già presentate quando la
-conversazione continua.
 
 ## Definisci contenuto e stile
 
@@ -139,39 +132,14 @@ conversazione continua.
   quei delimitatori non sono automaticamente testo da stampare. Conserva invece
   le virgolette interne che appartengono al contenuto. Questa scelta prevale
   sugli esempi e sulle indicazioni dei profili.
-- Per un URL, leggi [il processo editoriale](references/processo-editoriale.md).
-  Verifica la citazione nel corpo della fonte e proponila insieme all'attribuzione
-  che la fonte consente di verificare. Prima di generare, raccogli la scelta del
-  testo e dello stile; salta questa attesa solo se l'utente delega esplicitamente
-  la selezione e la creazione.
-- Se l’utente indica un brano da impaginare, conservalo per intero.
-  Rispetta le pause di senso con gli a capo e usa pochi accenti coerenti
-  con lo stile. Riduci prima gli elementi accessori se manca spazio.
-  Se invece chiede di ricavare una citazione da una fonte, applica il processo
-  editoriale e proponi un passaggio letterale, salvo delega esplicita.
-- Risolvi nomi e alias nel [catalogo V1 incluso](references/catalogo-v1.yaml),
-  che elenca gli stili disponibili. Leggi il profilo YAML completo di
-  ciascuno stile proposto e usa quello scelto per la generazione. Conserva le
-  personalizzazioni esplicite. Se lo stile richiesto non è disponibile,
-  spiega il limite e presenta le tre proposte dal catalogo attivo.
-- Quando attendi la scelta dello stile, offri nello stesso messaggio colori
-  e firma come aggiunta facoltativa, se non sono già definiti: «Se vuoi, puoi
-  indicare colori o firma». Non rendere la risposta a questa aggiunta necessaria.
-  Se l'utente chiede una palette personale o una firma ma non fornisce i dati,
-  chiedi insieme i soli dati mancanti prima di creare. Accetta nomi dei colori
-  o codici HEX; non richiedere codici o ruoli tecnici. Non aggiungere un passaggio
-  obbligatorio quando testo e stile sono completi e l'utente non ha richiesto
-  una personalizzazione.
-- Non trasformare una sintesi in una citazione letterale e non inventare un
-  autore o un'attribuzione.
-
-Riassumi brevemente il testo, l'attribuzione e lo stile scelti. Quando i dati
-sono completi, questo riepilogo non richiede un'ulteriore conferma: procedi alla
-generazione. Per una citazione proposta da un URL o da un testo lungo, attendi
-le sole scelte non ancora definite o delegate dall'utente.
-Usa una o due frasi comprensibili, senza campi tecnici, nomi interni dei profili
-o spiegazioni del metodo di rendering. Spiega dubbi di attribuzione quando
-esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
+- Quando il brano va impaginato per intero, conserva i capoversi intenzionali
+  e le pause di senso. Riduci prima gli elementi accessori se manca spazio.
+- Quando attendi la scelta dello stile puoi offrire anche colori e firma come
+  opzioni. Se l’utente richiede personalizzazioni senza fornire i dati,
+  chiedi insieme solo quelli necessari. Accetta nomi di colori o codici HEX.
+- Per una card richiesta, appena testo, stile e personalizzazioni sono definiti
+  o delegati, procedi nello stesso turno senza conferme o riepiloghi superflui.
+  Se l’utente chiede di vedere prima le proposte, attendi la sua scelta.
 
 ## Progetta, genera, controlla
 
@@ -188,24 +156,11 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
   più piccolo e leggero del testo, senza introdurla come autore della frase.
   Se è già presente un autore, conservalo e aggiungi una firma separata solo
   quando richiesta; non sostituire né unire i due nomi.
-- Quando l'utente chiede un logo, usa il file fornito, distinto da firma e
-  attribuzione. Se offre più varianti, scegli quella leggibile sul fondo locale
-  (per esempio bianca su scuro, scura su chiaro), rispettando una variante
-  esplicitamente richiesta. Conserva simbolo, lettering, proporzioni e colori;
-  non reinterpretare il marchio nello stile della card né aggiungere fondini
-  quando la variante scelta è già leggibile.
-  Collocalo sempre in uno spazio libero nelle zone periferiche del quadro:
-  lungo un bordo o in un angolo, con respiro dal margine e dimensione leggibile
-  ma subordinata alla frase. Scegli la zona disponibile senza imporre un angolo
-  fisso; evita il campo centrale anche quando è libero. Non coprire citazione,
-  attribuzione, firma o elementi essenziali del visual. Se non c'è una soluzione
-  periferica leggibile con i file disponibili, chiedi soltanto la variante o
-  l'adattamento necessario, senza ricolorare il logo o aggiungere un fondino
-  autonomamente. Se l'utente chiede soltanto di aggiungere il logo a una
-  card approvata, applica il file originale come livello sulla base e salva una
-  nuova PNG. Mantieni i pixel della card fuori dall’impronta del logo.
-  Per gli strumenti, il controllo del risultato e le nuove composizioni,
-  segui la [guida al logo](references/costruzione-prompt.md#applica-il-logo-su-una-card-approvata).
+- Per un logo richiesto usa il file originale come livello separato anche
+  su una nuova card. Riserva uno spazio periferico libero nella composizione.
+  Non far ridisegnare il marchio al generatore. Segui la
+  [guida al logo](references/costruzione-prompt.md#applica-il-logo)
+  per variante, posizione e verifica, anche se manca un editor.
 - Il default è una sola card verticale 4:5, con una palette variabile scelta
   perché adatta al contenuto e allo stile attivo. Applica le preferenze esplicite
   su formato, palette, font e numero di varianti.
@@ -246,21 +201,26 @@ esistono; non aggiungere avvertenze di verifica per ogni nome fornito.
   sulla modifica richiesta, conservando le altre scelte già definite. Verifica
   il risultato prima di dichiararle preservate; l'editing generativo non
   garantisce da solo che ogni altro dettaglio rimanga identico.
-- Controlla testo, accenti, punteggiatura, attribuzione, leggibilità e rapporto
-  fra lettering e immagine. Verifica le virgolette rispetto alla richiesta
-  dell'utente, non ai delimitatori usati per scrivere il prompt.
-  Per i brani lunghi verifica anche la lettura a 320 pixel di larghezza.
-  Se è faticosa, libera spazio, separa i passaggi e riduci gli elementi
-  secondari. In Literary Editorial controlla che l’eventuale nota aggiunga
-  una lettura, resti distinta dalle parole dell’autore e sia leggibile.
-  Se c'è un logo, controlla variante, fedeltà al file, leggibilità e posizione
-  periferica, oltre alle modifiche collaterali della card.
-  Distingui ciò che hai verificato dai limiti del
-  risultato; correggi in modo mirato se serve e ricontrolla. Se il difetto
-  permane, indica il limite senza ripetere tentativi indefiniti.
 
-Se hai generato la card, consegna l'immagine e, quando disponibile, il file.
-Per una citazione estratta, accompagna il risultato con il collegamento alla
-fonte consultata. Conserva le versioni precedenti. Mostra il prompt quando
-l'utente lo chiede o quando non puoi produrre l'immagine. Aggiungi dettagli
-tecnici solo su richiesta.
+## Verifica e consegna
+
+- Rileggi nell’immagine frase, autore e firma nell’ordine di lettura.
+  Confrontali parola per parola con il testo approvato. Verifica negazioni,
+  numeri, accenti, maiuscole, apostrofi, punteggiatura, virgolette interne
+  e capoversi. Ignora solo gli a capo grafici e i delimitatori esclusi.
+- Valuta leggibilità, spazi e rapporto fra scritte e immagine. Per brani
+  lunghi verifica anche la lettura a 320 pixel di larghezza quando possibile.
+  Se è faticosa, alleggerisci gli elementi secondari e separa i passaggi.
+  In Literary Editorial tieni l’eventuale nota distinta dalle parole dell’autore.
+  Verifica il logo e le modifiche collaterali dopo l’esportazione.
+- Correggi il difetto in modo mirato e ricontrolla l’intera card. Se una
+  parola, una cifra o un nome restano errati, il testo è illeggibile o non
+  puoi verificarlo, presenta l’immagine come **bozza da verificare**.
+  Specifica il problema e riporta il testo corretto con l’eventuale autore
+  nel messaggio. Evita di dichiararla pronta per la pubblicazione. Per una
+  semplice imperfezione estetica segnala il limite senza ripetere i tentativi.
+
+Consegna l’immagine e, se disponibile, il file. Conserva le versioni precedenti.
+Per un estratto indica la fonte in chat con il link o, per un documento o
+testo incollato, con pagina, paragrafo o incipit verificabili. Mostra il
+prompt su richiesta o quando non puoi produrre l’immagine.

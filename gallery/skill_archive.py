@@ -11,6 +11,7 @@ import yaml
 from package_resources import INLINE_NOTE, map_markdown_links
 
 INDEX = 'references/catalogo-v1.yaml'
+STYLE_CARDS = 'references/schede-stile.md'
 GROUP_SIZE = 4
 MAX_FILES = 100
 DOCUMENTS = {'.md', '.yaml'}
@@ -92,6 +93,20 @@ def label(value):
     return ''.join(c for c in unicodedata.normalize('NFD', value) if not unicodedata.combining(c))
 
 
+def validate_style_cards(files, styles):
+    """Keep the short selection guide aligned with the actual shipping catalog."""
+    rows = [line.strip() for line in files.get(STYLE_CARDS, b'').decode().splitlines()
+            if line.lstrip().startswith('|')]
+    identifiers = []
+    for row in rows[2:]:  # Skip the Markdown table header and separator.
+        fields = [cell.strip() for cell in row.strip('|').split('|')]
+        if len(fields) != 3 or not all(fields):
+            raise ValueError(f'Incomplete style card: {row}')
+        identifiers.append(fields[0])
+    if identifiers != [style['id'] for style in styles]:
+        raise ValueError('Style cards must match the catalog IDs and order')
+
+
 def validate(files):
     if len(files) > MAX_FILES:
         raise ValueError(f'Gemini accepts at most {MAX_FILES} files, got {len(files)}')
@@ -117,7 +132,9 @@ def validate(files):
             map_markdown_links(raw.decode(), check)
 
     blocks = {}
-    for style in yaml.safe_load(files[INDEX])['styles']:
+    styles = yaml.safe_load(files[INDEX])['styles']
+    validate_style_cards(files, styles)
+    for style in styles:
         path = style['profile']
         if path not in blocks:
             blocks[path] = yaml.safe_load(files[path])
@@ -125,6 +142,8 @@ def validate(files):
         design = doc['Design Style']
         if label(design['Name']) != label(style['name']) or len(blocks[path]) > GROUP_SIZE:
             raise ValueError(f'Invalid bundled profile: {path}, {style["id"]}')
+        if not doc.get('Composition Library') and not design.get('Layout'):
+            raise ValueError(f'Missing layout for {style["id"]}')
         if 'Composition Library' in doc and doc['Composition Library']['Style Name'] != design['Name']:
             raise ValueError(f'Wrong composition library in {path}')
         for asset in design.get('Reference Basis', {}).get('Approved Image Inputs', []):

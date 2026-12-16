@@ -1,7 +1,6 @@
 # Consigliare uno stile
 
-Leggi questa guida per le tre proposte iniziali e quando occorre confrontare
-o scegliere uno stile. Per una modifica a una card esistente conserva lo
+Leggi questa guida quando occorre confrontare o scegliere uno stile. Per una modifica a una card esistente conserva lo
 stile già scelto, salvo una richiesta di cambiarlo.
 
 ## Parti dalla richiesta
@@ -39,11 +38,10 @@ lo spazio per firma e attribuzione. Evita soglie rigide di parole.
 Se la fonte è lunga ma l’utente vuole estrarne una frase breve, valuta
 solo il testo scelto per la card e considera tutti gli stili.
 
-Per le tre proposte parti dalle voci `long_text: true` del catalogo attivo.
-Scegli di volta in volta le tre più pertinenti e ordinale per utilità
-per quel brano. Metti in relazione ogni consiglio con un passaggio del
-testo, quando disponibile. Offri il confronto fra le tre, il catalogo
-visivo e il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1).
+Per i suggerimenti parti dalle voci `long_text: true` del catalogo attivo.
+Rispetta il numero richiesto e ordina gli stili per utilità per quel brano.
+Spiega come far respirare un passaggio preciso del testo, quando disponibile.
+Per chi sta esplorando aggiungi ai collegamenti pertinenti il filtro [Adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1).
 Se l’utente chiede l’elenco completo, mostragli tutte le voci del filtro.
 Se ha scelto uno stile, usalo anche fuori dalla selezione. Rispetta
 tecnica, tono ed esclusioni richieste anche quando questo richiede di
@@ -97,10 +95,22 @@ su fondo chiaro che affianca alla vista d’insieme un particolare ingrandito.
 Per esempio, nel disegno di uno strappo si distinguono i lembi di stoffa
 e nel dettaglio si vedono i fili che ancora li tengono insieme.
 
-Prima di raccomandare o selezionare uno stile, leggi l'intero profilo indicato
-dal suo campo `profile`. Fallo per ogni proposta, comprese le alternative;
-riusa una lettura già disponibile se il file non è cambiato. Non occorre aprire
-tutti i profili della libreria. Confronta i finalisti su questi elementi:
+Per i nomi in linguaggio naturale consulta prima `name` e `aliases`. Copia
+l’identificativo della voce per i link e per la lettura del profilo.
+Conserva invece l’ID letterale se proviene da un link del catalogo.
+«Embossed Paper» o «carta in rilievo» corrisponde a `embossed-paper-raised`
+con ombre esterne. «Debossed Paper» o «carta in incavo» corrisponde a
+`embossed-paper` con ombre interne.
+
+Cerca gli ID candidati nelle [schede sintetiche](schede-stile.md). Per le
+proposte bastano l’indice e le righe pertinenti. Le idee sono esempi da
+adattare, non soggetti fissi. Se manca una scheda, un vincolo è dubbio o
+la domanda riguarda una caratteristica specifica, verifica il punto nel
+profilo indicato da `profile`. Le istruzioni del profilo prevalgono sulla
+scheda. Leggi per intero lo stile scelto per l’esecuzione, riusando una
+lettura già disponibile se il profilo non è cambiato.
+
+Per scegliere fra i candidati considera questi aspetti.
 
 | Elemento | Cosa verificare nel profilo e nella richiesta |
 | --- | --- |
@@ -119,9 +129,8 @@ Per una card richiesta «in stile collage», scegli fra i profili di collage
 quello che rende meglio l'idea della frase. Ritagli fotografici d'archivio
 possono suggerire Vintage Collage, contrasti pop Digital Collage, associazioni
 surreali Dada. Se l'utente indica già una variante, per esempio «collage
-digitale», usa il nome o l'alias corrispondente. Presenta il profilo scelto
-e due alternative facoltative, quindi crea la card quando hai la frase e
-le eventuali personalizzazioni richieste.
+digitale», usa il nome o l'alias corrispondente. Crea direttamente la card
+quando hai la frase e le eventuali personalizzazioni richieste.
 Quando l'utente chiede un confronto o si riserva la scelta, mostra le
 proposte e i link e attendi.
 
@@ -137,17 +146,33 @@ in assoluto; una card riuscita non dimostra la superiorità dello stile.
 
 ## Una scelta semplice per l'utente
 
-Nella prima risposta utile presenta tre stili distinti. Metti per primo il
-consigliato o quello già scelto.
-Collega ciascun nome a un effetto o vincolo concreto. Scegli due alternative
-pertinenti che cambiano un aspetto utile, come il peso dell'immagine o il
-tono. In assenza di testo, presentale come direzioni iniziali. Per
-un'estrazione, affiancale alla citazione anche se l'utente non ha ancora
-chiesto la card.
+Per un confronto, rispetta il numero e i nomi richiesti. Se l’utente chiede
+alternative, non contare lo stile di partenza. Per una scelta aperta senza
+altre indicazioni suggerisci tre stili distinti, il consigliato per primo.
+Se i vincoli lasciano meno opzioni, spiega il motivo senza forzare la lista.
 
-Sotto le tre proposte, aggiungi il confronto e il link «Catalogo visivo».
-Per un brano lungo includi anche «Adatti ai testi lunghi», come indicato sopra.
-Usa «Confronta questi tre stili» come testo del collegamento.
+Fai vedere la differenza in una frase per proposta. Parti da un gesto, una
+tensione o una parola concreta del testo e immagina il suo posto nella card.
+Per «Il pensiero illumina il nostro cammino» potresti proporre queste letture.
+
+- **Neo Swiss** — «illumina» si allarga fino al margine e dà risalto alla
+  svolta fra due gruppi di parole più piccoli.
+- **Cyanotype** — Una piccola impronta chiara di suola affiora dal blu
+  accanto a «cammino», come una traccia lasciata dalla luce.
+- **Linocut** — Un taglio nella massa d’inchiostro apre un sentiero verso
+  una figura in cammino sotto le parole incise.
+
+Cambia idea e stili in funzione della frase. Senza testo, spiega l’effetto
+visivo e il tipo di brano che ciascuno stile può sostenere. Se la scelta
+è delegata per la creazione, comunica la sola soluzione scelta e procedi.
+
+## Link per chi sta confrontando
+
+Aggiungi il catalogo visivo alle proposte, salvo richiesta diversa.
+Il confronto pubblico funziona solo per **tre stili distinti** del catalogo V1.
+Per due o più di tre, confrontali direttamente in chat e ometti `?confronta=`.
+Per i brani lunghi in esplorazione aggiungi «Adatti ai testi lunghi».
+Con tre stili pubblici usa «Confronta questi tre stili» come testo del link.
 Per il confronto, prendi `visual_catalog_url` dal [catalogo V1](catalogo-v1.yaml)
 e aggiungi `?confronta=` seguito dai tre valori `id`, separati da virgole
 senza spazi, nell'ordine dei nomi presentati. Anche se l'utente usa un alias,
@@ -162,9 +187,8 @@ apre una ricerca o l'utente vuole copiare i link, restituisci ciascun URL
 diretto in un blocco di testo separato, con l'etichetta fuori dal blocco.
 Tieni distinto il link alla fonte di un'eventuale citazione.
 
-Il confronto pubblico richiede tre stili presenti nel catalogo V1. Per una
-terna della libreria di sviluppo che include uno stile sperimentale, indica
-dove sono disponibili gli esempi nella gallery di sviluppo.
+Per uno stile sperimentale indica dove sono disponibili gli esempi nella
+gallery di sviluppo.
 
 Se la scelta è aperta, offri «scegli tu» e raccogli nello stesso messaggio
 le sole scelte mancanti. Se è già fatta o delegata, indica lo stile che usi

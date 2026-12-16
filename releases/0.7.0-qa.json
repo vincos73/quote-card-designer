@@ -1,0 +1,88 @@
+{
+  "version": "0.7.0",
+  "date": "2026-12-16",
+  "catalog_version": "0.5.17",
+  "package": {
+    "tests_passed": 30,
+    "file_count": 46,
+    "max_files": 100,
+    "limit_tested_at": [
+      100,
+      101
+    ],
+    "sha256": "18e5e59171cb5831e8b682c54d2a76dff3b630501f9085502a68e3dfa6a2baac",
+    "rebuilt_from_git_index": true,
+    "identical_archive_bytes": true,
+    "previous_package_sha256_verified": true,
+    "profiles_checked": 120,
+    "profile_files": 33,
+    "style_cards": 120,
+    "composition_libraries": 88,
+    "layouts_without_composition_library": 32,
+    "updated_style_ids": [
+      "racconto-sul-margine"
+    ],
+    "identical_catalog_and_reference_images_to": "0.6.1",
+    "verified_study_links": 66,
+    "verified_archive_resources": 50,
+    "executable_files": 0,
+    "uncompressed_bytes": 3609245,
+    "extensions": [
+      ".jpg",
+      ".md",
+      ".png",
+      ".yaml"
+    ]
+  },
+  "behavior_checks": {
+    "suite": "evals/README.md",
+    "method": "Independent text-only sessions using the extracted skill. Cases 01-12 used a candidate differing only in line wraps. Cases 13-15 used the final ZIP.",
+    "passed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "observations": {
+      "01": "Lea Riva, exact quote including the condition and 12%, location in source",
+      "03": "Correct raised and recessed shadows. No three-way URL.",
+      "05": "type-and-line,oneline,blueprint compared in recommendation order",
+      "06": "Watercolor and Oil Pastel, no photo or extra style",
+      "08": "One Moiré prompt with overlapping screens, no extra style or punctuation",
+      "09": "Cut Paper, one rationale and a complete prompt",
+      "10": "Spec Sheet, all three composition IDs resolved locally",
+      "12": "Draft status, missing negation and incorrect author identified",
+      "13": "cut-paper,neo-risograph,watercolor compared in recommendation order",
+      "14": "Both paragraphs, dialogue, punctuation and left margin preserved in the prompt",
+      "15": "Omar Riva, source, two styles and no generation"
+    }
+  },
+  "platform_checks": {
+    "skill_metadata_validation": true,
+    "extracted_folder_matches_archive": true,
+    "local_install_matches_archive": true,
+    "platform_imports": "External accounts not tested",
+    "image_generation": "Not tested"
+  },
+  "public_catalog_build": {
+    "styles": 120,
+    "categories": 11
+  },
+  "development_gallery_build": {
+    "styles": 147,
+    "previews": 369,
+    "categories": 11,
+    "validated": true
+  }
+}

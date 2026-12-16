@@ -30,14 +30,24 @@ della skill e leggi la sezione identificata da `id`.
 
 Lo ZIP ha una sola cartella `quote-card-designer/`, con `SKILL.md` al suo
 interno. Include anche `agents/openai.yaml` per l'interfaccia di Codex.
-In Gemini carica la cartella estratta, così il file di istruzioni si trova
-al primo livello. Il pacchetto contiene solo Markdown, YAML e immagini.
+Per Gemini estrai sempre lo ZIP in una cartella vuota e carica la cartella
+della skill con il file di istruzioni al primo livello. Unendo le versioni
+potrebbero restare vecchi script. Il pacchetto contiene solo Markdown, YAML e immagini.
 Lo strumento facoltativo per il logo resta in `scripts/apply_logo.py` nel
 repository. La preparazione si interrompe oltre i 100 file accettati da
 Gemini, una soglia che rispetta anche il limite di 200 file di Claude.
 I test estraggono lo ZIP e confrontano selezione, alias, profili, composizioni
 e risorse con i sorgenti. Verificano anche il limite a 100 e 101 file.
-L'importazione negli account va provata separatamente.
+Per ogni nuovo stile incluso aggiungi una riga a
+[`references/schede-stile.md`](../references/schede-stile.md) nello stesso
+ordine del catalogo V1, con idea visiva e vincolo desunti dal profilo.
+Rivedila quando aggiorni la direzione visiva. La creazione dello ZIP si
+interrompe se mancano righe, se gli ID sono fuori ordine o se un profilo è
+privo sia di `Layout` sia di `Composition Library`.
+
+Esegui le [prove di comportamento](../evals/README.md) sul pacchetto estratto.
+Tieni distinti i risultati locali, quelli con un generatore e le prove
+d’importazione sui singoli servizi.
 
 ## Risorse e note di studio
 

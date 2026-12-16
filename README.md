@@ -6,7 +6,7 @@ Una *quote card* è un’immagine che mette in risalto una frase o un brano. Puo
 
 Se la chat ha accesso a un generatore di immagini, puoi creare la card direttamente lì. Altrimenti la skill prepara un *prompt*, cioè le istruzioni complete da copiare nel generatore che preferisci.
 
-**[Scarica lo ZIP per Claude, ChatGPT, Gemini e Codex](https://github.com/vincos73/quote-card-designer/releases/download/v0.6.1/quote-card-designer-0.6.1.zip)** · [Come installare la skill](#installa-la-skill) · [Sfoglia il catalogo degli stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/)
+**[Scarica lo ZIP per Claude, ChatGPT, Gemini e Codex](https://github.com/vincos73/quote-card-designer/releases/download/v0.7.0/quote-card-designer-0.7.0.zip)** · [Come installare la skill](#installa-la-skill) · [Sfoglia il catalogo degli stili](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/)
 
 ## Una frase, due immagini
 
@@ -27,18 +27,30 @@ Usa Quote Card Designer per trasformare in un’immagine la frase
 «La curiosità cambia il colore delle cose». Proponimi tre stili.
 ```
 
-1. **Guarda gli esempi.** La skill spiega come renderebbe la tua frase in ciascuno stile e ti dà un link per confrontare le proposte.
-2. **Scegli in chat.** Rispondi con il nome dello stile oppure scrivi «scegli tu». Puoi aggiungere indicazioni sui colori, sul formato o sulla firma.
-3. **Rifinisci l’immagine.** Quando ricevi la card, puoi chiedere modifiche nella stessa chat. Per esempio, «Mantieni il disegno, ingrandisci la frase e sposta la firma più in basso».
+1. **Confronta le idee.** Per ciascuno stile leggi cosa succederebbe nella tua immagine. In una proposta la parola «colore» potrebbe apparire fra i coralli, in un’altra una matita potrebbe disegnare la mano che solleva la veneziana. Il link al catalogo mostra esempi degli stili.
+2. **Scegli in chat.** Rispondi con il nome dello stile oppure scrivi «scegli tu». Puoi aggiungere colori, formato o firma. La selezione fatta sul sito non arriva alla chat.
+3. **Rifinisci la card.** Per esempio, «Mantieni il disegno, ingrandisci la frase e sposta la firma più in basso».
 
 Il formato di partenza è verticale 4:5. La skill conserva le parole e la punteggiatura, adatta gli a capo allo spazio disponibile e allinea a destra il nome dell’autore, se presente. Se vuoi che le virgolette compaiano nell’immagine, chiedilo esplicitamente.
 
+**Prima di pubblicare**, rileggi sempre l’immagine. I generatori possono sbagliare una parola, una cifra o un nome. Se dopo la correzione il testo resta errato o la skill non può verificarlo, ricevi una bozza con il testo corretto in chat.
+
 ## Altri modi per usarla
 
-- **Hai già scelto lo stile.** «Crea una card quadrata in stile Tape Type con la frase “Cambia rotta.” Usa nastro nero su carta chiara».
-- **Parti da un articolo.** Incolla il link e chiedi «Trova una citazione che riassuma il punto di vista dell’autore. Prima di creare la card, mostrami il passaggio esatto e a chi attribuirlo». Se la pagina è inaccessibile, puoi incollare il testo.
-- **Vuoi riportare un brano per intero.** Incollalo e specifica «Mantieni tutto il testo e proponimi stili leggibili sul telefono». Puoi anche consultare gli [stili adatti ai testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1).
-- **Vuoi aggiungere un logo.** Quando la card ti soddisfa, allega il logo originale in PNG e indica dove posizionarlo. Se la chat dispone di un editor adatto, può sovrapporre il logo alla card. Altrimenti la skill ti spiega come farlo a mano. [Esempio di applicazione del logo](releases/0.5.5.md)
+| Cosa vuoi fare | Cosa puoi scrivere in chat |
+| --- | --- |
+| Creare subito la card nello stile scelto | «Crea una card quadrata in stile Tape Type con la frase “Cambia rotta.” Usa nastro nero su carta chiara». |
+| Delegare la scelta | «Crea una card con “Ci sono porte che si aprono soltanto da dentro.” Scegli tu lo stile». |
+| Confrontare due idee | «Proponimi due alternative a Gouache per la mia frase. Vorrei evitare le fotografie». |
+| Estrarre solo una citazione | «Da questo articolo estrai una frase e indicami chi l’ha detta». Aggiungi il link oppure incolla il testo. |
+| Impaginare un brano | «Mantieni tutti i capoversi e proponimi stili leggibili sul telefono». Incolla il brano o esplora gli [stili per testi lunghi](https://quote-card-designer-catalogo-v1.vincos.chatgpt.site/?testi-lunghi=1). |
+| Usare un altro generatore | «Dammi solo il prompt per una card verticale in stile Linocut con la frase “Il silenzio lascia un segno.”». |
+
+Se chiedi consigli senza indicare un numero, ricevi tre idee con un link per confrontarle. Se hai già scelto o deleghi la scelta, la skill procede appena ha il testo e le indicazioni necessarie.
+
+### Aggiungere un logo
+
+Allega il file originale, per esempio un PNG trasparente. Puoi usarlo in una nuova card o su una che hai già approvato. La skill lascia libero lo spazio per il marchio e lo applica come livello separato con un editor, se disponibile. Altrimenti ricevi la card senza logo e le misure per posizionarlo a mano. [Guarda un esempio](releases/0.5.5.md)
 
 ## Installa la skill
 
@@ -64,17 +76,17 @@ Scarica il pacchetto dal link in cima alla pagina oppure scegli `quote-card-desi
 
 ### Gemini
 
-1. **Estrai lo ZIP** sul computer. Apri la cartella `quote-card-designer` e verifica che al suo interno siano subito visibili `SKILL.md` e la cartella `references`.
+1. **Estrai lo ZIP in una cartella nuova e vuota.** Se unisci due versioni, può restare uno script che impedisce a Gemini di avviare la skill. Apri `quote-card-designer` e controlla che contenga direttamente `SKILL.md`, `references` e `agents`. Se trovi una cartella `scripts`, riparti dallo ZIP della release in una cartella vuota.
 2. Nella pagina **Skill** di Gemini seleziona **Crea → Carica**. Scegli **l’intera cartella `quote-card-designer`** per includere tutti gli stili.
-3. Conferma con **Carica**, controlla le istruzioni e seleziona **Crea**. Se avevi già importato la versione 0.6.0, usa questa nuova skill al suo posto.
+3. Conferma con **Carica**, controlla le istruzioni e seleziona **Crea**. Se hai già una versione precedente, seleziona la nuova skill al suo posto.
 4. Apri una nuova chat e prova il [primo esempio](#crea-la-tua-prima-card).
 
 [Guida all’importazione delle skill in Gemini](https://support.google.com/gemini/answer/18977944?hl=it)
 
 ### Codex
 
-1. Estrai lo ZIP. All’interno trovi la cartella `quote-card-designer`, che contiene `SKILL.md` e le risorse della skill.
-2. Copia l’intera cartella in `~/.agents/skills/` per usarla in tutti i progetti. Per usarla in un solo progetto, copiala in `.agents/skills/` nella cartella del progetto. Se stai aggiornando una copia esistente, salvala prima di sostituirla.
+1. Estrai lo ZIP in una cartella vuota. All’interno trovi `quote-card-designer`, con `SKILL.md` e le risorse della skill.
+2. Per una prima installazione copia l’intera cartella in `~/.agents/skills/` per tutti i progetti, oppure in `.agents/skills/` per il singolo progetto. Se aggiorni una copia esistente, per esempio in `~/.codex/skills/`, salvala fuori dalle cartelle delle skill e sostituiscila per intero nello stesso percorso. Evita di mantenere due copie attive.
 3. Apri una nuova chat e digita `$quote-card-designer` seguito dalla tua richiesta. Se la skill non compare, riavvia Codex.
 
 [Guida alle skill di Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
@@ -85,6 +97,6 @@ Le [note delle versioni](https://github.com/vincos73/quote-card-designer/release
 
 Per facilitare l’importazione in Gemini, lo ZIP è privo di script. Se usi Python e Pillow, puoi scaricare separatamente lo [strumento facoltativo per applicare il logo](scripts/apply_logo.py).
 
-Per esplorare il progetto puoi leggere le [istruzioni della skill](SKILL.md), consultare gli [stili inclusi](references/catalogo-v1.yaml) o seguire la [guida allo sviluppo degli stili](docs/SVILUPPO-STILI.md).
+Per esplorare il progetto puoi leggere le [istruzioni della skill](SKILL.md), consultare le [schede sintetiche degli stili](references/schede-stile.md) o ripetere le [prove in chat](evals/README.md).
 
 I [sorgenti del catalogo visivo](gallery/catalogo-v1/README.md) contengono le anteprime pubbliche. La [libreria di sviluppo](references/catalogo-stili.yaml) comprende anche gli esperimenti. Per rigenerare la libreria e preparare il pacchetto, segui le [istruzioni di verifica e distribuzione](docs/SVILUPPO-STILI.md#verifiche-e-release).

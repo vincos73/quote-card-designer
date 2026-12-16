@@ -13,7 +13,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from package_resources import INLINE_NOTE
 from package_skill import ROOT, package
-from skill_archive import validate
+from skill_archive import STYLE_CARDS, dump, validate
 from style_resources import load_style_document
 
 
@@ -157,6 +157,39 @@ class PackagedSkillTests(unittest.TestCase):
         self.assertIn('racconto sul margine', entry['aliases'])
         profile = self.blocks[entry['profile']][entry['id']]
         self.assertEqual(profile['Design Style']['Name'], entry['name'])
+        self.assertTrue(profile['Design Style']['Layout'])
+
+    def test_missing_layout_without_compositions_blocks_packaging(self):
+        entry = self.styles['racconto-sul-margine']
+        path = entry['profile']
+        block = yaml.safe_load(self.files[path])
+        del block[entry['id']]['Design Style']['Layout']
+        with self.assertRaisesRegex(ValueError, 'Missing layout for racconto-sul-margine'):
+            validate({**self.files, path: dump(block)})
+
+    def test_style_cards_ship_with_the_skill_and_match_the_source(self):
+        self.assertEqual(self.files[STYLE_CARDS], (ROOT / STYLE_CARDS).read_bytes())
+        rows = [line.split('|')[1].strip() for line in self.files[STYLE_CARDS].decode().splitlines()
+                if line.startswith('| ')][2:]
+        self.assertEqual(rows, list(self.styles))
+
+    def test_broken_style_card_index_blocks_packaging(self):
+        guide = self.files[STYLE_CARDS].decode().splitlines()
+        for last in [[], [guide[-2]], [guide[-1].rsplit('|', 2)[0] + '| |']]:
+            with self.subTest(last=last), self.assertRaisesRegex(ValueError, '(?i)style card'):
+                validate({**self.files, STYLE_CARDS: '\n'.join(guide[:-1] + last).encode()})
+
+    def test_paper_names_and_aliases_preserve_the_two_historical_link_targets(self):
+        # A name with spaces must not be converted to an ID by inserting hyphens.
+        names = {name.casefold(): entry['id'] for entry in self.styles.values()
+                 for name in (entry['name'], *entry['aliases'])}
+        for name, alias, key in [('Embossed Paper', 'carta in rilievo', 'embossed-paper-raised'),
+                                 ('Debossed Paper', 'carta in incavo', 'embossed-paper')]:
+            with self.subTest(name=name):
+                self.assertEqual(names[name.casefold()], key)
+                self.assertEqual(names[alias], key)
+                style = self.styles[key]
+                self.assertEqual(self.blocks[style['profile']][key]['Design Style']['Name'], name)
 
     def test_spec_sheet_aliases_load_the_three_development_compositions(self):
         entry = self.styles['spec-sheet']
